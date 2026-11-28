@@ -127,7 +127,7 @@
    "created": "2026-11-28T20:15:36.349062+00:00",
    "status": "pending",
    "missing_runs": 0,
-   "last_total": 1,
+   "last_total": 2,
    "sent": true,
    "result_sent": false,
    "direction": "over",
@@ -135,7 +135,7 @@
    "n": 1,
    "ref": 0.0,
    "signal_score": "0-1",
-   "last_score": "0-1",
+   "last_score": "0-2",
    "stats_summary": "Isabetli Sut 5/8 (3-2) | Korner 8 | Sari Kart 1",
    "actual_odds": null,
    "actual_line": null
@@ -165,6 +165,34 @@
    "signal_score": "2-1",
    "last_score": "2-1",
    "stats_summary": "xG 0.89 | Isabetli Sut 5/9 (3-2) | Korner 9",
+   "actual_odds": null,
+   "actual_line": null
+  },
+  "fb_1794741|FB_SURPRIZ_200_PLUS": {
+   "key": "fb_1794741|FB_SURPRIZ_200_PLUS",
+   "sport": "football",
+   "match_id": "fb_1794741",
+   "match": "Le Havre - Strasbourg",
+   "league": "France Ligue 1",
+   "strategy": "FB_SURPRIZ_200_PLUS",
+   "pick": "2.00+ Açık Üst / Sıradaki Gol",
+   "band": [
+    2.0,
+    2.6
+   ],
+   "created": "2026-11-28T20:40:33.851999+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 1,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 1,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-1",
+   "last_score": "0-1",
+   "stats_summary": "xG 2.69 | Isabetli Sut 7/11 (1-6) | Korner 4 | Sari Kart 1",
    "actual_odds": null,
    "actual_line": null
   }
