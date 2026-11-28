@@ -243,11 +243,11 @@
     2.6
    ],
    "created": "2026-11-28T21:01:06.609834+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "lost",
+   "missing_runs": 3,
    "last_total": 1,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 1,
    "n": 1,
@@ -256,7 +256,10 @@
    "last_score": "0-1",
    "stats_summary": "Isabetli Sut 4/12 (2-2) | Korner 7 | Sari Kart 2",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 1,
+   "settled": "2026-11-28T21:35:27.565868+00:00",
+   "seg_avg": 0.0
   },
   "fb_1794743|FB_SURPRIZ_200_PLUS": {
    "key": "fb_1794743|FB_SURPRIZ_200_PLUS",
