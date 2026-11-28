@@ -41,11 +41,11 @@
     2.15
    ],
    "created": "2026-11-28T20:10:37.091144+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 6,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 5,
    "n": 1,
@@ -54,7 +54,10 @@
    "last_score": "2-4",
    "stats_summary": "Isabetli Sut 7/12 (2-5) | Korner 6 | Kirmizi Kart 1",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 6,
+   "settled": "2026-11-28T21:10:36.723001+00:00",
+   "seg_avg": 1.0
   },
   "fb_1785419|FB_IY1_00_BASKI": {
    "key": "fb_1785419|FB_IY1_00_BASKI",
@@ -99,7 +102,7 @@
    "created": "2026-11-28T20:15:35.146173+00:00",
    "status": "pending",
    "missing_runs": 0,
-   "last_total": 1,
+   "last_total": 2,
    "sent": true,
    "result_sent": false,
    "direction": "over",
@@ -107,7 +110,7 @@
    "n": 1,
    "ref": 0.0,
    "signal_score": "0-0",
-   "last_score": "1-0",
+   "last_score": "2-0",
    "stats_summary": "xG 0.83 | Isabetli Sut 3/10 (3-0) | Korner 7",
    "actual_odds": null,
    "actual_line": null
@@ -125,11 +128,11 @@
     2.6
    ],
    "created": "2026-11-28T20:15:36.349062+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 2,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 1,
    "n": 1,
@@ -138,7 +141,10 @@
    "last_score": "0-2",
    "stats_summary": "Isabetli Sut 5/8 (3-2) | Korner 8 | Sari Kart 1",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 2,
+   "settled": "2026-11-28T21:10:37.307849+00:00",
+   "seg_avg": 1.0
   },
   "fb_1794744|FB_ACIK_MAC_DEVAM_GOL": {
    "key": "fb_1794744|FB_ACIK_MAC_DEVAM_GOL",
@@ -155,7 +161,7 @@
    "created": "2026-11-28T20:20:34.898025+00:00",
    "status": "pending",
    "missing_runs": 0,
-   "last_total": 3,
+   "last_total": 4,
    "sent": true,
    "result_sent": false,
    "direction": "over",
@@ -163,7 +169,7 @@
    "n": 1,
    "ref": 0.0,
    "signal_score": "2-1",
-   "last_score": "2-1",
+   "last_score": "3-1",
    "stats_summary": "xG 0.89 | Isabetli Sut 5/9 (3-2) | Korner 9",
    "actual_odds": null,
    "actual_line": null
@@ -183,7 +189,7 @@
    "created": "2026-11-28T20:40:33.851999+00:00",
    "status": "pending",
    "missing_runs": 0,
-   "last_total": 1,
+   "last_total": 2,
    "sent": true,
    "result_sent": false,
    "direction": "over",
@@ -191,7 +197,7 @@
    "n": 1,
    "ref": 0.0,
    "signal_score": "0-1",
-   "last_score": "0-1",
+   "last_score": "0-2",
    "stats_summary": "xG 2.69 | Isabetli Sut 7/11 (1-6) | Korner 4 | Sari Kart 1",
    "actual_odds": null,
    "actual_line": null
@@ -277,6 +283,34 @@
    "signal_score": "1-1",
    "last_score": "1-1",
    "stats_summary": "xG 1.33 | Isabetli Sut 3/11 (2-1) | Korner 5 | Sari Kart 5",
+   "actual_odds": null,
+   "actual_line": null
+  },
+  "fb_1790287|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1790287|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1790287",
+   "match": "Cambuur - Sparta Rotterdam",
+   "league": "Netherlands Eredivisie",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-11-28T21:10:35.835682+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 3,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 3,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "2-1",
+   "last_score": "2-1",
+   "stats_summary": "Isabetli Sut 5/12 (2-3) | Korner 1",
    "actual_odds": null,
    "actual_line": null
   }
