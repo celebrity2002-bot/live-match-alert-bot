@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v2.9.7 - Gerçek Bülten Oranı/Çizgi Kaydı (set_odds) ve 2.00+ Ayrı Performans Raporu
+Canlı Sinyal Botu v2.9.8 - İkinci Yarı Yüksek Üst Kurgusu Kapatıldı, 2.00+ Erken 0-0 Kırılma Kurgusu Daraltıldı
 """
 import io
 import json
@@ -66,7 +66,7 @@ MAX_GOAL_DIFF_FOR_MOMENTUM = env_num("MAX_GOAL_DIFF_FOR_MOMENTUM", 2, int)
 MIN_IY1_00_XG = env_num("MIN_IY1_00_XG", 0.45, float)
 MIN_IY1_00_SOT = env_num("MIN_IY1_00_SOT", 2, int)
 MIN_IY1_00_ACTIVITY = env_num("MIN_IY1_00_ACTIVITY", 8, int)
-MIN_SURPRISE_XG = env_num("MIN_SURPRISE_XG", 0.65, float)
+MIN_SURPRISE_XG = env_num("MIN_SURPRISE_XG", 0.75, float)
 MIN_SURPRISE_SOT = env_num("MIN_SURPRISE_SOT", 3, int)
 MIN_SURPRISE_ACTIVITY = env_num("MIN_SURPRISE_ACTIVITY", 10, int)
 MIN_IY2_SOT = env_num("MIN_IY2_SOT", 3, int)
@@ -77,6 +77,7 @@ MIN_KG_TRAILING_SOT = env_num("MIN_KG_TRAILING_SOT", 2, int)
 
 # Düşük isabetli / kırılgan / yüksek varyanslı stratejiler varsayılan pasif
 DEFAULT_DISABLED = {
+    "FB_SURPRIZ_200_PLUS",
     "FB_IY2_00",
     "FB_TEK_FARK_70",
     "FB_GERIDEN_FARK2",
@@ -139,13 +140,11 @@ BB_Q4_MAX_POINTS = env_num("BB_Q4_MAX_POINTS", 8, int)
 BB_HT_HIGH = env_num("BB_HT_HIGH", 95, int)
 BB_HT_LOW = env_num("BB_HT_LOW", 70, int)
 
-# Futbol güncel kontrol dakikaları (1.65+ ve 2.00+ sürpriz pencereleri)
+# Futbol güncel kontrol dakikaları
 FB_IY1_00_MIN = env_num("FB_IY1_00_MIN", 20, int)
 FB_IY1_00_MAX = env_num("FB_IY1_00_MAX", 32, int)
 FB_SURPRISE_IY1_MIN = env_num("FB_SURPRISE_IY1_MIN", 18, int)
-FB_SURPRISE_IY1_MAX = env_num("FB_SURPRISE_IY1_MAX", 33, int)
-FB_SURPRISE_IY2_MIN = env_num("FB_SURPRISE_IY2_MIN", 50, int)
-FB_SURPRISE_IY2_MAX = env_num("FB_SURPRISE_IY2_MAX", 74, int)
+FB_SURPRISE_IY1_MAX = env_num("FB_SURPRISE_IY1_MAX", 32, int)
 FB_LATE_MIN = env_num("FB_LATE_MIN", 65, int)
 FB_LATE_MAX = env_num("FB_LATE_MAX", 80, int)
 FB_OPEN_MIN_GOALS = env_num("FB_OPEN_MIN_GOALS", 2, int)
@@ -316,7 +315,7 @@ def passes_fb_stat_filter(p, sd, st):
         xg_tot = st.get("xg_total")
         if sot_tot < MIN_SURPRISE_SOT or activity < MIN_SURPRISE_ACTIVITY:
             return False, (
-                f"SURPRIZ 2.00+ PAS — Kırılma baskısı yetersiz "
+                f"SURPRIZ 2.00+ PAS — Erken baskı yetersiz "
                 f"(isabetli şut {sot_tot}/{MIN_SURPRISE_SOT}, şut+korner {activity}/{MIN_SURPRISE_ACTIVITY})"
             )
         if xg_tot is not None and xg_tot < MIN_SURPRISE_XG:
@@ -545,7 +544,7 @@ def build_signal_card_png(p, sd, res, stat_line=None):
         draw.text((74, 68), "CANLI MAC TAKIP BOTU", fill=text_main, font=f_top)
         _draw_rounded_box(draw, (w - 230, 62, w - 74, 108), 18, pill_bg, outline=accent, width=2)
         if is_surprise:
-            b_txt = "2.00+ KIRILMA"
+            b_txt = "2.00+ ERKEN"
         elif sd.get("id") == "FB_IY1_00_BASKI":
             b_txt = "GOL OLUR"
         else:
@@ -588,7 +587,7 @@ def build_signal_card_png(p, sd, res, stat_line=None):
                 fill=accent,
             )
             if is_surprise:
-                main_title = "SURPRIZ 2.00+ KIRILMA"
+                main_title = "SURPRIZ 2.00+ ERKEN"
             elif sd.get("id") == "FB_IY1_00_BASKI":
                 main_title = "0-0 BASKI: GOL OLUR"
             elif sd.get("id") == "FB_KG_VAR_ACIK_MAC":
@@ -679,7 +678,7 @@ def stake_tl():
 
 def decay_risk_note(p, sd=None):
     if sd and sd.get("id") == "FB_SURPRIZ_200_PLUS":
-        return f"Yüksek Varyans — {SURPRISE_MIN_ODDS:.2f}+ açık çizgi varsa ve baskı sürüyorsa değerlendir, yoksa PAS"
+        return f"Yüksek Varyans — {SURPRISE_MIN_ODDS:.2f}+ açık çizgi varsa ve erken baskı sürüyorsa değerlendir, yoksa PAS"
     if p["sport"] == "football":
         if p.get("minute") is not None and p["minute"] >= 58:
             return f"Yüksek — oran {MIN_TARGET_ODDS:.2f} altındaysa veya kapalıysa PAS"
@@ -777,27 +776,15 @@ def fb_line(p):
 
 
 @strat("FB_SURPRIZ_200_PLUS", "football",
-       f"2.00+ Sürpriz Kırılma ({FB_SURPRISE_IY1_MIN}-{FB_SURPRISE_IY1_MAX}' 0-0 / {FB_SURPRISE_IY2_MIN}-{FB_SURPRISE_IY2_MAX}' açık)",
-       "⚡ 2.00+ SÜRPRİZ KIRILMA SINYALI", "2.00+ Açık Üst / Sıradaki Gol",
+       f"2.00+ Erken 0-0 Kırılma ({FB_SURPRISE_IY1_MIN}-{FB_SURPRISE_IY1_MAX}', 0-0)",
+       "⚡ 2.00+ ERKEN 0-0 KIRILMA", "2.00+ Açık 1.5/2.5 Üst",
        (SURPRISE_MIN_ODDS, SURPRISE_MAX_ODDS), is_special=True)
 def fb_surpriz_200_plus(p):
-    early_lock_break = fb_in(p, FB_SURPRISE_IY1_MIN, FB_SURPRISE_IY1_MAX) and p["total"] == 0
-    mid_open_break = (
-        fb_in(p, FB_SURPRISE_IY2_MIN, FB_SURPRISE_IY2_MAX)
-        and 1 <= p["total"] <= 2
-        and p["diff"] <= MAX_GOAL_DIFF_FOR_MOMENTUM
-    )
-    if early_lock_break:
+    if fb_in(p, FB_SURPRISE_IY1_MIN, FB_SURPRISE_IY1_MAX) and p["total"] == 0:
         return fb_res(
             p,
-            f"{fb_line(p)}\nErken 0-0 kilit kırılma baskısı — bültende 2.00+ çizgi/oran varsa sürpriz radarı",
-            market_hint=f"SURPRIZ 2.00+ | Erken 0-0 baski ({p['home']}-{p['away']})",
-        )
-    if mid_open_break:
-        return fb_res(
-            p,
-            f"{fb_line(p)}\nKopmamış maçta yüksek baskı — bültende açık {p['total'] + 1.5:.1f} Ust / 2.00+ çizgiyi kontrol et",
-            market_hint=f"SURPRIZ 2.00+ | Hedef: {p['total'] + 1.5:.1f} Ust ({p['home']}-{p['away']})",
+            f"{fb_line(p)}\nErken 0-0 kilit kırılma baskısı — bültende 2.00+ açık çizgi varsa sürpriz radarı",
+            market_hint="SURPRIZ 2.00+ | Erken 0-0 baski (0-0)",
         )
     return None
 
@@ -1351,7 +1338,7 @@ def main():
         l_txt = sys.argv[4] if len(sys.argv) > 4 else None
         set_actual_odds(state, q, o, l_txt)
     elif cmd == "test":
-        success = send_telegram("🤖 *Test Başarılı!* v2.9.7 aktif: Gerçek bülten oranı kaydı ve 2.00+ performans kıyası devrede.")
+        success = send_telegram("🤖 *Test Başarılı!* v2.9.8 aktif: İkinci yarı yüksek üst tuzağı kapatıldı, çekirdek kurgular devrede.")
         if success:
             log("Test mesajı Telegram'a başarıyla gönderildi!")
         else:
