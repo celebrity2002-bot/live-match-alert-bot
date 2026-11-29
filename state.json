@@ -865,7 +865,11 @@
    "actual_odds": null,
    "actual_line": null,
    "final_total": 4,
+<<<<<<< Updated upstream
    "settled": "2026-11-29T16:40:35.987073+00:00",
+=======
+   "settled": "2026-11-29T16:40:49.806865+00:00",
+>>>>>>> Stashed changes
    "seg_avg": 2.0
   },
   "fb_1799216|FB_ACIK_MAC_DEVAM_GOL": {
