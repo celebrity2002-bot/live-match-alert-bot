@@ -635,7 +635,7 @@
    "created": "2026-11-29T13:55:26.368411+00:00",
    "status": "pending",
    "missing_runs": 0,
-   "last_total": 1,
+   "last_total": 2,
    "sent": true,
    "result_sent": false,
    "direction": "over",
@@ -643,7 +643,7 @@
    "n": 1,
    "ref": 0.0,
    "signal_score": "0-0",
-   "last_score": "1-0",
+   "last_score": "1-1",
    "stats_summary": "Isabetli Sut 3/5 (1-2) | Korner 3 | Sari Kart 1",
    "actual_odds": null,
    "actual_line": null
