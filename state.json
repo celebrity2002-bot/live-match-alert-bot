@@ -15,7 +15,7 @@
    "created": "2026-11-29T17:10:40.252757+00:00",
    "status": "pending",
    "missing_runs": 0,
-   "last_total": 2,
+   "last_total": 3,
    "sent": true,
    "result_sent": false,
    "direction": "over",
@@ -23,7 +23,7 @@
    "n": 1,
    "ref": 0.0,
    "signal_score": "1-1",
-   "last_score": "1-1",
+   "last_score": "1-2",
    "stats_summary": "",
    "actual_odds": null,
    "actual_line": null
@@ -137,6 +137,34 @@
    "signal_score": "2-0",
    "last_score": "3-0",
    "stats_summary": "xG 1.40 | Isabetli Sut 4/10 (4-0) | Korner 2",
+   "actual_odds": null,
+   "actual_line": null
+  },
+  "fb_1798205|FB_IY1_00_BASKI": {
+   "key": "fb_1798205|FB_IY1_00_BASKI",
+   "sport": "football",
+   "match_id": "fb_1798205",
+   "match": "Standard Liege - Club Brugge",
+   "league": "Belgium Belgian Pro League",
+   "strategy": "FB_IY1_00_BASKI",
+   "pick": "0.5 / 1.5 / 2.5 Üst (Açık Çizgi)",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-11-29T18:00:54.156075+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 0,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 0,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-0",
+   "last_score": "0-0",
+   "stats_summary": "Isabetli Sut 4/7 (0-4) | Korner 4",
    "actual_odds": null,
    "actual_line": null
   }
