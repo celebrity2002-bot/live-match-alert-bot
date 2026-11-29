@@ -510,7 +510,7 @@
    ],
    "created": "2026-11-29T13:00:55.266070+00:00",
    "status": "pending",
-   "missing_runs": 0,
+   "missing_runs": 1,
    "last_total": 6,
    "sent": true,
    "result_sent": false,
@@ -537,11 +537,11 @@
     2.15
    ],
    "created": "2026-11-29T13:00:56.552611+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 2,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 0,
    "n": 1,
@@ -550,7 +550,10 @@
    "last_score": "1-1",
    "stats_summary": "Isabetli Sut 3/8 (0-3) | Korner 2",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 2,
+   "settled": "2026-11-29T14:30:51.109487+00:00",
+   "seg_avg": 2.0
   },
   "fb_1821057|FB_ACIK_MAC_DEVAM_GOL": {
    "key": "fb_1821057|FB_ACIK_MAC_DEVAM_GOL",
@@ -567,7 +570,7 @@
    "created": "2026-11-29T13:40:39.240259+00:00",
    "status": "pending",
    "missing_runs": 0,
-   "last_total": 4,
+   "last_total": 5,
    "sent": true,
    "result_sent": false,
    "direction": "over",
@@ -575,7 +578,7 @@
    "n": 1,
    "ref": 0.0,
    "signal_score": "1-3",
-   "last_score": "1-3",
+   "last_score": "1-4",
    "stats_summary": "Isabetli Sut 5/6 (1-4) | Korner 4",
    "actual_odds": null,
    "actual_line": null
@@ -689,6 +692,34 @@
    "signal_score": "2-0",
    "last_score": "2-2",
    "stats_summary": "Isabetli Sut 3/8 (3-0) | Korner 4",
+   "actual_odds": null,
+   "actual_line": null
+  },
+  "fb_1816777|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1816777|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1816777",
+   "match": "Felgueiras 1932 - FC Porto B",
+   "league": "Portugal Liga Portugal 2",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-11-29T14:30:50.148545+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "2-0",
+   "last_score": "2-0",
+   "stats_summary": "",
    "actual_odds": null,
    "actual_line": null
   }
