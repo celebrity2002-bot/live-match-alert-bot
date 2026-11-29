@@ -816,11 +816,11 @@
     2.15
    ],
    "created": "2026-11-29T15:15:42.722097+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 5,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -829,7 +829,10 @@
    "last_score": "2-3",
    "stats_summary": "xG 0.91 | Isabetli Sut 3/7 (0-3) | Korner 5 | Sari Kart 1",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 5,
+   "settled": "2026-11-29T16:15:37.559842+00:00",
+   "seg_avg": 3.0
   },
   "fb_1812753|FB_ACIK_MAC_DEVAM_GOL": {
    "key": "fb_1812753|FB_ACIK_MAC_DEVAM_GOL",
@@ -912,6 +915,34 @@
    "signal_score": "0-0",
    "last_score": "0-0",
    "stats_summary": "Isabetli Sut 2/6 (0-2) | Korner 3 | Sari Kart 2",
+   "actual_odds": null,
+   "actual_line": null
+  },
+  "fb_1870891|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1870891|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1870891",
+   "match": "Brighton U21 - Southampton U21",
+   "league": "England Premier League 2",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-11-29T16:15:36.651473+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "2-0",
+   "last_score": "2-0",
+   "stats_summary": "Isabetli Sut 6/10 (6-0) | Korner 7 | Sari Kart 2",
    "actual_odds": null,
    "actual_line": null
   }
