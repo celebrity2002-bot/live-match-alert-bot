@@ -664,11 +664,11 @@
     2.15
    ],
    "created": "2026-11-29T14:10:37.115381+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "lost",
+   "missing_runs": 3,
    "last_total": 2,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -677,7 +677,10 @@
    "last_score": "1-1",
    "stats_summary": "Isabetli Sut 6/7 (2-4) | Korner 3",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 2,
+   "settled": "2026-11-29T15:50:33.697228+00:00",
+   "seg_avg": 0.0
   },
   "fb_1912755|FB_ACIK_MAC_DEVAM_GOL": {
    "key": "fb_1912755|FB_ACIK_MAC_DEVAM_GOL",
