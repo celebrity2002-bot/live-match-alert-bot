@@ -323,11 +323,11 @@
     2.15
    ],
    "created": "2026-11-29T22:00:53.395560+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 3,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -336,7 +336,10 @@
    "last_score": "3-0",
    "stats_summary": "Isabetli Sut 3/8 (3-0) | Korner 2 | Sari Kart 1",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 3,
+   "settled": "2026-11-29T23:35:26.382780+00:00",
+   "seg_avg": 1.0
   },
   "fb_1708762|FB_ACIK_MAC_DEVAM_GOL": {
    "key": "fb_1708762|FB_ACIK_MAC_DEVAM_GOL",
@@ -352,7 +355,7 @@
    ],
    "created": "2026-11-29T22:50:34.339557+00:00",
    "status": "pending",
-   "missing_runs": 0,
+   "missing_runs": 1,
    "last_total": 4,
    "sent": true,
    "result_sent": false,
