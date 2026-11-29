@@ -446,7 +446,7 @@
    "created": "2026-11-29T12:05:26.390191+00:00",
    "status": "pending",
    "missing_runs": 0,
-   "last_total": 2,
+   "last_total": 4,
    "sent": true,
    "result_sent": false,
    "direction": "over",
@@ -454,7 +454,7 @@
    "n": 1,
    "ref": 0.0,
    "signal_score": "1-1",
-   "last_score": "1-1",
+   "last_score": "2-2",
    "stats_summary": "",
    "actual_odds": null,
    "actual_line": null
