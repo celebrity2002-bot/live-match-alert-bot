@@ -55,6 +55,62 @@
    "stats_summary": "xG 1.27 | Isabetli Sut 6/9 (3-3) | Korner 3 | Sari Kart 4",
    "actual_odds": null,
    "actual_line": null
+  },
+  "fb_1794745|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1794745|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1794745",
+   "match": "Toulouse - Rennes",
+   "league": "France Ligue 1",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-11-29T17:25:25.166834+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "2-0",
+   "last_score": "2-0",
+   "stats_summary": "xG 2.11 | Isabetli Sut 3/6 (3-0) | Korner 4 | Sari Kart 2",
+   "actual_odds": null,
+   "actual_line": null
+  },
+  "fb_1788613|FB_IY1_00_BASKI": {
+   "key": "fb_1788613|FB_IY1_00_BASKI",
+   "sport": "football",
+   "match_id": "fb_1788613",
+   "match": "Spartak Trnava - Trencin",
+   "league": "Slovakia Super Liga",
+   "strategy": "FB_IY1_00_BASKI",
+   "pick": "0.5 / 1.5 / 2.5 Üst (Açık Çizgi)",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-11-29T17:25:26.386990+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 0,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 0,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-0",
+   "last_score": "0-0",
+   "stats_summary": "Isabetli Sut 2/4 (2-0) | Korner 4",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
