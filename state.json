@@ -458,6 +458,34 @@
    "stats_summary": "",
    "actual_odds": null,
    "actual_line": null
+  },
+  "fb_1793672|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1793672|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1793672",
+   "match": "Everton - Liverpool",
+   "league": "England Premier League",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-11-29T12:40:33.822374+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "1-1",
+   "last_score": "1-1",
+   "stats_summary": "xG 1.06 | Isabetli Sut 3/8 (1-2) | Korner 4",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
