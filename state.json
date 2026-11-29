@@ -790,6 +790,62 @@
    "stats_summary": "xG 1.49 | Isabetli Sut 3/8 (1-2) | Korner 8 | Kirmizi Kart 1",
    "actual_odds": null,
    "actual_line": null
+  },
+  "fb_1793671|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1793671|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1793671",
+   "match": "Crystal Palace - Hull City",
+   "league": "England Premier League",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-11-29T15:15:42.722097+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-2",
+   "last_score": "0-2",
+   "stats_summary": "xG 0.91 | Isabetli Sut 3/7 (0-3) | Korner 5 | Sari Kart 1",
+   "actual_odds": null,
+   "actual_line": null
+  },
+  "fb_1812753|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1812753|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1812753",
+   "match": "Freiburg - RB Leipzig",
+   "league": "Germany Bundesliga",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-11-29T15:15:44.340569+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "2-0",
+   "last_score": "2-0",
+   "stats_summary": "xG 1.84 | Isabetli Sut 5/9 (2-3) | Korner 4 | Sari Kart 2",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
