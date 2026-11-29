@@ -1,3 +1,32 @@
 {
- "signals": {}
+ "signals": {
+  "fb_1885520|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1885520|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1885520",
+   "match": "Borac Banja Luka - FK Sarajevo",
+   "league": "Bosnia and Herzegovina Premier League",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-11-29T17:10:40.252757+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "1-1",
+   "last_score": "1-1",
+   "stats_summary": "",
+   "actual_odds": null,
+   "actual_line": null
+  }
+ }
 }
