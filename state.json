@@ -15,7 +15,7 @@
    "created": "2026-11-29T17:10:40.252757+00:00",
    "status": "pending",
    "missing_runs": 0,
-   "last_total": 3,
+   "last_total": 4,
    "sent": true,
    "result_sent": false,
    "direction": "over",
@@ -23,7 +23,7 @@
    "n": 1,
    "ref": 0.0,
    "signal_score": "1-1",
-   "last_score": "1-2",
+   "last_score": "2-2",
    "stats_summary": "",
    "actual_odds": null,
    "actual_line": null
@@ -42,7 +42,7 @@
    ],
    "created": "2026-11-29T17:15:32.986834+00:00",
    "status": "pending",
-   "missing_runs": 0,
+   "missing_runs": 1,
    "last_total": 4,
    "sent": true,
    "result_sent": false,
@@ -69,11 +69,11 @@
     2.15
    ],
    "created": "2026-11-29T17:25:25.166834+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 4,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -82,7 +82,10 @@
    "last_score": "3-1",
    "stats_summary": "xG 2.11 | Isabetli Sut 3/6 (3-0) | Korner 4 | Sari Kart 2",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 4,
+   "settled": "2026-11-29T18:30:47.023510+00:00",
+   "seg_avg": 2.0
   },
   "fb_1788613|FB_IY1_00_BASKI": {
    "key": "fb_1788613|FB_IY1_00_BASKI",
