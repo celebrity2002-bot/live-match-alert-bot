@@ -602,11 +602,11 @@
     2.15
    ],
    "created": "2026-11-29T13:45:35.892230+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 6,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -615,7 +615,10 @@
    "last_score": "4-2",
    "stats_summary": "",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 6,
+   "settled": "2026-11-29T15:10:38.409705+00:00",
+   "seg_avg": 4.0
   },
   "fb_1790266|FB_IY1_00_BASKI": {
    "key": "fb_1790266|FB_IY1_00_BASKI",
@@ -686,11 +689,11 @@
     2.15
    ],
    "created": "2026-11-29T14:10:38.267314+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 4,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -699,7 +702,10 @@
    "last_score": "2-2",
    "stats_summary": "Isabetli Sut 3/8 (3-0) | Korner 4",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 4,
+   "settled": "2026-11-29T15:10:38.904614+00:00",
+   "seg_avg": 2.0
   },
   "fb_1816777|FB_ACIK_MAC_DEVAM_GOL": {
    "key": "fb_1816777|FB_ACIK_MAC_DEVAM_GOL",
@@ -754,6 +760,34 @@
    "signal_score": "0-0",
    "last_score": "0-0",
    "stats_summary": "Isabetli Sut 3/5 (2-1) | Korner 3",
+   "actual_odds": null,
+   "actual_line": null
+  },
+  "fb_1794739|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1794739|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1794739",
+   "match": "Auxerre - Marseille",
+   "league": "France Ligue 1",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-11-29T15:10:37.026049+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-2",
+   "last_score": "0-2",
+   "stats_summary": "xG 1.49 | Isabetli Sut 3/8 (1-2) | Korner 8 | Kirmizi Kart 1",
    "actual_odds": null,
    "actual_line": null
   }
