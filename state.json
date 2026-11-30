@@ -554,6 +554,34 @@
    "stats_summary": "Isabetli Sut 4/5 (2-2) | Korner 4",
    "actual_odds": null,
    "actual_line": null
+  },
+  "fb_1785423|FB_COK_GOLLU_ERKEN": {
+   "key": "fb_1785423|FB_COK_GOLLU_ERKEN",
+   "sport": "football",
+   "match_id": "fb_1785423",
+   "match": "Lecce - Atalanta",
+   "league": "Italy Serie A",
+   "strategy": "FB_COK_GOLLU_ERKEN",
+   "pick": "Sıradaki Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.1
+   ],
+   "created": "2026-11-30T17:50:35.279952+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 3,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 3,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "1-2",
+   "last_score": "1-2",
+   "stats_summary": "xG 0.92 | Isabetli Sut 4/4 (2-2) | Korner 5",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
