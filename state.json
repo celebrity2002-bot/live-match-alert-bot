@@ -571,11 +571,11 @@
     2.1
    ],
    "created": "2026-11-30T17:50:35.279952+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "lost",
+   "missing_runs": 3,
    "last_total": 3,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 3,
    "n": 1,
@@ -584,7 +584,10 @@
    "last_score": "1-2",
    "stats_summary": "xG 0.92 | Isabetli Sut 4/4 (2-2) | Korner 5",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 3,
+   "settled": "2026-11-30T19:45:35.631182+00:00",
+   "seg_avg": 0.0
   },
   "fb_1821064|FB_ACIK_MAC_DEVAM_GOL": {
    "key": "fb_1821064|FB_ACIK_MAC_DEVAM_GOL",
@@ -629,7 +632,7 @@
    "created": "2026-11-30T18:45:35.865931+00:00",
    "status": "pending",
    "missing_runs": 0,
-   "last_total": 2,
+   "last_total": 3,
    "sent": true,
    "result_sent": false,
    "direction": "over",
@@ -637,7 +640,7 @@
    "n": 1,
    "ref": 0.0,
    "signal_score": "2-0",
-   "last_score": "2-0",
+   "last_score": "3-0",
    "stats_summary": "Isabetli Sut 4/10 (4-0) | Korner 3 | Kirmizi Kart 1",
    "actual_odds": null,
    "actual_line": null
