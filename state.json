@@ -602,11 +602,11 @@
     2.15
    ],
    "created": "2026-11-30T18:35:24.976317+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "lost",
+   "missing_runs": 3,
    "last_total": 2,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -615,7 +615,10 @@
    "last_score": "1-1",
    "stats_summary": "Isabetli Sut 5/10 (3-2) | Korner 2 | Sari Kart 1",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 2,
+   "settled": "2026-11-30T20:10:37.999292+00:00",
+   "seg_avg": 0.0
   },
   "fb_1800715|FB_ACIK_MAC_DEVAM_GOL": {
    "key": "fb_1800715|FB_ACIK_MAC_DEVAM_GOL",
@@ -701,6 +704,34 @@
    "signal_score": "1-1",
    "last_score": "1-1",
    "stats_summary": "Isabetli Sut 5/5 (4-1) | Korner 6 | Sari Kart 1",
+   "actual_odds": null,
+   "actual_line": null
+  },
+  "fb_1870875|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1870875|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1870875",
+   "match": "Leicester City U21 - Aston Villa U21",
+   "league": "England Premier League 2",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-11-30T20:10:36.615061+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "2-0",
+   "last_score": "2-0",
+   "stats_summary": "Isabetli Sut 4/5 (2-2) | Korner 7 | Kirmizi Kart 1",
    "actual_odds": null,
    "actual_line": null
   }
