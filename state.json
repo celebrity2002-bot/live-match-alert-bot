@@ -603,7 +603,7 @@
    ],
    "created": "2026-11-30T18:35:24.976317+00:00",
    "status": "pending",
-   "missing_runs": 1,
+   "missing_runs": 2,
    "last_total": 2,
    "sent": true,
    "result_sent": false,
@@ -630,11 +630,11 @@
     2.15
    ],
    "created": "2026-11-30T18:45:35.865931+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 3,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -643,7 +643,10 @@
    "last_score": "3-0",
    "stats_summary": "Isabetli Sut 4/10 (4-0) | Korner 3 | Kirmizi Kart 1",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 3,
+   "settled": "2026-11-30T20:05:27.498225+00:00",
+   "seg_avg": 1.0
   },
   "fb_1870876|FB_IY1_00_BASKI": {
    "key": "fb_1870876|FB_IY1_00_BASKI",
