@@ -478,11 +478,11 @@
     2.15
    ],
    "created": "2026-11-30T13:40:33.631481+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "lost",
+   "missing_runs": 3,
    "last_total": 2,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -491,7 +491,10 @@
    "last_score": "2-0",
    "stats_summary": "",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 2,
+   "settled": "2026-11-30T15:05:29.715294+00:00",
+   "seg_avg": 0.0
   }
  }
 }
