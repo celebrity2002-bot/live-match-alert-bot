@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v2.9.8 - İkinci Yarı Yüksek Üst Kurgusu Kapatıldı, 2.00+ Erken 0-0 Kırılma Kurgusu Daraltıldı
+Canlı Sinyal Botu v2.9.9 - Yalnızca Çekirdek Futbol Stratejileri (Açık Maç İvmesi + İlk Yarı 0-0 Baskı)
 """
 import io
 import json
@@ -51,7 +51,7 @@ def env_float_or_none(v):
 MODE = (os.getenv("BOT_MODE", "paper") or "paper").strip().lower()   # paper | live
 BANKROLL = env_num("BANKROLL_TL", 2000)
 STAKE_PCT = env_num("STAKE_PCT", 1.0)
-ENABLE_BASKETBALL = os.getenv("ENABLE_BASKETBALL", "1") == "1"
+ENABLE_BASKETBALL = os.getenv("ENABLE_BASKETBALL", "0") == "1"
 ENABLE_FOOTBALL = os.getenv("ENABLE_FOOTBALL", "1") == "1"
 ENABLE_STAT_FILTER = os.getenv("ENABLE_STAT_FILTER", "1") == "1"
 REQUIRE_STAT_FOR_00 = os.getenv("REQUIRE_STAT_FOR_00", "1") == "1"
@@ -75,14 +75,17 @@ MIN_KG_ACTIVITY = env_num("MIN_KG_ACTIVITY", 7, int)
 MIN_KG_TRAILING_SHOTS = env_num("MIN_KG_TRAILING_SHOTS", 3, int)
 MIN_KG_TRAILING_SOT = env_num("MIN_KG_TRAILING_SOT", 2, int)
 
-# Düşük isabetli / kırılgan / yüksek varyanslı stratejiler varsayılan pasif
+# Yalnızca Açık Maç İvmesi ve İlk Yarı 0-0 Baskı aktif; diğer tüm stratejiler pasif
 DEFAULT_DISABLED = {
+    "FB_COK_GOLLU_ERKEN",
     "FB_SURPRIZ_200_PLUS",
     "FB_IY2_00",
     "FB_TEK_FARK_70",
     "FB_GERIDEN_FARK2",
     "FB_KG_VAR_ACIK_MAC",
     "OZEL_FB_BASKI_SIKISMA",
+    "BB_HT_DUSUK_UST",
+    "BB_Q1_DUSUK_UST",
     "BB_Q4_YAKIN_UST",
     "BB_Q4_FARK_ALT",
     "OZEL_BB_BENCH_COKUS",
@@ -91,7 +94,7 @@ DEFAULT_DISABLED = {
 ENV_DISABLED = {x.strip().upper() for x in os.getenv("DISABLE_STRATEGIES", "").split(",") if x.strip()}
 DISABLED = DEFAULT_DISABLED | ENV_DISABLED
 
-# Her maçtan (futbol veya basketbol) en fazla 1 sinyal
+# Her maçtan en fazla 1 sinyal
 MAX_LIVE_PER_MATCH = env_num("MAX_LIVE_PER_MATCH", 1, int)
 SEND_RESULTS = (os.getenv("SEND_RESULTS", "on") or "on").strip().lower()
 HIDE_DISABLED_IN_SUMMARY = os.getenv("HIDE_DISABLED_IN_SUMMARY", "1") == "1"
@@ -1338,7 +1341,7 @@ def main():
         l_txt = sys.argv[4] if len(sys.argv) > 4 else None
         set_actual_odds(state, q, o, l_txt)
     elif cmd == "test":
-        success = send_telegram("🤖 *Test Başarılı!* v2.9.8 aktif: İkinci yarı yüksek üst tuzağı kapatıldı, çekirdek kurgular devrede.")
+        success = send_telegram("🤖 *Test Başarılı!* v2.9.9 aktif: Yalnızca Açık Maç İvmesi ve İlk Yarı 0-0 Baskı devrede.")
         if success:
             log("Test mesajı Telegram'a başarıyla gönderildi!")
         else:
