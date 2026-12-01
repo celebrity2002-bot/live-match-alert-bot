@@ -805,6 +805,34 @@
    "final_total": 3,
    "settled": "2026-12-01T12:05:28.227138+00:00",
    "seg_avg": 1.0
+  },
+  "fb_1873650|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1873650|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1873650",
+   "match": "Johor Darul Ta'zim FC - Daejeon Citizen",
+   "league": "Asia AFC Champions League Elite: East",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-01T12:50:32.187320+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "1-1",
+   "last_score": "1-1",
+   "stats_summary": "Isabetli Sut 4/8 (4-0) | Korner 2 | Sari Kart 1",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
