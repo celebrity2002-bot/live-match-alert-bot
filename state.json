@@ -892,6 +892,34 @@
    "stats_summary": "Isabetli Sut 3/7 (0-3) | Korner 4",
    "actual_odds": null,
    "actual_line": null
+  },
+  "fb_1800691|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1800691|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1800691",
+   "match": "Maccabi Petach Tikva - Hapoel Petah Tikva",
+   "league": "Israel Premier League",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-01T18:31:01.233420+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "1-1",
+   "last_score": "1-1",
+   "stats_summary": "Isabetli Sut 5/11 (2-3) | Korner 5",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
