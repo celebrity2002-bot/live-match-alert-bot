@@ -1032,7 +1032,7 @@
    "created": "2026-12-01T20:30:47.413434+00:00",
    "status": "pending",
    "missing_runs": 0,
-   "last_total": 4,
+   "last_total": 5,
    "sent": true,
    "result_sent": false,
    "direction": "over",
@@ -1040,7 +1040,7 @@
    "n": 1,
    "ref": 0.0,
    "signal_score": "1-1",
-   "last_score": "2-2",
+   "last_score": "2-3",
    "stats_summary": "",
    "actual_odds": null,
    "actual_line": null
