@@ -975,7 +975,7 @@
    ],
    "created": "2026-12-01T20:15:36.243865+00:00",
    "status": "pending",
-   "missing_runs": 0,
+   "missing_runs": 1,
    "last_total": 2,
    "sent": true,
    "result_sent": false,
