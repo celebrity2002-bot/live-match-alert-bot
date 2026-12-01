@@ -864,6 +864,34 @@
    "stats_summary": "",
    "actual_odds": null,
    "actual_line": null
+  },
+  "fb_1800687|FB_IY1_00_BASKI": {
+   "key": "fb_1800687|FB_IY1_00_BASKI",
+   "sport": "football",
+   "match_id": "fb_1800687",
+   "match": "Ironi Tiberias - Hapoel Ramat Gan",
+   "league": "Israel Premier League",
+   "strategy": "FB_IY1_00_BASKI",
+   "pick": "0.5 / 1.5 / 2.5 Üst (Açık Çizgi)",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-01T17:50:38.858065+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 0,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 0,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-0",
+   "last_score": "0-0",
+   "stats_summary": "Isabetli Sut 3/7 (0-3) | Korner 4",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
