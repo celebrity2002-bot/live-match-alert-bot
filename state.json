@@ -1146,6 +1146,34 @@
    "final_total": 6,
    "settled": "2026-12-02T19:05:31.249330+00:00",
    "seg_avg": 4.0
+  },
+  "fb_1793665|FB_IY1_00_BASKI": {
+   "key": "fb_1793665|FB_IY1_00_BASKI",
+   "sport": "football",
+   "match_id": "fb_1793665",
+   "match": "Hull City - Nottingham Forest",
+   "league": "England Premier League",
+   "strategy": "FB_IY1_00_BASKI",
+   "pick": "0.5 / 1.5 / 2.5 Üst (Açık Çizgi)",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-02T19:50:37.352825+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 0,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 0,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-0",
+   "last_score": "0-0",
+   "stats_summary": "xG 0.68 | Isabetli Sut 4/6 (2-2) | Korner 2",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
