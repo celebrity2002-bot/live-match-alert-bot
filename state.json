@@ -1067,11 +1067,11 @@
     2.15
    ],
    "created": "2026-12-02T11:05:40.608803+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 4,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 3,
    "n": 1,
@@ -1080,7 +1080,10 @@
    "last_score": "2-2",
    "stats_summary": "Isabetli Sut 4/6 (2-2) | Korner 6 | Sari Kart 1",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 4,
+   "settled": "2026-12-02T12:05:29.410377+00:00",
+   "seg_avg": 1.0
   }
  }
 }
