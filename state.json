@@ -1115,6 +1115,34 @@
    "final_total": 2,
    "settled": "2026-12-02T14:20:34.321825+00:00",
    "seg_avg": 2.0
+  },
+  "fb_1885525|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1885525|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1885525",
+   "match": "FK Sarajevo - FK Velez Mostar",
+   "league": "Bosnia and Herzegovina Premier League",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-02T17:45:40.826102+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "2-0",
+   "last_score": "2-0",
+   "stats_summary": "",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
