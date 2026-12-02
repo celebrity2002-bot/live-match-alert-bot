@@ -1098,11 +1098,11 @@
     2.15
    ],
    "created": "2026-12-02T12:35:26.638081+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 2,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 0,
    "n": 1,
@@ -1111,7 +1111,10 @@
    "last_score": "1-1",
    "stats_summary": "Isabetli Sut 3/6 (3-0) | Korner 3",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 2,
+   "settled": "2026-12-02T14:20:34.321825+00:00",
+   "seg_avg": 2.0
   }
  }
 }
