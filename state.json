@@ -1161,7 +1161,7 @@
    ],
    "created": "2026-12-02T19:50:37.352825+00:00",
    "status": "pending",
-   "missing_runs": 0,
+   "missing_runs": 1,
    "last_total": 2,
    "sent": true,
    "result_sent": false,
@@ -1189,7 +1189,7 @@
    ],
    "created": "2026-12-02T20:05:27.613049+00:00",
    "status": "pending",
-   "missing_runs": 1,
+   "missing_runs": 2,
    "last_total": 3,
    "sent": true,
    "result_sent": false,
@@ -1216,11 +1216,11 @@
     2.15
    ],
    "created": "2026-12-02T20:40:36.182119+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "lost",
+   "missing_runs": 3,
    "last_total": 2,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -1229,7 +1229,10 @@
    "last_score": "2-0",
    "stats_summary": "xG 1.12 | Isabetli Sut 3/8 (3-0) | Korner 4",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 2,
+   "settled": "2026-12-02T21:35:26.805173+00:00",
+   "seg_avg": 0.0
   }
  }
 }
