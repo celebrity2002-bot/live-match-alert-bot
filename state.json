@@ -1084,6 +1084,34 @@
    "final_total": 4,
    "settled": "2026-12-02T12:05:29.410377+00:00",
    "seg_avg": 1.0
+  },
+  "fb_1873663|FB_IY1_00_BASKI": {
+   "key": "fb_1873663|FB_IY1_00_BASKI",
+   "sport": "football",
+   "match_id": "fb_1873663",
+   "match": "Port FC - Kashima Antlers",
+   "league": "Asia AFC Champions League Elite: East",
+   "strategy": "FB_IY1_00_BASKI",
+   "pick": "0.5 / 1.5 / 2.5 Üst (Açık Çizgi)",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-02T12:35:26.638081+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 0,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 0,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-0",
+   "last_score": "0-0",
+   "stats_summary": "Isabetli Sut 3/6 (3-0) | Korner 3",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
