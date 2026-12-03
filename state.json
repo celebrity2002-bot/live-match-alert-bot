@@ -1239,6 +1239,62 @@
    "final_total": 2,
    "settled": "2026-12-02T21:35:26.805173+00:00",
    "seg_avg": 0.0
+  },
+  "fb_1708767|FB_IY1_00_BASKI": {
+   "key": "fb_1708767|FB_IY1_00_BASKI",
+   "sport": "football",
+   "match_id": "fb_1708767",
+   "match": "RB Bragantino - Fluminense",
+   "league": "Brazil Serie A",
+   "strategy": "FB_IY1_00_BASKI",
+   "pick": "0.5 / 1.5 / 2.5 Üst (Açık Çizgi)",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-03T01:01:07.102189+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 0,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 0,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-0",
+   "last_score": "0-0",
+   "stats_summary": "Isabetli Sut 3/8 (2-1) | Korner 3",
+   "actual_odds": null,
+   "actual_line": null
+  },
+  "fb_1708759|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1708759|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1708759",
+   "match": "Santos FC - Botafogo FR",
+   "league": "Brazil Serie A",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-03T01:01:08.725089+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "2-0",
+   "last_score": "2-0",
+   "stats_summary": "Isabetli Sut 5/8 (5-0) | Korner 6",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
