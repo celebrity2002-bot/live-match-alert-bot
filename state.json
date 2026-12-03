@@ -1323,6 +1323,34 @@
    "stats_summary": "Isabetli Sut 2/6 (1-1) | Korner 5",
    "actual_odds": null,
    "actual_line": null
+  },
+  "fb_1708782|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1708782|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1708782",
+   "match": "Bahia - Atletico MG",
+   "league": "Brazil Serie A",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-03T01:15:36.859027+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "1-1",
+   "last_score": "1-1",
+   "stats_summary": "Isabetli Sut 3/6 (1-2) | Korner 4 | Sari Kart 1",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
