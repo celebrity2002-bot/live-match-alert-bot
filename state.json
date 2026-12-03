@@ -1456,6 +1456,34 @@
    "final_total": 3,
    "settled": "2026-12-03T12:05:41.081623+00:00",
    "seg_avg": 1.0
+  },
+  "fb_1901374|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1901374|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1901374",
+   "match": "Al-Jazira - Al-Ain",
+   "league": "United Arab Emirates Pro League",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-03T16:40:40.721241+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "2-0",
+   "last_score": "2-0",
+   "stats_summary": "Isabetli Sut 3/8 (2-1) | Korner 5 | Sari Kart 1",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
