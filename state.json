@@ -1253,11 +1253,11 @@
     2.15
    ],
    "created": "2026-12-03T01:01:07.102189+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 2,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 0,
    "n": 1,
@@ -1266,7 +1266,10 @@
    "last_score": "2-0",
    "stats_summary": "Isabetli Sut 3/8 (2-1) | Korner 3",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 2,
+   "settled": "2026-12-03T02:45:31.550379+00:00",
+   "seg_avg": 2.0
   },
   "fb_1708759|FB_ACIK_MAC_DEVAM_GOL": {
    "key": "fb_1708759|FB_ACIK_MAC_DEVAM_GOL",
@@ -1343,11 +1346,11 @@
     2.15
    ],
    "created": "2026-12-03T01:15:36.859027+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 3,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -1356,7 +1359,10 @@
    "last_score": "2-1",
    "stats_summary": "Isabetli Sut 3/6 (1-2) | Korner 4 | Sari Kart 1",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 3,
+   "settled": "2026-12-03T02:45:31.983618+00:00",
+   "seg_avg": 1.0
   },
   "fb_1708780|FB_ACIK_MAC_DEVAM_GOL": {
    "key": "fb_1708780|FB_ACIK_MAC_DEVAM_GOL",
@@ -1371,11 +1377,11 @@
     2.15
    ],
    "created": "2026-12-03T01:20:33.514349+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "lost",
+   "missing_runs": 3,
    "last_total": 2,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -1384,7 +1390,10 @@
    "last_score": "1-1",
    "stats_summary": "Isabetli Sut 4/8 (3-1) | Korner 2 | Sari Kart 3",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 2,
+   "settled": "2026-12-03T02:45:32.356164+00:00",
+   "seg_avg": 0.0
   },
   "fb_1708755|FB_ACIK_MAC_DEVAM_GOL": {
    "key": "fb_1708755|FB_ACIK_MAC_DEVAM_GOL",
