@@ -1283,7 +1283,7 @@
    "created": "2026-12-03T01:01:08.725089+00:00",
    "status": "pending",
    "missing_runs": 0,
-   "last_total": 4,
+   "last_total": 3,
    "sent": true,
    "result_sent": false,
    "direction": "over",
@@ -1291,7 +1291,7 @@
    "n": 1,
    "ref": 0.0,
    "signal_score": "2-0",
-   "last_score": "4-0",
+   "last_score": "3-0",
    "stats_summary": "Isabetli Sut 5/8 (5-0) | Korner 6",
    "actual_odds": null,
    "actual_line": null
