@@ -1351,6 +1351,62 @@
    "stats_summary": "Isabetli Sut 3/6 (1-2) | Korner 4 | Sari Kart 1",
    "actual_odds": null,
    "actual_line": null
+  },
+  "fb_1708780|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1708780|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1708780",
+   "match": "Athletico Paranaense - Sao Paulo",
+   "league": "Brazil Serie A",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-03T01:20:33.514349+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "1-1",
+   "last_score": "1-1",
+   "stats_summary": "Isabetli Sut 4/8 (3-1) | Korner 2 | Sari Kart 3",
+   "actual_odds": null,
+   "actual_line": null
+  },
+  "fb_1708755|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1708755|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1708755",
+   "match": "Vasco da Gama - Vitoria",
+   "league": "Brazil Serie A",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-03T01:20:34.619861+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "2-0",
+   "last_score": "2-0",
+   "stats_summary": "Isabetli Sut 4/9 (2-2) | Korner 9 | Sari Kart 2",
+   "actual_odds": null,
+   "actual_line": null
   }
  }
 }
