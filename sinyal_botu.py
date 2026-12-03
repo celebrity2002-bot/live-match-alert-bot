@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v2.9.9 - Yalnızca Çekirdek Futbol Stratejileri (Açık Maç İvmesi + İlk Yarı 0-0 Baskı)
+Canlı Sinyal Botu v3.0.0 - Kayıp Analizi Sonrası 0-0 Baskı (20-29') ve Dengeli/Geç İvme Filtreleri
 """
 import io
 import json
@@ -60,12 +60,12 @@ MIN_TARGET_ODDS = env_num("MIN_TARGET_ODDS", 1.65, float)
 SURPRISE_MIN_ODDS = env_num("SURPRISE_MIN_ODDS", 2.00, float)
 SURPRISE_MAX_ODDS = env_num("SURPRISE_MAX_ODDS", 2.60, float)
 MIN_TOTAL_XG = env_num("MIN_TOTAL_XG", 0.55, float)
-MIN_OPEN_MATCH_XG = env_num("MIN_OPEN_MATCH_XG", 0.85, float)
-MIN_OPEN_MATCH_ACTIVITY = env_num("MIN_OPEN_MATCH_ACTIVITY", 10, int)
+MIN_OPEN_MATCH_XG = env_num("MIN_OPEN_MATCH_XG", 0.90, float)
+MIN_OPEN_MATCH_ACTIVITY = env_num("MIN_OPEN_MATCH_ACTIVITY", 11, int)
 MAX_GOAL_DIFF_FOR_MOMENTUM = env_num("MAX_GOAL_DIFF_FOR_MOMENTUM", 2, int)
-MIN_IY1_00_XG = env_num("MIN_IY1_00_XG", 0.45, float)
-MIN_IY1_00_SOT = env_num("MIN_IY1_00_SOT", 2, int)
-MIN_IY1_00_ACTIVITY = env_num("MIN_IY1_00_ACTIVITY", 8, int)
+MIN_IY1_00_XG = env_num("MIN_IY1_00_XG", 0.55, float)
+MIN_IY1_00_SOT = env_num("MIN_IY1_00_SOT", 3, int)
+MIN_IY1_00_ACTIVITY = env_num("MIN_IY1_00_ACTIVITY", 10, int)
 MIN_SURPRISE_XG = env_num("MIN_SURPRISE_XG", 0.75, float)
 MIN_SURPRISE_SOT = env_num("MIN_SURPRISE_SOT", 3, int)
 MIN_SURPRISE_ACTIVITY = env_num("MIN_SURPRISE_ACTIVITY", 10, int)
@@ -116,7 +116,7 @@ ALLOWED_FOOTBALL_KEYWORDS = {
 
 default_blocked_football_keywords = (
     "ghana,nigeria,kenya,tanzania,uganda,zambia,ethiopia,rwanda,"
-    "reserve,reserves,u19,u21,youth"
+    "reserve,reserves,u19,u21,u23,youth,women,fem"
 )
 BLOCKED_FOOTBALL_KEYWORDS = {
     x.strip().lower()
@@ -145,7 +145,7 @@ BB_HT_LOW = env_num("BB_HT_LOW", 70, int)
 
 # Futbol güncel kontrol dakikaları
 FB_IY1_00_MIN = env_num("FB_IY1_00_MIN", 20, int)
-FB_IY1_00_MAX = env_num("FB_IY1_00_MAX", 32, int)
+FB_IY1_00_MAX = env_num("FB_IY1_00_MAX", 29, int)
 FB_SURPRISE_IY1_MIN = env_num("FB_SURPRISE_IY1_MIN", 18, int)
 FB_SURPRISE_IY1_MAX = env_num("FB_SURPRISE_IY1_MAX", 32, int)
 FB_LATE_MIN = env_num("FB_LATE_MIN", 65, int)
@@ -349,15 +349,17 @@ def passes_fb_stat_filter(p, sd, st):
             sot_tot = st.get("sot_total", 0)
             activity = st.get("shots_total", 0) + st.get("corners_total", 0)
             xg_tot = st.get("xg_total")
-            min_act = MIN_OPEN_MATCH_ACTIVITY if sid == "FB_ACIK_MAC_DEVAM_GOL" else max(7, MIN_OPEN_MATCH_ACTIVITY - 2)
-            min_sot = 3 if sid == "FB_ACIK_MAC_DEVAM_GOL" else 2
+            is_balanced_or_late = (p.get("home") == p.get("away")) or ((p.get("minute") or 0) >= 42)
+            min_act = (MIN_OPEN_MATCH_ACTIVITY + 2) if is_balanced_or_late else MIN_OPEN_MATCH_ACTIVITY
+            min_sot = 4 if is_balanced_or_late else 3
+            min_xg = max(MIN_OPEN_MATCH_XG, 1.05) if is_balanced_or_late else MIN_OPEN_MATCH_XG
             if sot_tot < min_sot or activity < min_act:
                 return False, (
                     f"İvme üretim filtresi (isabetli şut {sot_tot}/{min_sot}, "
                     f"şut+korner {activity}/{min_act})"
                 )
-            if xg_tot is not None and xg_tot < MIN_OPEN_MATCH_XG:
-                return False, f"İvme xG filtresi (xG {xg_tot:.2f}/{MIN_OPEN_MATCH_XG:.2f})"
+            if xg_tot is not None and xg_tot < min_xg:
+                return False, f"İvme xG filtresi (xG {xg_tot:.2f}/{min_xg:.2f})"
         return True, None
 
     if sid == "FB_KG_VAR_ACIK_MAC":
@@ -683,8 +685,8 @@ def decay_risk_note(p, sd=None):
     if sd and sd.get("id") == "FB_SURPRIZ_200_PLUS":
         return f"Yüksek Varyans — {SURPRISE_MIN_ODDS:.2f}+ açık çizgi varsa ve erken baskı sürüyorsa değerlendir, yoksa PAS"
     if p["sport"] == "football":
-        if p.get("minute") is not None and p["minute"] >= 58:
-            return f"Yüksek — oran {MIN_TARGET_ODDS:.2f} altındaysa veya kapalıysa PAS"
+        if p.get("minute") is not None and p["minute"] >= 42:
+            return f"Yüksek — geç/dengeli an; oran {MIN_TARGET_ODDS:.2f} altındaysa veya kapalıysa PAS"
         return f"Orta — 0.5 kapalıysa açık 1.5/2.5 Üst ({MIN_TARGET_ODDS:.2f}+) kontrol et, düşükse PAS"
     return f"Orta — çizgi/oran {MIN_TARGET_ODDS:.2f} bandındaysa değerlendir, düşükse PAS"
 
@@ -1341,7 +1343,7 @@ def main():
         l_txt = sys.argv[4] if len(sys.argv) > 4 else None
         set_actual_odds(state, q, o, l_txt)
     elif cmd == "test":
-        success = send_telegram("🤖 *Test Başarılı!* v2.9.9 aktif: Yalnızca Açık Maç İvmesi ve İlk Yarı 0-0 Baskı devrede.")
+        success = send_telegram("🤖 *Test Başarılı!* v3.0.0 aktif: 0-0 baskı (20-29') ve dengeli/geç ivme filtreleri güncellendi.")
         if success:
             log("Test mesajı Telegram'a başarıyla gönderildi!")
         else:
