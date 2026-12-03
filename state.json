@@ -1254,7 +1254,7 @@
    ],
    "created": "2026-12-03T01:01:07.102189+00:00",
    "status": "pending",
-   "missing_runs": 1,
+   "missing_runs": 2,
    "last_total": 2,
    "sent": true,
    "result_sent": false,
@@ -1281,11 +1281,11 @@
     2.15
    ],
    "created": "2026-12-03T01:01:08.725089+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 3,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -1294,7 +1294,10 @@
    "last_score": "3-0",
    "stats_summary": "Isabetli Sut 5/8 (5-0) | Korner 6",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 3,
+   "settled": "2026-12-03T02:40:36.981325+00:00",
+   "seg_avg": 1.0
   },
   "fb_1708751|FB_IY1_00_BASKI": {
    "key": "fb_1708751|FB_IY1_00_BASKI",
@@ -1341,7 +1344,7 @@
    ],
    "created": "2026-12-03T01:15:36.859027+00:00",
    "status": "pending",
-   "missing_runs": 1,
+   "missing_runs": 2,
    "last_total": 3,
    "sent": true,
    "result_sent": false,
@@ -1369,7 +1372,7 @@
    ],
    "created": "2026-12-03T01:20:33.514349+00:00",
    "status": "pending",
-   "missing_runs": 1,
+   "missing_runs": 2,
    "last_total": 2,
    "sent": true,
    "result_sent": false,
@@ -1396,11 +1399,11 @@
     2.15
    ],
    "created": "2026-12-03T01:20:34.619861+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 3,
    "sent": true,
-   "result_sent": false,
+   "result_sent": true,
    "direction": "over",
    "base": 2,
    "n": 1,
@@ -1409,7 +1412,10 @@
    "last_score": "3-0",
    "stats_summary": "Isabetli Sut 4/9 (2-2) | Korner 9 | Sari Kart 2",
    "actual_odds": null,
-   "actual_line": null
+   "actual_line": null,
+   "final_total": 3,
+   "settled": "2026-12-03T02:40:37.305887+00:00",
+   "seg_avg": 1.0
   }
  }
 }
