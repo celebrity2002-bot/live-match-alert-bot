@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v3.0.0 - Kayıp Analizi Sonrası 0-0 Baskı (20-29') ve Dengeli/Geç İvme Filtreleri
+Canlı Sinyal Botu v4.0.0 - Güven Skoru, VIP Filtre, Sahte Baskı, Momentum, Gol Olasılığı, EV, ROI ve Neon PNG Kart
 """
+import csv
 import io
 import json
 import os
@@ -27,6 +28,8 @@ except Exception:
 # ------------------------------------------------------------------
 BASE = Path(__file__).resolve().parent
 STATE_PATH = BASE / "state.json"
+MOMENTUM_PATH = BASE / "momentum.json"
+HISTORY_CSV_PATH = BASE / "signal_history.csv"
 
 TOKEN = os.getenv("TELEGRAM_TOKEN", "").strip()
 CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
@@ -48,9 +51,14 @@ def env_float_or_none(v):
         return None
 
 
+def clamp(val, lo, hi):
+    return max(lo, min(hi, val))
+
+
 MODE = (os.getenv("BOT_MODE", "paper") or "paper").strip().lower()   # paper | live
 BANKROLL = env_num("BANKROLL_TL", 2000)
 STAKE_PCT = env_num("STAKE_PCT", 1.0)
+VIP_ONLY = os.getenv("VIP_ONLY", "0") == "1"
 ENABLE_BASKETBALL = os.getenv("ENABLE_BASKETBALL", "0") == "1"
 ENABLE_FOOTBALL = os.getenv("ENABLE_FOOTBALL", "1") == "1"
 ENABLE_STAT_FILTER = os.getenv("ENABLE_STAT_FILTER", "1") == "1"
@@ -180,7 +188,7 @@ def log(msg):
 
 
 # ------------------------------------------------------------------
-# STATE
+# STATE & MOMENTUM STORAGE
 # ------------------------------------------------------------------
 def load_state():
     if STATE_PATH.exists():
@@ -193,6 +201,21 @@ def load_state():
 
 def save_state(state):
     STATE_PATH.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def load_momentum_store():
+    if MOMENTUM_PATH.exists():
+        try:
+            data = json.loads(MOMENTUM_PATH.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                return data
+        except Exception as exc:
+            log(f"momentum.json okunamadı, yeni oluşturuluyor: {exc}")
+    return {}
+
+
+def save_momentum_store(store):
+    MOMENTUM_PATH.write_text(json.dumps(store, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 # ------------------------------------------------------------------
@@ -308,8 +331,180 @@ def format_fb_stat_line(st):
     return " | ".join(parts)
 
 
+# ------------------------------------------------------------------
+# V4.0 EK KATMANLAR: SAHTE BASKI, MOMENTUM, OLASILIK, GÜVEN SKORU, EV
+# ------------------------------------------------------------------
+def fake_pressure_filter(st):
+    """Yüksek şut/aktivite üretimine karşın düşük xG durumlarını yakalar."""
+    if not st:
+        return False, None
+    shots_tot = st.get("shots_total", 0)
+    corners_tot = st.get("corners_total", 0)
+    activity = shots_tot + corners_tot
+    xg_tot = st.get("xg_total")
+    if xg_tot is not None:
+        if (shots_tot >= 12 and xg_tot <= 0.45) or (activity >= 16 and xg_tot <= 0.55):
+            return True, f"Sahte baskı tespit edildi ({shots_tot} şut, {corners_tot} korner, {xg_tot:.2f} xG)"
+    return False, None
+
+
+def update_momentum(momentum_store, p, st):
+    """momentum.json içinde {xg, shots, corners} saklar ve artış farkından 0-100 momentum skoru üretir."""
+    match_id = p.get("match_id")
+    cur_xg = round(float(st["xg_total"]), 2) if (st and st.get("xg_total") is not None) else 0.0
+    cur_shots = int(st.get("shots_total", 0)) if st else 0
+    cur_corners = int(st.get("corners_total", 0)) if st else 0
+
+    prev = momentum_store.get(match_id) if match_id else None
+    if isinstance(prev, dict):
+        prev_xg = env_float_or_none(prev.get("xg"))
+        prev_shots = num(prev.get("shots"))
+        prev_corners = num(prev.get("corners"))
+        d_xg = max(0.0, cur_xg - prev_xg) if prev_xg is not None else 0.0
+        d_shots = max(0, cur_shots - prev_shots) if prev_shots is not None else 0
+        d_corners = max(0, cur_corners - prev_corners) if prev_corners is not None else 0
+    else:
+        # İlk gözlemde mevcut üretim yoğunluğuna göre makul başlangıç ivmesi hesaplanır
+        d_xg = min(0.45, cur_xg * 0.35)
+        d_shots = min(4, cur_shots // 3)
+        d_corners = min(2, cur_corners // 3)
+
+    raw_score = (d_xg * 95.0) + (d_shots * 11.0) + (d_corners * 9.0)
+    if st:
+        raw_score += min(18, st.get("sot_total", 0) * 3)
+    score = int(round(clamp(raw_score, 0, 100)))
+
+    if score <= 30:
+        band_label = "Düşük"
+    elif score <= 60:
+        band_label = "Orta"
+    else:
+        band_label = "Yüksek"
+
+    if match_id:
+        momentum_store[match_id] = {
+            "xg": cur_xg,
+            "shots": cur_shots,
+            "corners": cur_corners,
+            "momentum_score": score,
+            "momentum_label": band_label,
+            "updated": datetime.now(timezone.utc).isoformat(),
+        }
+
+    return score, band_label
+
+
+def goal_probability(p, st, momentum_score=40):
+    """Kural bazlı 15 ve 30 dakikada sıradaki gol olasılığı (%)."""
+    xg_tot = st.get("xg_total") if st else None
+    sot_tot = st.get("sot_total", 0) if st else 0
+    shots_tot = st.get("shots_total", 0) if st else 0
+    corners_tot = st.get("corners_total", 0) if st else 0
+    minute = p.get("minute") if p.get("minute") is not None else 35
+    diff = p.get("diff", 0)
+
+    xg_val = xg_tot if xg_tot is not None else min(2.2, (shots_tot * 0.08) + (sot_tot * 0.14))
+    rate_per_min = (xg_val / max(minute, 15)) * 1.15
+    rate_per_min += (sot_tot * 0.0022) + (corners_tot * 0.0012) + ((momentum_score - 50) * 0.00018)
+    if diff == 0:
+        rate_per_min += 0.0020
+    elif diff >= 2:
+        rate_per_min -= 0.0025
+
+    rate_per_min = clamp(rate_per_min, 0.006, 0.065)
+    p15 = int(round(clamp((1.0 - ((1.0 - rate_per_min) ** 15)) * 100.0, 28, 92)))
+    p30 = int(round(clamp((1.0 - ((1.0 - rate_per_min) ** 30)) * 100.0, max(p15 + 8, 45), 97)))
+    return p15, p30
+
+
+def calculate_signal_score(p, sd, st, momentum_score=40):
+    """0-100 arası güven skoru ve VIP/Güçlü/Düşük etiketi üretir."""
+    xg_tot = st.get("xg_total") if st else None
+    sot_tot = st.get("sot_total", 0) if st else 0
+    shots_tot = st.get("shots_total", 0) if st else 0
+    corners_tot = st.get("corners_total", 0) if st else 0
+    rc_tot = st.get("rc_total", 0) if st else 0
+    minute = p.get("minute") if p.get("minute") is not None else 30
+    diff = p.get("diff", 0)
+
+    score = 52.0
+
+    # 1. Strateji uyumu
+    if sd.get("id") in ("FB_ACIK_MAC_DEVAM_GOL", "FB_IY1_00_BASKI"):
+        score += 10.0
+
+    # 2. Total xG katkısı
+    if xg_tot is not None:
+        score += clamp((xg_tot - 0.50) * 14.0, -6.0, 16.0)
+    else:
+        score += 3.0
+
+    # 3. İsabetli şut ve toplam şut
+    score += clamp(sot_tot * 2.4, 0.0, 12.0)
+    score += clamp((shots_tot - 4) * 0.7, -3.0, 7.0)
+
+    # 4. Korner katkısı
+    score += clamp(corners_tot * 1.0, 0.0, 7.0)
+
+    # 5. Momentum katkısı
+    score += (momentum_score - 50) * 0.16
+
+    # 6. Dakika & skor farkı dengesi
+    if sd.get("id") == "FB_IY1_00_BASKI":
+        if 20 <= minute <= 28:
+            score += 4.0
+        elif minute >= 29:
+            score -= 3.0
+    elif sd.get("id") == "FB_ACIK_MAC_DEVAM_GOL":
+        if 25 <= minute <= 40:
+            score += 3.0
+        elif minute >= 45:
+            score -= 3.0
+
+    if diff == 0:
+        score += 3.0
+    elif diff == 1:
+        score += 2.0
+    elif diff >= 2:
+        score -= 5.0
+
+    # 7. Kırmızı kart etkisi
+    if rc_tot > 0:
+        score += min(8.0, rc_tot * 4.0)
+
+    final_score = int(round(clamp(score, 0, 100)))
+    if final_score >= 85:
+        tier = "VIP Sinyal"
+        badge = "VIP"
+    elif final_score >= 70:
+        tier = "Güçlü Sinyal"
+        badge = "NORMAL"
+    elif final_score >= 62:
+        tier = "Düşük Sinyal"
+        badge = "LOW"
+    else:
+        tier = "Zayıf Sinyal"
+        badge = "REJECT"
+
+    return final_score, tier, badge
+
+
+def calculate_ev(prob_pct, market_odds):
+    """Olasılık (%), adil oran (1/p) ve piyasa oranına göre EV (%) hesaplar."""
+    p = clamp((prob_pct or 50) / 100.0, 0.05, 0.98)
+    fair_odds = 1.0 / p
+    odds = env_float_or_none(market_odds) or 1.90
+    ev_pct = int(round(((p * odds) - 1.0) * 100.0))
+    return ev_pct, round(fair_odds, 2), round(odds, 2)
+
+
 def passes_fb_stat_filter(p, sd, st):
     sid = sd.get("id")
+    if st:
+        is_fake, fake_reason = fake_pressure_filter(st)
+        if is_fake:
+            return False, fake_reason
+
     if sid == "FB_SURPRIZ_200_PLUS":
         if not st:
             return False, "SURPRIZ 2.00+ PAS — Canlı istatistik verisi bulunamadı"
@@ -481,7 +676,7 @@ def send_telegram_photo(png_bytes, caption=""):
 
 
 # ------------------------------------------------------------------
-# DİNAMİK NEON PNG SİNYAL KARTI
+# DİNAMİK NEON PNG SİNYAL KARTI (V4.0)
 # ------------------------------------------------------------------
 def _load_font(size, bold=False):
     if not HAS_PIL:
@@ -522,16 +717,23 @@ def _draw_rounded_box(draw, xy, radius, fill, outline=None, width=3):
     draw.rounded_rectangle(xy, radius=radius, fill=fill, outline=outline, width=width)
 
 
-def build_signal_card_png(p, sd, res, stat_line=None):
+def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None):
     if not (HAS_PIL and ENABLE_PNG_CARD):
         return None
     try:
         w, h = 900, 1200
+        qm = q_meta or {}
+        conf_score = qm.get("confidence_score", 75)
+        mom_score = qm.get("momentum_score", 50)
+        p15 = qm.get("probability_15", 50)
+        p30 = qm.get("probability_30", 70)
+        ev_val = qm.get("ev_value", 0)
+        is_vip = conf_score >= 85
         is_under = res.get("direction") == "under"
-        is_surprise = sd.get("id") == "FB_SURPRIZ_200_PLUS"
-        accent = (255, 68, 78) if is_under else ((255, 198, 46) if is_surprise else (46, 255, 118))
-        accent_dark = (72, 16, 22) if is_under else ((82, 58, 8) if is_surprise else (14, 62, 28))
-        pill_bg = (110, 22, 30) if is_under else ((112, 78, 12) if is_surprise else (22, 95, 42))
+
+        accent = (255, 68, 78) if is_under else ((255, 198, 46) if is_vip else (46, 255, 118))
+        accent_dark = (72, 16, 22) if is_under else ((82, 58, 8) if is_vip else (14, 62, 28))
+        pill_bg = (110, 22, 30) if is_under else ((112, 78, 12) if is_vip else (22, 95, 42))
         bg_color = (7, 11, 10)
         panel_bg = (14, 21, 18)
         row_bg = (22, 30, 27)
@@ -544,114 +746,76 @@ def build_signal_card_png(p, sd, res, stat_line=None):
         _draw_rounded_box(draw, (24, 24, w - 24, h - 24), 44, panel_bg, outline=accent, width=6)
         _draw_rounded_box(draw, (42, 42, w - 42, h - 42), 34, None, outline=accent_dark, width=2)
 
-        f_top = _load_font(30, bold=True)
+        f_top = _load_font(28, bold=True)
         f_badge = _load_font(22, bold=True)
-        draw.text((74, 68), "CANLI MAC TAKIP BOTU", fill=text_main, font=f_top)
-        _draw_rounded_box(draw, (w - 230, 62, w - 74, 108), 18, pill_bg, outline=accent, width=2)
-        if is_surprise:
-            b_txt = "2.00+ ERKEN"
-        elif sd.get("id") == "FB_IY1_00_BASKI":
-            b_txt = "GOL OLUR"
-        else:
-            b_txt = "CANLI"
+        draw.text((74, 66), "CANLI MAC TAKIP BOTU V4.0", fill=text_main, font=f_top)
+        _draw_rounded_box(draw, (w - 230, 60, w - 74, 106), 18, pill_bg, outline=accent, width=2)
+        b_txt = "VIP 85+" if is_vip else ("ALT" if is_under else "CANLI")
         bb = draw.textbbox((0, 0), b_txt, font=f_badge)
         draw.text(
-            (w - 152 - (bb[2] - bb[0]) // 2, 85 - (bb[3] - bb[1]) // 2),
+            (w - 152 - (bb[2] - bb[0]) // 2, 83 - (bb[3] - bb[1]) // 2),
             b_txt,
             fill=text_main,
             font=f_badge,
         )
 
         arrow_x = 115
-        arrow_y = 195
-        if is_under:
-            draw.polygon(
-                [
-                    (arrow_x - 36, arrow_y - 34),
-                    (arrow_x + 36, arrow_y - 34),
-                    (arrow_x + 36, arrow_y + 6),
-                    (arrow_x + 56, arrow_y + 6),
-                    (arrow_x, arrow_y + 46),
-                    (arrow_x - 56, arrow_y + 6),
-                    (arrow_x - 36, arrow_y + 6),
-                ],
-                fill=accent,
-            )
-            main_title = "ALT SINYALI"
-        else:
-            draw.polygon(
-                [
-                    (arrow_x, arrow_y - 46),
-                    (arrow_x + 56, arrow_y - 6),
-                    (arrow_x + 36, arrow_y - 6),
-                    (arrow_x + 36, arrow_y + 34),
-                    (arrow_x - 36, arrow_y + 34),
-                    (arrow_x - 36, arrow_y - 6),
-                    (arrow_x - 56, arrow_y - 6),
-                ],
-                fill=accent,
-            )
-            if is_surprise:
-                main_title = "SURPRIZ 2.00+ ERKEN"
-            elif sd.get("id") == "FB_IY1_00_BASKI":
-                main_title = "0-0 BASKI: GOL OLUR"
-            elif sd.get("id") == "FB_KG_VAR_ACIK_MAC":
-                main_title = "KG VAR SINYALI"
-            else:
-                main_title = "GOL / UST SINYALI" if p["sport"] == "football" else "UST SINYALI"
+        arrow_y = 188
+        draw.polygon(
+            [
+                (arrow_x, arrow_y - 44),
+                (arrow_x + 54, arrow_y - 6),
+                (arrow_x + 34, arrow_y - 6),
+                (arrow_x + 34, arrow_y + 32),
+                (arrow_x - 34, arrow_y + 32),
+                (arrow_x - 34, arrow_y - 6),
+                (arrow_x - 54, arrow_y - 6),
+            ],
+            fill=accent,
+        )
+        main_title = "VIP GOL / UST SINYALI" if is_vip else ("GOL / UST SINYALI" if p["sport"] == "football" else "UST SINYALI")
+        t_main, f_main = _fit_text(draw, main_title, w - 260, 48, bold=True, min_size=32)
+        draw.text((195, 160), t_main, fill=accent, font=f_main)
 
-        t_main, f_main = _fit_text(draw, main_title, w - 260, 52, bold=True, min_size=34)
-        draw.text((195, 165), t_main, fill=accent, font=f_main)
-
-        match_txt, f_match = _fit_text(draw, p["match"], w - 140, 48, bold=True, min_size=30)
+        match_txt, f_match = _fit_text(draw, p["match"], w - 140, 46, bold=True, min_size=28)
         mb = draw.textbbox((0, 0), match_txt, font=f_match)
-        draw.text(((w - (mb[2] - mb[0])) // 2, 275), match_txt, fill=text_main, font=f_match)
+        draw.text(((w - (mb[2] - mb[0])) // 2, 258), match_txt, fill=text_main, font=f_match)
 
         first_line = res["detail"].split("\n")[0]
-        sub_txt, f_sub = _fit_text(draw, first_line, w - 140, 32, bold=True, min_size=22)
+        sub_txt, f_sub = _fit_text(draw, first_line, w - 140, 30, bold=True, min_size=20)
         sb = draw.textbbox((0, 0), sub_txt, font=f_sub)
-        draw.text(((w - (sb[2] - sb[0])) // 2, 338), sub_txt, fill=text_muted, font=f_sub)
+        draw.text(((w - (sb[2] - sb[0])) // 2, 316), sub_txt, fill=text_muted, font=f_sub)
 
         if p.get("league"):
-            lg_txt, f_lg = _fit_text(draw, p["league"], w - 160, 24, bold=False, min_size=18)
+            lg_txt, f_lg = _fit_text(draw, p["league"], w - 160, 22, bold=False, min_size=18)
             lb = draw.textbbox((0, 0), lg_txt, font=f_lg)
-            draw.text(((w - (lb[2] - lb[0])) // 2, 382), lg_txt, fill=text_muted, font=f_lg)
+            draw.text(((w - (lb[2] - lb[0])) // 2, 356), lg_txt, fill=text_muted, font=f_lg)
 
-        metric_rows = []
-        if p["sport"] == "football":
-            metric_rows.append(fb_goal_line_hint(p, res))
-            if stat_line:
-                for chunk in [x.strip() for x in stat_line.split("|") if x.strip()]:
-                    if len(metric_rows) < 3:
-                        metric_rows.append(chunk)
-            if len(metric_rows) < 3:
-                metric_rows.append(f"Mevcut Skor: {p['home']}-{p['away']} ({p['total']} gol)")
-            if len(metric_rows) < 3:
-                metric_rows.append(f"Pencere: {sd['label']}")
-        else:
-            q_str = " / ".join(str(x) for x in (p.get("q") or []) if x is not None)
-            metric_rows.append(f"Toplam Sayi: {p['total']}  (Fark: {p['diff']})")
-            metric_rows.append(f"Ceyrekler: {q_str if q_str else 'Canli'}")
-            metric_rows.append(f"Strateji: {sd['label']}")
+        # V4.0 metrik kutuları
+        metric_rows = [
+            f"Guven Skoru: {conf_score}/100  |  Momentum: {mom_score}/100",
+            f"15DK Gol: %{p15}  |  30DK Gol: %{p30}",
+            f"EV Degeri: {ev_val:+d}%  |  {stat_line or fb_goal_line_hint(p, res)}",
+        ]
 
-        y_cursor = 435
-        for m_text in metric_rows[:3]:
-            _draw_rounded_box(draw, (74, y_cursor, w - 74, y_cursor + 86), 22, row_bg, outline=(52, 68, 62), width=2)
-            m_fit, f_m = _fit_text(draw, m_text, w - 190, 30, bold=True, min_size=20)
-            draw.text((104, y_cursor + 26), m_fit, fill=text_main, font=f_m)
+        y_cursor = 405
+        for m_text in metric_rows:
+            _draw_rounded_box(draw, (74, y_cursor, w - 74, y_cursor + 88), 22, row_bg, outline=(52, 68, 62), width=2)
+            m_fit, f_m = _fit_text(draw, m_text, w - 190, 28, bold=True, min_size=20)
+            draw.text((104, y_cursor + 28), m_fit, fill=text_main, font=f_m)
             y_cursor += 104
 
         band = sd["band"]
-        play_txt, f_play = _fit_text(draw, f"OYNA: {sd['pick']}", w - 160, 36, bold=True, min_size=24)
-        _draw_rounded_box(draw, (74, y_cursor + 8, w - 74, y_cursor + 88), 40, pill_bg, outline=accent, width=3)
+        play_txt, f_play = _fit_text(draw, f"OYNA: {sd['pick']}", w - 160, 34, bold=True, min_size=24)
+        _draw_rounded_box(draw, (74, y_cursor + 6, w - 74, y_cursor + 84), 38, pill_bg, outline=accent, width=3)
         pb = draw.textbbox((0, 0), play_txt, font=f_play)
         draw.text(((w - (pb[2] - pb[0])) // 2, y_cursor + 28), play_txt, fill=text_main, font=f_play)
 
         band_str = f"Oran Bandi: {band[0]:.2f} - {band[1]:.2f}   |   Tutar: {stake_tl()} TL"
-        band_txt, f_band = _fit_text(draw, band_str, w - 160, 32, bold=True, min_size=22)
-        _draw_rounded_box(draw, (74, y_cursor + 104, w - 74, y_cursor + 184), 40, (20, 46, 30), outline=accent, width=3)
+        band_txt, f_band = _fit_text(draw, band_str, w - 160, 30, bold=True, min_size=22)
+        _draw_rounded_box(draw, (74, y_cursor + 98, w - 74, y_cursor + 176), 38, (20, 46, 30), outline=accent, width=3)
         bb2 = draw.textbbox((0, 0), band_txt, font=f_band)
-        draw.text(((w - (bb2[2] - bb2[0])) // 2, y_cursor + 124), band_txt, fill=text_main, font=f_band)
+        draw.text(((w - (bb2[2] - bb2[0])) // 2, y_cursor + 120), band_txt, fill=text_main, font=f_band)
 
         warn_txt, f_warn = _fit_text(
             draw,
@@ -662,7 +826,7 @@ def build_signal_card_png(p, sd, res, stat_line=None):
             min_size=18,
         )
         wb = draw.textbbox((0, 0), warn_txt, font=f_warn)
-        draw.text(((w - (wb[2] - wb[0])) // 2, h - 102), warn_txt, fill=accent, font=f_warn)
+        draw.text(((w - (wb[2] - wb[0])) // 2, h - 98), warn_txt, fill=accent, font=f_warn)
 
         out = io.BytesIO()
         img.save(out, format="PNG", optimize=True)
@@ -982,62 +1146,51 @@ def bb_q4_yakin(p):
 
 
 # ------------------------------------------------------------------
-# SİNYAL OLUŞTURMA / SONUÇLANDIRMA
+# SİNYAL OLUŞTURMA / SONUÇLANDIRMA / ROI KAYDI
 # ------------------------------------------------------------------
-def build_message(p, sd, res, state=None, stat_line=None):
+def build_message(p, sd, res, state=None, stat_line=None, q_meta=None):
     band = sd["band"]
     line = "━━━━━━━━━━━━━━"
     icon = "⚽" if p["sport"] == "football" else "🏀"
     detail = res["detail"].split("\n")
     note = form_note(state or {"signals": {}}, sd["id"], band, p["sport"])
     risk = decay_risk_note(p, sd=sd)
+    qm = q_meta or {}
+    conf_score = qm.get("confidence_score", 75)
+    mom_score = qm.get("momentum_score", 50)
+    p15 = qm.get("probability_15", 50)
+    p30 = qm.get("probability_30", 70)
+    ev_val = qm.get("ev_value", 0)
+    header = "🔥 VIP SİNYAL" if conf_score >= 85 else f"🚨 {sd['title']}"
 
-    if sd.get("is_special"):
-        lines = [sd["title"], line, f"{icon} {p['match']}"]
-        if p.get("league"):
-            lines.append(f"🏆 {p['league']}")
-        lines.append(f"🏷 {sd['label']}")
-        lines.append(f"📊 {detail[0]}")
-        if len(detail) > 1:
-            lines.append(f"📉 {detail[1]}")
-        if p["sport"] == "football":
-            lines.append(f"🎯 Çizgi Notu: {fb_goal_line_hint(p, res)}")
-        if stat_line:
-            lines.append(f"📈 İstatistik: {stat_line}")
-        lines += [line,
-                  f"🎯 OYNA: {sd['pick']}",
-                  f"📈 Değer oran bandı: {band[0]:.2f} - {band[1]:.2f}",
-                  f"⚡ Karar / Risk: {risk}",
-                  f"💰 Tutar: {stake_tl()} TL (Min: {MIN_STAKE_TL} TL)",
-                  f"🎲 Başa baş isabet: %{breakeven(band):.0f}",
-                  f"📌 Form & Not: {note}",
-                  "",
-                  f"🛑 Sitedeki çizgi uymuyorsa veya oran {band[0]:.2f} altındaysa PAS"]
-    else:
-        lines = [f"🚨 {sd['title']}", line, f"{icon} {p['match']}"]
-        if p.get("league"):
-            lines.append(f"🏆 {p['league']}")
-        lines.append(f"⏱ {detail[0]}")
-        lines += [f"📊 {d}" for d in detail[1:]]
-        if p["sport"] == "football":
-            lines.append(f"🎯 Çizgi Notu: {fb_goal_line_hint(p, res)}")
-        if stat_line:
-            lines.append(f"📈 İstatistik: {stat_line}")
-        lines += [line,
-                  f"🎯 OYNA: {sd['pick']}",
-                  f"📈 Değer oran bandı: {band[0]:.2f} - {band[1]:.2f}",
-                  f"⚡ Karar / Risk: {risk}",
-                  f"💰 Tutar: {stake_tl()} TL (Min: {MIN_STAKE_TL} TL)",
-                  f"🎲 Başa baş isabet: %{breakeven(band):.0f}",
-                  f"📌 Form & Not: {note}",
-                  "",
-                  f"🛑 Sitedeki çizgi uymuyorsa, oran {MIN_TARGET_ODDS:.2f} altındaysa veya bant dışındaysa PAS"]
+    lines = [header, line, f"Maç: {icon} {p['match']}"]
+    if p.get("league"):
+        lines.append(f"🏆 {p['league']}")
+    lines.append(f"⏱ {detail[0]}")
+    lines += [f"📊 {d}" for d in detail[1:]]
+    if p["sport"] == "football":
+        lines.append(f"🎯 Çizgi Notu: {fb_goal_line_hint(p, res)}")
+    if stat_line:
+        lines.append(f"📈 İstatistik: {stat_line}")
+    lines += [
+        line,
+        f"Güven: {conf_score}/100 | Momentum: {mom_score}/100",
+        f"15 Dakika Gol: %{p15} | 30 Dakika Gol: %{p30}",
+        f"EV: {ev_val:+d}%",
+        f"Öneri: {sd['pick']} | Oran: {band[0]:.2f}+ ({band[0]:.2f} - {band[1]:.2f})",
+        f"⚡ Karar / Risk: {risk}",
+        f"💰 Tutar: {stake_tl()} TL (Min: {MIN_STAKE_TL} TL)",
+        f"🎲 Başa baş isabet: %{breakeven(band):.0f}",
+        f"📌 Form & Not: {note}",
+        "",
+        f"🛑 Sitedeki çizgi uymuyorsa, oran {band[0]:.2f} altındaysa veya bant dışındaysa PAS",
+    ]
     return "\n".join(lines)
 
 
-def dispatch_signal_telegram(p, sd, res, state=None, stat_line=None):
-    msg_text = build_message(p, sd, res, state, stat_line=stat_line)
-    card_bytes = build_signal_card_png(p, sd, res, stat_line=stat_line)
+def dispatch_signal_telegram(p, sd, res, state=None, stat_line=None, q_meta=None):
+    msg_text = build_message(p, sd, res, state, stat_line=stat_line, q_meta=q_meta)
+    card_bytes = build_signal_card_png(p, sd, res, stat_line=stat_line, q_meta=q_meta)
     if card_bytes:
         if send_telegram_photo(card_bytes, caption=""):
             return True
@@ -1048,7 +1201,7 @@ def match_already_has_signal(state, match_id):
     return any(r.get("match_id") == match_id for r in state.get("signals", {}).values())
 
 
-def register_signal(state, p, sd, res, stat_line=None):
+def register_signal(state, p, sd, res, stat_line=None, q_meta=None):
     if match_already_has_signal(state, p["match_id"]):
         return False
 
@@ -1056,24 +1209,51 @@ def register_signal(state, p, sd, res, stat_line=None):
     if key in state["signals"]:
         return False
 
+    qm = q_meta or {
+        "confidence_score": 75,
+        "momentum_score": 50,
+        "probability_15": 50,
+        "probability_30": 70,
+        "ev_value": 0,
+    }
+
     rec = {
-        "key": key, "sport": p["sport"], "match_id": p["match_id"], "match": p["match"],
-        "league": p["league"], "strategy": sd["id"], "pick": sd["pick"], "band": list(sd["band"]),
+        "key": key,
+        "sport": p["sport"],
+        "match_id": p["match_id"],
+        "match": p["match"],
+        "league": p["league"],
+        "strategy": sd["id"],
+        "pick": sd["pick"],
+        "band": list(sd["band"]),
         "created": datetime.now(timezone.utc).isoformat(),
-        "status": "pending", "missing_runs": 0, "last_total": p["total"], "sent": False,
+        "status": "pending",
+        "missing_runs": 0,
+        "last_total": p["total"],
+        "sent": False,
         "result_sent": False,
-        "direction": res["direction"], "base": res["base"], "n": res["n"], "ref": res["ref"],
-        "signal_score": f"{p['home']}-{p['away']}", "last_score": f"{p['home']}-{p['away']}",
+        "history_logged": False,
+        "direction": res["direction"],
+        "base": res["base"],
+        "n": res["n"],
+        "ref": res["ref"],
+        "signal_score": f"{p['home']}-{p['away']}",
+        "last_score": f"{p['home']}-{p['away']}",
         "stats_summary": stat_line or "",
         "actual_odds": None,
         "actual_line": None,
+        "confidence_score": qm["confidence_score"],
+        "momentum_score": qm["momentum_score"],
+        "probability_15": qm["probability_15"],
+        "probability_30": qm["probability_30"],
+        "ev_value": qm["ev_value"],
     }
     state["signals"][key] = rec
     if MODE == "live":
         sent_for_match = sum(1 for r in state["signals"].values()
                              if r["match_id"] == p["match_id"] and r.get("sent"))
         if sent_for_match < MAX_LIVE_PER_MATCH:
-            rec["sent"] = dispatch_signal_telegram(p, sd, res, state, stat_line=stat_line)
+            rec["sent"] = dispatch_signal_telegram(p, sd, res, state, stat_line=stat_line, q_meta=qm)
         else:
             log(f"Bu maç için mesaj sınırına ulaşıldı, sadece kaydedildi: {p['match']} / {sd['id']}")
     else:
@@ -1081,7 +1261,38 @@ def register_signal(state, p, sd, res, stat_line=None):
     return True
 
 
+def record_signal_history(rec):
+    """Sonuçlanan her sinyali signal_history.csv dosyasına bir kez kaydeder."""
+    if rec.get("history_logged") or rec.get("status") not in ("won", "lost"):
+        return
+    won = rec["status"] == "won"
+    band = rec.get("band") or [1.65, 2.15]
+    used_odds = env_float_or_none(rec.get("actual_odds"))
+    odds = used_odds if used_odds is not None else ((band[0] + band[1]) / 2.0)
+    profit = round(((odds - 1.0) * stake_tl()) if won else -stake_tl(), 2)
+    score_txt = f"{rec.get('signal_score', '-')} -> {rec.get('last_score', '-')}"
+    date_txt = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+
+    file_exists = HISTORY_CSV_PATH.exists()
+    with HISTORY_CSV_PATH.open("a", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        if not file_exists:
+            writer.writerow(["date", "match", "league", "strategy", "score", "odds", "result", "profit"])
+        writer.writerow([
+            date_txt,
+            rec.get("match", ""),
+            rec.get("league", ""),
+            rec.get("strategy", ""),
+            score_txt,
+            f"{odds:.2f}",
+            rec.get("status", ""),
+            f"{profit:+.2f}",
+        ])
+    rec["history_logged"] = True
+
+
 def notify_result(state, rec):
+    record_signal_history(rec)
     if SEND_RESULTS == "off":
         rec["result_sent"] = True
         return True
@@ -1145,12 +1356,13 @@ def settle(rec, final_total, state=None):
     ok = avg > ref if rec.get("direction") == "over" else avg < ref
     rec["status"] = "won" if ok else "lost"
     rec["seg_avg"] = round(avg, 1)
+    record_signal_history(rec)
     log(f"Sonuçlandı: {rec['match']} / {rec['strategy']} -> {rec['status']} (final toplam {final_total})")
     if state is not None:
         notify_result(state, rec)
 
 
-def process_sport(state, sport):
+def process_sport(state, sport, momentum_store=None):
     data = fetch(sport)
     if data is None:
         log(f"{sport}: veri alınamadı, tur atlandı")
@@ -1177,23 +1389,52 @@ def process_sport(state, sport):
                     settle(rec, p["total"], state)
 
         if enabled and not p["final"] and not match_already_has_signal(state, p["match_id"]):
+            st_cache = None
+            st_fetched = False
             for sd in sdefs:
                 try:
                     res = sd["fn"](p)
                 except Exception as exc:
                     log(f"Strateji hatası {sd['id']}: {exc}")
                     res = None
-                if res:
-                    stat_line = None
-                    if sport == "football":
-                        st = fetch_fb_stats(p.get("eid"))
-                        ok_stat, reason = passes_fb_stat_filter(p, sd, st)
-                        if not ok_stat:
-                            log(f"İstatistik filtresi eledi: {p['match']} / {sd['id']} -> {reason}")
-                            continue
-                        stat_line = format_fb_stat_line(st)
-                    if register_signal(state, p, sd, res, stat_line=stat_line):
-                        break
+                if not res:
+                    continue
+
+                stat_line = None
+                q_meta = None
+                if sport == "football":
+                    if not st_fetched:
+                        st_cache = fetch_fb_stats(p.get("eid"))
+                        st_fetched = True
+                    ok_stat, reason = passes_fb_stat_filter(p, sd, st_cache)
+                    if not ok_stat:
+                        log(f"İstatistik filtresi eledi: {p['match']} / {sd['id']} -> {reason}")
+                        continue
+
+                    mom_score, _ = update_momentum(momentum_store if momentum_store is not None else {}, p, st_cache)
+                    conf_score, _, tier_badge = calculate_signal_score(p, sd, st_cache, momentum_score=mom_score)
+                    if conf_score < 70:
+                        log(f"Güven skoru filtresi eledi: {p['match']} / {sd['id']} -> Skor {conf_score}/100 (<70)")
+                        continue
+                    if VIP_ONLY and tier_badge != "VIP":
+                        log(f"VIP_ONLY=1 filtresi eledi: {p['match']} / {sd['id']} -> Skor {conf_score}/100 (VIP değil)")
+                        continue
+
+                    p15, p30 = goal_probability(p, st_cache, momentum_score=mom_score)
+                    ref_prob = p15 if (p.get("minute") or 0) >= 65 else p30
+                    band = sd["band"]
+                    ev_val, _, _ = calculate_ev(ref_prob, (band[0] + band[1]) / 2.0)
+                    q_meta = {
+                        "confidence_score": conf_score,
+                        "momentum_score": mom_score,
+                        "probability_15": p15,
+                        "probability_30": p30,
+                        "ev_value": ev_val,
+                    }
+                    stat_line = format_fb_stat_line(st_cache)
+
+                if register_signal(state, p, sd, res, stat_line=stat_line, q_meta=q_meta):
+                    break
 
     for rec in state["signals"].values():
         if rec["sport"] == sport and rec["status"] == "pending" and rec["match_id"] not in seen:
@@ -1209,7 +1450,7 @@ def process_sport(state, sport):
 
 
 # ------------------------------------------------------------------
-# GERÇEK ORAN KAYDI & ORAN BANDI KIYAS RAPORU
+# GERÇEK ORAN KAYDI, ORAN BANDI KIYASI & ROI RAPORU
 # ------------------------------------------------------------------
 def set_actual_odds(state, query, odds_val, line_label=None):
     q = str(query or "").strip().lower()
@@ -1231,11 +1472,81 @@ def set_actual_odds(state, query, odds_val, line_label=None):
     target["actual_odds"] = round(odds, 2)
     if line_label:
         target["actual_line"] = str(line_label).strip()
+    ref_prob = target.get("probability_30") or target.get("probability_15") or 65
+    ev_val, _, _ = calculate_ev(ref_prob, target["actual_odds"])
+    target["ev_value"] = ev_val
     log(
         f"Gerçek bülten kaydı güncellendi: {target['match']} | "
-        f"Oran: {target['actual_odds']:.2f} | Çizgi: {target.get('actual_line') or '-'}"
+        f"Oran: {target['actual_odds']:.2f} | Çizgi: {target.get('actual_line') or '-'} | EV: {ev_val:+d}%"
     )
     return True
+
+
+def _calc_strategy_roi_stats(recs, fallback_band):
+    won = sum(1 for r in recs if r.get("status") == "won")
+    lost = sum(1 for r in recs if r.get("status") == "lost")
+    done = won + lost
+    net_profit = 0.0
+    for r in recs:
+        if r.get("status") not in ("won", "lost"):
+            continue
+        r_band = r.get("band") or fallback_band
+        used_odds = env_float_or_none(r.get("actual_odds"))
+        odds = used_odds if used_odds is not None else ((r_band[0] + r_band[1]) / 2.0)
+        net_profit += ((odds - 1.0) * stake_tl()) if r.get("status") == "won" else -stake_tl()
+    total_staked = done * stake_tl()
+    roi_pct = (100.0 * net_profit / total_staked) if total_staked > 0 else 0.0
+    return {
+        "total": done,
+        "won": won,
+        "lost": lost,
+        "roi_pct": roi_pct,
+        "net_profit": net_profit,
+    }
+
+
+def roi_report(state):
+    closed = [r for r in state.get("signals", {}).values() if r.get("status") in ("won", "lost")]
+    total_sig = len(closed)
+    total_won = sum(1 for r in closed if r.get("status") == "won")
+    total_lost = sum(1 for r in closed if r.get("status") == "lost")
+
+    by_strat = {}
+    for r in closed:
+        by_strat.setdefault(r.get("strategy", "UNKNOWN"), []).append(r)
+
+    overall_net = 0.0
+    strat_summaries = {}
+    for sid, recs in by_strat.items():
+        st_stats = _calc_strategy_roi_stats(recs, STRATS.get(sid, {}).get("band", [1.65, 2.15]))
+        strat_summaries[sid] = st_stats
+        overall_net += st_stats["net_profit"]
+
+    total_staked = total_sig * stake_tl()
+    overall_roi = (100.0 * overall_net / total_staked) if total_staked > 0 else 0.0
+
+    if strat_summaries:
+        best_sid = max(strat_summaries, key=lambda k: strat_summaries[k]["net_profit"])
+        worst_sid = min(strat_summaries, key=lambda k: strat_summaries[k]["net_profit"])
+        best_label = f"{STRATS.get(best_sid, {}).get('label', best_sid)} ({strat_summaries[best_sid]['net_profit']:+.0f} TL)"
+        worst_label = f"{STRATS.get(worst_sid, {}).get('label', worst_sid)} ({strat_summaries[worst_sid]['net_profit']:+.0f} TL)"
+    else:
+        best_label = "-"
+        worst_label = "-"
+
+    lines = [
+        "📈 ROI RAPORU",
+        f"Toplam Sinyal: {total_sig}",
+        f"Toplam Kazanan: {total_won}",
+        f"Toplam Kaybeden: {total_lost}",
+        f"ROI %: {overall_roi:+.1f}%",
+        f"Net Kar: {overall_net:+.0f} TL",
+        f"En Karlı Strateji: {best_label}",
+        f"En Zararlı Strateji: {worst_label}",
+    ]
+    text = "\n".join(lines)
+    log(text)
+    send_telegram(text)
 
 
 def build_odds_bucket_lines(state):
@@ -1271,18 +1582,6 @@ def build_odds_bucket_lines(state):
     return lines
 
 
-def odds_report(state):
-    bucket_lines = build_odds_bucket_lines(state)
-    if not bucket_lines:
-        msg = "Henüz gerçek bülten oranı girilmiş futbol sinyali yok.\nÖrnek: python sinyal_botu.py set_odds \"Osnabrück\" 2.27 \"2.5 Üst\""
-        log(msg)
-        send_telegram(msg)
-        return
-    text = "\n".join(["🎯 GERÇEK ORAN & ÇİZGİ PERFORMANS RAPORU"] + bucket_lines[1:])
-    log(text)
-    send_telegram(text)
-
-
 # ------------------------------------------------------------------
 # ÖZET
 # ------------------------------------------------------------------
@@ -1305,18 +1604,14 @@ def summary(state):
         band = recs[0]["band"]
         rate_val = (100.0 * won / done) if done else None
         rate = f"%{rate_val:.0f}" if rate_val is not None else "-"
+        roi_st = _calc_strategy_roi_stats(recs, band)
         lines.append(f"{label}")
         if recs[0]["sport"] == "football":
-            profit = 0.0
-            for r in recs:
-                if r["status"] not in ("won", "lost"):
-                    continue
-                r_band = r.get("band") or band
-                used_odds = env_float_or_none(r.get("actual_odds"))
-                odds = used_odds if used_odds is not None else ((r_band[0] + r_band[1]) / 2)
-                profit += ((odds - 1) * stake_tl()) if r["status"] == "won" else -stake_tl()
-            lines.append(f"  Tuttu {won} | Tutmadı {lost} | Bekleyen {pend}")
-            lines.append(f"  İsabet {rate} (başa baş %{breakeven(band):.0f}) | K/Z {profit:+.0f} TL")
+            lines.append(f"  Toplam Sinyal {done} | Kazanan {won} | Kaybeden {lost} | Bekleyen {pend}")
+            lines.append(
+                f"  İsabet {rate} (başa baş %{breakeven(band):.0f}) | "
+                f"ROI {roi_st['roi_pct']:+.1f}% | Net Kar {roi_st['net_profit']:+.0f} TL"
+            )
         else:
             lines.append(f"  Hipotez gerçekleşti {won} | Gerçekleşmedi {lost} | Bekleyen {pend}")
             lines.append(f"  Oran: %{rate.strip('%')} (bahis sonucu DEĞİL, çizgi bilinmiyor)"
@@ -1333,8 +1628,11 @@ def summary(state):
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "run"
     state = load_state()
+    momentum_store = load_momentum_store()
     if cmd == "summary":
         summary(state)
+    elif cmd == "roi_report":
+        roi_report(state)
     elif cmd == "odds_report":
         odds_report(state)
     elif cmd == "set_odds":
@@ -1343,22 +1641,23 @@ def main():
         l_txt = sys.argv[4] if len(sys.argv) > 4 else None
         set_actual_odds(state, q, o, l_txt)
     elif cmd == "test":
-        success = send_telegram("🤖 *Test Başarılı!* v3.0.0 aktif: 0-0 baskı (20-29') ve dengeli/geç ivme filtreleri güncellendi.")
+        success = send_telegram("🤖 *Test Başarılı!* v4.0.0 aktif: Güven skoru, momentum, gol olasılığı, EV ve ROI modülleri devrede.")
         if success:
             log("Test mesajı Telegram'a başarıyla gönderildi!")
         else:
             log("Test mesajı gönderilemedi!")
     else:
         active = [s for s in STRATS.values() if s["id"] not in DISABLED]
-        log(f"Mod: {MODE} | Aktif strateji: {len(active)} | "
+        log(f"Mod: {MODE} | VIP_ONLY: {VIP_ONLY} | Aktif strateji: {len(active)} | "
             f"Basketbol: {ENABLE_BASKETBALL} | Futbol: {ENABLE_FOOTBALL}")
         for sport, enabled in (("basketball", ENABLE_BASKETBALL), ("football", ENABLE_FOOTBALL)):
             pending = any(r["sport"] == sport and r["status"] == "pending"
                           for r in state["signals"].values())
             if enabled or pending:
-                process_sport(state, sport)
+                process_sport(state, sport, momentum_store=momentum_store)
                 time.sleep(1)
     save_state(state)
+    save_momentum_store(momentum_store)
 
 
 if __name__ == "__main__":
