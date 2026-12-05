@@ -2310,6 +2310,44 @@
    "probability_15": 52,
    "probability_30": 77,
    "ev_value": 46
+  },
+  "fb_1793631|FB_IY1_00_BASKI": {
+   "key": "fb_1793631|FB_IY1_00_BASKI",
+   "sport": "football",
+   "match_id": "fb_1793631",
+   "match": "Brentford - Manchester City",
+   "league": "England Premier League",
+   "strategy": "FB_IY1_00_BASKI",
+   "pick": "0.5 / 1.5 / 2.5 Üst (Açık Çizgi)",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-05T20:20:35.837805+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 0,
+   "sent": true,
+   "result_sent": false,
+   "history_logged": false,
+   "direction": "over",
+   "base": 0,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-0",
+   "last_score": "0-0",
+   "stats_summary": "xG 0.93 | Isabetli Sut 5/7 (2-3) | Korner 3",
+   "actual_odds": 1.9,
+   "actual_line": "0.5 Üst (kapalıysa 1.5/2.5 Üst)",
+   "recommended_pick": "0.5 Üst (kapalıysa 1.5/2.5 Üst)",
+   "recommended_odds": 1.9,
+   "recommendation_action": "OYNA",
+   "odds_source": "fallback",
+   "confidence_score": 96,
+   "momentum_score": 77,
+   "probability_15": 64,
+   "probability_30": 87,
+   "ev_value": 65
   }
  }
 }
