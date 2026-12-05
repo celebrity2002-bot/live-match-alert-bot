@@ -1976,6 +1976,44 @@
    "probability_15": 64,
    "probability_30": 87,
    "ev_value": 65
+  },
+  "fb_1810476|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1810476|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1810476",
+   "match": "K Lierse S.K. - Sporting Hasselt",
+   "league": "Belgium Challenger Pro League",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-05T15:45:34.535480+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "history_logged": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "1-1",
+   "last_score": "1-1",
+   "stats_summary": "Isabetli Sut 5/9 (1-4) | Korner 5 | Sari Kart 1",
+   "actual_odds": 1.9,
+   "actual_line": "2.5 Üst (kapalıysa 3.5 Üst)",
+   "recommended_pick": "2.5 Üst (kapalıysa 3.5 Üst)",
+   "recommended_odds": 1.9,
+   "recommendation_action": "OYNA",
+   "odds_source": "fallback",
+   "confidence_score": 90,
+   "momentum_score": 57,
+   "probability_15": 59,
+   "probability_30": 83,
+   "ev_value": 58
   }
  }
 }
