@@ -1674,12 +1674,12 @@
     2.15
    ],
    "created": "2026-12-05T12:28:04.765643+00:00",
-   "status": "pending",
-   "missing_runs": 2,
+   "status": "won",
+   "missing_runs": 3,
    "last_total": 5,
    "sent": true,
-   "result_sent": false,
-   "history_logged": false,
+   "result_sent": true,
+   "history_logged": true,
    "direction": "over",
    "base": 0,
    "n": 1,
@@ -1697,7 +1697,10 @@
    "momentum_score": 49,
    "probability_15": 56,
    "probability_30": 81,
-   "ev_value": 54
+   "ev_value": 54,
+   "final_total": 5,
+   "settled": "2026-12-05T14:10:33.846138+00:00",
+   "seg_avg": 5.0
   },
   "fb_1813418|FB_ACIK_MAC_DEVAM_GOL": {
    "key": "fb_1813418|FB_ACIK_MAC_DEVAM_GOL",
