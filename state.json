@@ -2014,6 +2014,44 @@
    "probability_15": 59,
    "probability_30": 83,
    "ev_value": 58
+  },
+  "fb_1800701|FB_IY1_00_BASKI": {
+   "key": "fb_1800701|FB_IY1_00_BASKI",
+   "sport": "football",
+   "match_id": "fb_1800701",
+   "match": "Hapoel Petah Tikva - Hapoel Ironi Kiryat Shmona",
+   "league": "Israel Premier League",
+   "strategy": "FB_IY1_00_BASKI",
+   "pick": "0.5 / 1.5 / 2.5 Üst (Açık Çizgi)",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-05T16:00:59.481745+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 0,
+   "sent": true,
+   "result_sent": false,
+   "history_logged": false,
+   "direction": "over",
+   "base": 0,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-0",
+   "last_score": "0-0",
+   "stats_summary": "Isabetli Sut 4/8 (2-2) | Korner 4 | Sari Kart 1",
+   "actual_odds": 1.9,
+   "actual_line": "0.5 Üst (kapalıysa 1.5/2.5 Üst)",
+   "recommended_pick": "0.5 Üst (kapalıysa 1.5/2.5 Üst)",
+   "recommended_odds": 1.9,
+   "recommendation_action": "OYNA",
+   "odds_source": "fallback",
+   "confidence_score": 80,
+   "momentum_score": 43,
+   "probability_15": 62,
+   "probability_30": 85,
+   "ev_value": 62
   }
  }
 }
