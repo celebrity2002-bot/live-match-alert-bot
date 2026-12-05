@@ -2272,6 +2272,44 @@
    "probability_15": 64,
    "probability_30": 87,
    "ev_value": 65
+  },
+  "fb_1813412|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1813412|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1813412",
+   "match": "Hannover 96 - Hertha Berlin",
+   "league": "Germany 2. Bundesliga",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-05T20:00:55.183167+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "history_logged": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-2",
+   "last_score": "0-2",
+   "stats_summary": "Isabetli Sut 3/9 (1-2) | Korner 2",
+   "actual_odds": 1.9,
+   "actual_line": "2.5 Üst (kapalıysa 3.5 Üst)",
+   "recommended_pick": "2.5 Üst (kapalıysa 3.5 Üst)",
+   "recommended_odds": 1.9,
+   "recommendation_action": "OYNA",
+   "odds_source": "fallback",
+   "confidence_score": 74,
+   "momentum_score": 42,
+   "probability_15": 52,
+   "probability_30": 77,
+   "ev_value": 46
   }
  }
 }
