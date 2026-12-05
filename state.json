@@ -1900,6 +1900,44 @@
    "probability_15": 61,
    "probability_30": 84,
    "ev_value": 60
+  },
+  "fb_1788604|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1788604|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1788604",
+   "match": "Komarno - Dukla Banska Bystrica",
+   "league": "Slovakia Super Liga",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-05T15:15:36.260585+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "history_logged": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "1-1",
+   "last_score": "1-1",
+   "stats_summary": "Isabetli Sut 8/11 (5-3) | Korner 9",
+   "actual_odds": 1.9,
+   "actual_line": "2.5 Üst (kapalıysa 3.5 Üst)",
+   "recommended_pick": "2.5 Üst (kapalıysa 3.5 Üst)",
+   "recommended_odds": 1.9,
+   "recommendation_action": "OYNA",
+   "odds_source": "fallback",
+   "confidence_score": 95,
+   "momentum_score": 69,
+   "probability_15": 64,
+   "probability_30": 87,
+   "ev_value": 65
   }
  }
 }
