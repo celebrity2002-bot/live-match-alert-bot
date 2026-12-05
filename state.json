@@ -2234,6 +2234,44 @@
    "final_total": 3,
    "settled": "2026-12-05T19:30:56.533293+00:00",
    "seg_avg": 1.0
+  },
+  "fb_1894572|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1894572|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1894572",
+   "match": "Manta - Mushuc Runa",
+   "league": "Ecuador Serie A: Relegation Group",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-05T19:40:33.081913+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 3,
+   "sent": true,
+   "result_sent": false,
+   "history_logged": false,
+   "direction": "over",
+   "base": 3,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "1-2",
+   "last_score": "1-2",
+   "stats_summary": "Isabetli Sut 8/11 (2-6) | Korner 3 | Sari Kart 2",
+   "actual_odds": 1.9,
+   "actual_line": "3.5 Üst (kapalıysa 4.5 Üst)",
+   "recommended_pick": "3.5 Üst (kapalıysa 4.5 Üst)",
+   "recommended_odds": 1.9,
+   "recommendation_action": "OYNA",
+   "odds_source": "fallback",
+   "confidence_score": 92,
+   "momentum_score": 60,
+   "probability_15": 64,
+   "probability_30": 87,
+   "ev_value": 65
   }
  }
 }
