@@ -2044,7 +2044,7 @@
    ],
    "created": "2026-12-05T16:00:59.481745+00:00",
    "status": "pending",
-   "missing_runs": 0,
+   "missing_runs": 1,
    "last_total": 0,
    "sent": true,
    "result_sent": false,
@@ -2143,6 +2143,44 @@
    "probability_15": 56,
    "probability_30": 81,
    "ev_value": 54
+  },
+  "fb_1785456|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1785456|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1785456",
+   "match": "Frosinone - Inter",
+   "league": "Italy Serie A",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-05T17:30:55.594601+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 3,
+   "sent": true,
+   "result_sent": false,
+   "history_logged": false,
+   "direction": "over",
+   "base": 3,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "2-1",
+   "last_score": "2-1",
+   "stats_summary": "xG 1.40 | Isabetli Sut 5/11 (3-2) | Korner 3",
+   "actual_odds": 1.9,
+   "actual_line": "3.5 Üst (kapalıysa 4.5 Üst)",
+   "recommended_pick": "3.5 Üst (kapalıysa 4.5 Üst)",
+   "recommended_odds": 1.9,
+   "recommendation_action": "OYNA",
+   "odds_source": "fallback",
+   "confidence_score": 100,
+   "momentum_score": 100,
+   "probability_15": 64,
+   "probability_30": 87,
+   "ev_value": 65
   }
  }
 }
