@@ -2357,6 +2357,46 @@
    "final_total": 2,
    "settled": "2026-12-05T22:00:52.073341+00:00",
    "seg_avg": 2.0
+  },
+  "fb_1912730|FB_ACIK_MAC_DEVAM_GOL": {
+   "key": "fb_1912730|FB_ACIK_MAC_DEVAM_GOL",
+   "sport": "football",
+   "match_id": "fb_1912730",
+   "match": "FC Nouadhibou - Esperance",
+   "league": "Africa CAF Champions League: Group A",
+   "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+   "pick": "Ek Gol / Açık Canlı Üst",
+   "band": [
+    1.65,
+    2.15
+   ],
+   "created": "2026-12-06T20:07:37.170295+00:00",
+   "status": "pending",
+   "missing_runs": 0,
+   "last_total": 2,
+   "sent": true,
+   "result_sent": false,
+   "history_logged": false,
+   "direction": "over",
+   "base": 2,
+   "n": 1,
+   "ref": 0.0,
+   "signal_score": "0-2",
+   "last_score": "0-2",
+   "stats_summary": "Isabetli Sut 5/9 (1-4) | Korner 4 | Sari Kart 1",
+   "stake_tl": 50,
+   "has_live_odds": false,
+   "actual_odds": null,
+   "actual_line": "2.5 Üst (3.5 Üst / 4.5 Üst açık ise)",
+   "recommended_pick": "2.5 Üst (3.5 Üst / 4.5 Üst açık ise)",
+   "recommended_odds": null,
+   "recommendation_action": "KONTROL_ET",
+   "odds_source": "no_odds_ref",
+   "confidence_score": 78,
+   "momentum_score": 57,
+   "probability_15": 53,
+   "probability_30": 78,
+   "ev_value": null
   }
  }
 }
