@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v4.2.0 - Açık Market Yönlendirme, Gerçek Oran Görünürlüğü,
+Canlı Sinyal Botu v4.2.1 - Açık Market Yönlendirme, Gerçek Oran Görünürlüğü,
 Güven Skoru, VIP Filtre, Sahte Baskı, Momentum, Gol Olasılığı, EV, ROI & Neon PNG Kart
 """
 import csv
@@ -67,7 +67,8 @@ ENABLE_FOOTBALL = os.getenv("ENABLE_FOOTBALL", "1") == "1"
 ENABLE_STAT_FILTER = os.getenv("ENABLE_STAT_FILTER", "1") == "1"
 REQUIRE_STAT_FOR_00 = os.getenv("REQUIRE_STAT_FOR_00", "1") == "1"
 ENABLE_PNG_CARD = os.getenv("ENABLE_PNG_CARD", "1") == "1"
-ALLOW_FALLBACK_WITHOUT_LIVE_ODDS = os.getenv("ALLOW_FALLBACK_WITHOUT_LIVE_ODDS", "0") == "1"
+# Canlı oran URL'si yokken veya eşleşmediğinde sinyali öldürmek yerine sinyal üret (0 yapılırsa katı PAS)
+ALLOW_FALLBACK_WITHOUT_LIVE_ODDS = os.getenv("ALLOW_FALLBACK_WITHOUT_LIVE_ODDS", "1") == "1"
 MIN_TARGET_ODDS = env_num("MIN_TARGET_ODDS", 1.65, float)
 MIN_EV_PCT = env_num("MIN_EV_PCT", 2.0, float)
 SURPRISE_MIN_ODDS = env_num("SURPRISE_MIN_ODDS", 2.00, float)
@@ -386,12 +387,6 @@ def _priority_lines_for_signal(p, sd):
 
 
 def fetch_bilyoner_live_markets(p, sd):
-    """
-    LIVE_ODDS_URL'den eşleşen maçın açık/kapalı marketlerini döndürür.
-    Beklenen esnek yapı:
-      - {"odds": [{"match": "...", "match_id": "...", "markets": {"2.5 Üst": {"open": True, "odds": 1.82}, ...}}]}
-      - veya satır bazlı {"match": "...", "line": "2.5 Üst", "open": True, "odds": 1.82}
-    """
     if not LIVE_ODDS_URL:
         return {}
     try:
@@ -452,10 +447,6 @@ def fetch_bilyoner_live_markets(p, sd):
 
 
 def resolve_open_market_and_odds(p, sd, prob_pct=65):
-    """
-    Öncelik sırasındaki marketlerden Bilyoner'de AÇIK ve geçerli oranlı olan ilk çizgiyi bulur.
-    Sabit 1.90 fallback kullanmaz; canlı oran yoksa veya tüm marketler kapalıysa bunu net raporlar.
-    """
     band = sd.get("band") or (1.65, 2.15)
     min_o = float(band[0])
     max_o = float(band[1])
@@ -485,7 +476,7 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
                     "source": "bilyoner_open",
                     "summary": f"{entry['label']} @ {odds:.2f} (Açık) -> PAS (Oran < {min_o:.2f})",
                 }
-            if ev_val < MIN_EV_PCT:
+            if ev_val is not None and ev_val < MIN_EV_PCT:
                 return {
                     "has_live_odds": True,
                     "pick_line": entry["label"],
@@ -507,6 +498,17 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
             }
 
         checked_txt = ", ".join(closed_seen) if closed_seen else ", ".join(priority)
+        if ALLOW_FALLBACK_WITHOUT_LIVE_ODDS:
+            pick_txt = f"{priority[0]} ({' / '.join(priority[1:])} açık ise)" if len(priority) > 1 else priority[0]
+            return {
+                "has_live_odds": False,
+                "pick_line": pick_txt,
+                "odds": None,
+                "action": "KONTROL_ET",
+                "reason": f"Bilyoner'de kapalı/oransız ({checked_txt}) — ekrandan açık çizgiyi kontrol et",
+                "source": "no_open_market_ref",
+                "summary": f"{pick_txt} | Canlı oran yok -> Bilyoner'de {min_o:.2f}+ açık çizgi varsa kontrol et",
+            }
         return {
             "has_live_odds": False,
             "pick_line": f"Açık Çizgi Yok ({' / '.join(priority)})",
@@ -517,18 +519,16 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
             "summary": f"Açık market bulunamadı ({checked_txt}) -> PAS",
         }
 
-    # Canlı oran akışı yok veya maç eşleşmedi
     if ALLOW_FALLBACK_WITHOUT_LIVE_ODDS:
-        fb_odds = round((min_o + max_o) / 2.0, 2)
         pick_txt = f"{priority[0]} ({' / '.join(priority[1:])} açık ise)" if len(priority) > 1 else priority[0]
         return {
             "has_live_odds": False,
             "pick_line": pick_txt,
-            "odds": fb_odds,
+            "odds": None,
             "action": "KONTROL_ET",
             "reason": "Canlı oran akışı yok; ekrandaki açık çizgi/oranı kontrol et",
-            "source": "band_ref",
-            "summary": f"{pick_txt} | Bant Ref: {min_o:.2f}-{max_o:.2f} -> Bilyoner'de açık oranı gör",
+            "source": "no_odds_ref",
+            "summary": f"{pick_txt} | Bant Ref: {min_o:.2f}-{max_o:.2f} -> Bilyoner'de açık oranı kontrol et",
         }
 
     return {
@@ -955,7 +955,7 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
         f_badge = _load_font(22, bold=True)
         draw.text((74, 66), "CANLI MAC TAKIP BOTU V4.2", fill=text_main, font=f_top)
         _draw_rounded_box(draw, (w - 230, 60, w - 74, 106), 18, pill_bg, outline=accent, width=2)
-        b_txt = "PAS" if is_pas else ("VIP 85+" if is_vip else "OYNA")
+        b_txt = "PAS" if is_pas else ("VIP 85+" if is_vip else ("KONTROL" if rec_action == "KONTROL_ET" else "OYNA"))
         bb = draw.textbbox((0, 0), b_txt, font=f_badge)
         draw.text(
             (w - 152 - (bb[2] - bb[0]) // 2, 83 - (bb[3] - bb[1]) // 2),
@@ -1181,8 +1181,9 @@ def fb_res(p, detail, market_hint=None):
     }
 
 
-def fb_in(p, lo, hi):
-    return p["minute"] is not None and lo <= p["minute"] <= hi
+def fb_in(p, lo, hi, tol=1):
+    m = p.get("minute")
+    return m is not None and (lo - tol) <= m <= (hi + tol)
 
 
 def fb_line(p):
@@ -1413,7 +1414,7 @@ def build_message(p, sd, res, state=None, stat_line=None, q_meta=None):
     cur_stake = recommended_stake_tl(state, sd, rec_odds)
     be_pct = breakeven_from_odds(rec_odds) if rec_odds is not None else breakeven(band)
     ev_str = f"{ev_val:+d}%" if ev_val is not None else "Oran bekleniyor"
-    odds_str = f"{rec_odds:.2f}" if rec_odds is not None else "OKUNAMADI / KAPALI"
+    odds_str = f"{rec_odds:.2f}" if rec_odds is not None else "OKUNAMADI / KONTROL ET"
 
     header = "🔥 VIP SİNYAL" if conf_score >= 85 else f"🚨 {sd['title']}"
 
@@ -1538,7 +1539,6 @@ def register_signal(state, p, sd, res, stat_line=None, q_meta=None):
 
 
 def _record_profit_tl(rec):
-    """Gerçek/kayıtlı oran varsa K/Z hesaplar; oran yoksa ve live_odds yoksa 0.0 döndürür."""
     won = rec.get("status") == "won"
     st_amt = float(rec.get("stake_tl") or stake_tl())
     used_odds = env_float_or_none(rec.get("actual_odds"))
@@ -1657,6 +1657,15 @@ def process_sport(state, sport, momentum_store=None):
              if STRATS[sid]["sport"] == sport and sid not in DISABLED]
 
     seen, total_events = set(), 0
+    diag = {
+        "window_hits": 0,
+        "stat_filtered": 0,
+        "score_filtered": 0,
+        "vip_filtered": 0,
+        "odds_pas": 0,
+        "new_signals": 0,
+    }
+
     for league, ev in iter_events(data, sport):
         total_events += 1
         p = parser(league, ev)
@@ -1684,6 +1693,7 @@ def process_sport(state, sport, momentum_store=None):
                 if not res:
                     continue
 
+                diag["window_hits"] += 1
                 stat_line = None
                 q_meta = None
                 if sport == "football":
@@ -1692,15 +1702,18 @@ def process_sport(state, sport, momentum_store=None):
                         st_fetched = True
                     ok_stat, reason = passes_fb_stat_filter(p, sd, st_cache)
                     if not ok_stat:
+                        diag["stat_filtered"] += 1
                         log(f"İstatistik filtresi eledi: {p['match']} / {sd['id']} -> {reason}")
                         continue
 
                     mom_score, _ = update_momentum(momentum_store if momentum_store is not None else {}, p, st_cache)
                     conf_score, _, tier_badge = calculate_signal_score(p, sd, st_cache, momentum_score=mom_score)
                     if conf_score < 70:
+                        diag["score_filtered"] += 1
                         log(f"Güven skoru filtresi eledi: {p['match']} / {sd['id']} -> Skor {conf_score}/100 (<70)")
                         continue
                     if VIP_ONLY and tier_badge != "VIP":
+                        diag["vip_filtered"] += 1
                         log(f"VIP_ONLY=1 filtresi eledi: {p['match']} / {sd['id']} -> Skor {conf_score}/100 (VIP değil)")
                         continue
 
@@ -1708,6 +1721,7 @@ def process_sport(state, sport, momentum_store=None):
                     ref_prob = p15 if (p.get("minute") or 0) >= 65 else p30
                     bet_rec = resolve_open_market_and_odds(p, sd, prob_pct=ref_prob)
                     if bet_rec.get("action") == "PAS":
+                        diag["odds_pas"] += 1
                         log(f"Oran/Açık market filtresi PAS dedi: {p['match']} / {sd['id']} -> {bet_rec.get('reason')}")
                         continue
 
@@ -1728,6 +1742,7 @@ def process_sport(state, sport, momentum_store=None):
                     stat_line = format_fb_stat_line(st_cache)
 
                 if register_signal(state, p, sd, res, stat_line=stat_line, q_meta=q_meta):
+                    diag["new_signals"] += 1
                     break
 
     for rec in state["signals"].values():
@@ -1740,7 +1755,11 @@ def process_sport(state, sport, momentum_store=None):
         if rec["sport"] == sport and rec.get("status") in ("won", "lost") and not rec.get("result_sent"):
             notify_result(state, rec)
 
-    log(f"{sport}: {total_events} canlı olay tarandı (İddaa filtresi aktif)")
+    log(
+        f"{sport}: {total_events} olay tarandı | pencere={diag['window_hits']} | "
+        f"stat_elendi={diag['stat_filtered']} | skor_elendi={diag['score_filtered']} | "
+        f"vip_elendi={diag['vip_filtered']} | oran_pas={diag['odds_pas']} | yeni_sinyal={diag['new_signals']}"
+    )
 
 
 # ------------------------------------------------------------------
@@ -1951,7 +1970,7 @@ def main():
         l_txt = sys.argv[4] if len(sys.argv) > 4 else None
         set_actual_odds(state, q, o, l_txt)
     elif cmd == "test":
-        success = send_telegram("🤖 *Test Başarılı!* v4.2.0 aktif: Açık market çözümleyici, gerçek oran görünürlüğü, EV/güven filtreleri ve ROI modülleri devrede.")
+        success = send_telegram("🤖 *Test Başarılı!* v4.2.1 aktif: Açık market çözümleyici, oran görünürlüğü, eleme teşhisi ve ROI modülleri devrede.")
         if success:
             log("Test mesajı Telegram'a başarıyla gönderildi!")
         else:
