@@ -1,8 +1,7 @@
-
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v4.2.2 - Açık Market Yönlendirme, Gerçek Oran Görünürlüğü,
+Canlı Sinyal Botu v4.2.4 - Tek Gol Basamağı Disiplini, Açık Market Yönlendirme,
 Güven Skoru, VIP Filtre, Sahte Baskı, Momentum, Gol Olasılığı, EV, ROI & Neon PNG Kart
 """
 import csv
@@ -354,6 +353,20 @@ def _normalize_line_key(label):
     return f"{num_str} {side}"
 
 
+def _parse_over_line_threshold(label):
+    s = str(label or "").strip().lower().replace(",", ".")
+    s = s.replace("üst", "ust").replace("alt", "alt")
+    if "alt" in s:
+        return None
+    m = re.search(r"(\d+(?:\.\d+)?)\s*(?:ust)?", s)
+    if not m:
+        return None
+    try:
+        return float(m.group(1))
+    except ValueError:
+        return None
+
+
 def _is_market_open_entry(entry):
     if not isinstance(entry, dict):
         return False
@@ -386,12 +399,8 @@ def _priority_lines_for_signal(p, sd):
     if p.get("sport") != "football":
         return [sd.get("pick", "Canlı Toplam")]
     tot = int(p.get("total", 0) or 0)
-    if sd.get("id") == "FB_IY1_00_BASKI" and tot == 0:
-        return ["0.5 Üst", "1.5 Üst", "2.5 Üst"]
-    first_over = f"{tot + 0.5:.1f} Üst"
-    second_over = f"{tot + 1.5:.1f} Üst"
-    third_over = f"{tot + 2.5:.1f} Üst"
-    return [first_over, second_over, third_over]
+    # Tek gol basamağı (+0.5) ana hedef; +1.5 üst basamaklara otomatik zorlama yapılmaz
+    return [f"{tot + 0.5:.1f} Üst"]
 
 
 def fetch_bilyoner_live_markets(p, sd):
@@ -507,15 +516,15 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
 
         checked_txt = ", ".join(closed_seen) if closed_seen else ", ".join(priority)
         if ALLOW_FALLBACK_WITHOUT_LIVE_ODDS:
-            pick_txt = f"{priority[0]} ({' / '.join(priority[1:])} açık ise)" if len(priority) > 1 else priority[0]
+            pick_txt = priority[0]
             return {
                 "has_live_odds": False,
                 "pick_line": pick_txt,
                 "odds": None,
                 "action": "KONTROL_ET",
-                "reason": f"Bilyoner'de kapalı/oransız ({checked_txt}) — ekrandan açık çizgiyi kontrol et",
+                "reason": f"Bilyoner'de kapalı/oransız ({checked_txt}) — {min_o:.2f}+ varsa kontrol et, yoksa PAS",
                 "source": "no_open_market_ref",
-                "summary": f"{pick_txt} | Canlı oran yok -> Bilyoner'de {min_o:.2f}+ açık çizgi varsa kontrol et",
+                "summary": f"{pick_txt} | {min_o:.2f}+ açık oran yoksa veya +1.5 çizgiye kaçıyorsa PAS",
             }
         return {
             "has_live_odds": False,
@@ -528,15 +537,15 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
         }
 
     if ALLOW_FALLBACK_WITHOUT_LIVE_ODDS:
-        pick_txt = f"{priority[0]} ({' / '.join(priority[1:])} açık ise)" if len(priority) > 1 else priority[0]
+        pick_txt = priority[0]
         return {
             "has_live_odds": False,
             "pick_line": pick_txt,
             "odds": None,
             "action": "KONTROL_ET",
-            "reason": "Canlı oran akışı yok; ekrandaki açık çizgi/oranı kontrol et",
+            "reason": "Canlı oran akışı yok; ana çizgide 1.65+ açık oran kontrol et",
             "source": "no_odds_ref",
-            "summary": f"{pick_txt} | Bant Ref: {min_o:.2f}-{max_o:.2f} -> Bilyoner'de açık oranı kontrol et",
+            "summary": f"{pick_txt} | Hedef {min_o:.2f}-{max_o:.2f} (düşük/kapalıysa PAS)",
         }
 
     return {
@@ -664,8 +673,8 @@ def calculate_signal_score(p, sd, st, momentum_score=40):
     elif sd.get("id") == "FB_ACIK_MAC_DEVAM_GOL":
         if 25 <= minute <= 40:
             score += 3.0
-        elif minute >= 45:
-            score -= 3.0
+        elif minute >= 42:
+            score -= 5.0
 
     if diff == 0:
         score += 3.0
@@ -751,9 +760,9 @@ def passes_fb_stat_filter(p, sd, st):
             activity = st.get("shots_total", 0) + st.get("corners_total", 0)
             xg_tot = st.get("xg_total")
             is_balanced_or_late = (p.get("home") == p.get("away")) or ((p.get("minute") or 0) >= 42)
-            min_act = (MIN_OPEN_MATCH_ACTIVITY + 2) if is_balanced_or_late else MIN_OPEN_MATCH_ACTIVITY
+            min_act = (MIN_OPEN_MATCH_ACTIVITY + 3) if is_balanced_or_late else MIN_OPEN_MATCH_ACTIVITY
             min_sot = 4 if is_balanced_or_late else 3
-            min_xg = max(MIN_OPEN_MATCH_XG, 1.05) if is_balanced_or_late else MIN_OPEN_MATCH_XG
+            min_xg = max(MIN_OPEN_MATCH_XG, 1.15) if is_balanced_or_late else MIN_OPEN_MATCH_XG
             if sot_tot < min_sot or activity < min_act:
                 return False, (
                     f"İvme üretim filtresi (isabetli şut {sot_tot}/{min_sot}, "
@@ -816,13 +825,8 @@ def fb_goal_line_hint(p, res, q_meta=None):
     if direction == "under":
         return f"Hedef: ALT ({MIN_TARGET_ODDS:.2f}+ oran bandi) | Skor: {p['total']}"
     tot = p.get("total", 0)
-    if tot == 0:
-        return f"GOL OLUR | 0.5 kapaliysa 1.5/2.5 Ust ({MIN_TARGET_ODDS:.2f}+ acik cizgi)"
-    if tot == 1:
-        return f"Hedef: 1.5 Ust / 2.5 Ust ({MIN_TARGET_ODDS:.2f}+ bandi) | Skor: 1 gol"
-    if tot == 2:
-        return f"Hedef: 3.5 Ust / 4.5 Ust (2.5 Ust kapali olabilir) | Skor: {p['home']}-{p['away']}"
-    return f"Hedef: {tot + 1.5:.1f} Ust ({tot + 0.5:.1f} kapaliysa) | Skor: {p['home']}-{p['away']}"
+    next_line = f"{tot + 0.5:.1f} Üst"
+    return f"Tek Hedef: {next_line} ({MIN_TARGET_ODDS:.2f}+) | +1.5 çizgiye kaçma"
 
 
 def iter_events(data, sport="football"):
@@ -885,7 +889,7 @@ def send_telegram_photo(png_bytes, caption=""):
 
 
 # ------------------------------------------------------------------
-# DİNAMİK NEON PNG SİNYAL KARTI (V4.2.2)
+# DİNAMİK NEON PNG SİNYAL KARTI (V4.2.4)
 # ------------------------------------------------------------------
 def _load_font(size, bold=False):
     if not HAS_PIL:
@@ -1037,7 +1041,7 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
 
         warn_txt, f_warn = _fit_text(
             draw,
-            f"Bilyoner'de {min_req_odds:.2f}+ acik oran yoksa veya PAS uyarisi varsa PAS",
+            f"Ana cizgi {min_req_odds:.2f} altindaysa veya +1.5 cizgiye kaciyorsa PAS",
             w - 130,
             24,
             bold=True,
@@ -1104,11 +1108,11 @@ def decay_risk_note(p, sd=None, q_meta=None):
     if qm.get("recommendation_summary"):
         return qm["recommendation_summary"]
     if sd and sd.get("id") == "FB_SURPRIZ_200_PLUS":
-        return f"Yüksek Varyans — {SURPRISE_MIN_ODDS:.2f}+ açık çizgi varsa ve erken baskı sürüyorsa değerlendir, yoksa PAS"
+        return f"Yüksek Varyans — {SURPRISE_MIN_ODDS:.2f}+ açık ana çizgi varsa değerlendir, yoksa PAS"
     if p["sport"] == "football":
         if p.get("minute") is not None and p["minute"] >= 42:
-            return f"Yüksek — geç/dengeli an; oran {MIN_TARGET_ODDS:.2f} altındaysa veya kapalıysa PAS"
-        return f"Orta — kapalı çizgiyi atla, açık market ve {MIN_TARGET_ODDS:.2f}+ oran kontrol et, yoksa PAS"
+            return f"Yüksek — geç an; ana çizgi {MIN_TARGET_ODDS:.2f} altındaysa veya +1.5 çizgiye kaçıyorsa PAS"
+        return f"Orta — tek gol çizgisinde {MIN_TARGET_ODDS:.2f}+ açık oran varsa değerlendir, düşük/kapalıysa PAS"
     return f"Orta — çizgi/oran {MIN_TARGET_ODDS:.2f} bandındaysa değerlendir, düşükse PAS"
 
 
@@ -1128,7 +1132,7 @@ def form_note(state, sid, band, sport):
 
     min_o = max(float(band[0]), MIN_TARGET_ODDS)
     band_txt = f"Değer bandı {min_o:.2f}-{band[1]:.2f}"
-    action = f"{band_txt} (çizgi/oran sende)" if sport == "basketball" else f"{band_txt} (Bilyoner açık çizgi ve oranı kontrol et)"
+    action = f"{band_txt} (çizgi/oran sende)" if sport == "basketball" else f"{band_txt} (Bilyoner tek gol ana çizgisini kontrol et)"
     return f"{hist} — {action}"
 
 
@@ -1205,51 +1209,52 @@ def fb_line(p):
 
 @strat("FB_SURPRIZ_200_PLUS", "football",
        f"2.00+ Erken 0-0 Kırılma ({FB_SURPRISE_IY1_MIN}-{FB_SURPRISE_IY1_MAX}', 0-0)",
-       "⚡ 2.00+ ERKEN 0-0 KIRILMA", "2.00+ Açık 1.5/2.5 Üst",
+       "⚡ 2.00+ ERKEN 0-0 KIRILMA", "2.00+ Açık 0.5 Üst",
        (SURPRISE_MIN_ODDS, SURPRISE_MAX_ODDS), is_special=True)
 def fb_surpriz_200_plus(p):
     if fb_in(p, FB_SURPRISE_IY1_MIN, FB_SURPRISE_IY1_MAX) and p["total"] == 0:
         return fb_res(
             p,
-            f"{fb_line(p)}\nErken 0-0 kilit kırılma baskısı — bültende 2.00+ açık çizgi varsa sürpriz radarı",
-            market_hint="SURPRIZ 2.00+ | Erken 0-0 baski (0-0)",
+            f"{fb_line(p)}\nErken 0-0 kilit kırılma baskısı — bültende 2.00+ açık 0.5 Üst varsa sürpriz radarı",
+            market_hint="SURPRIZ 2.00+ | Erken 0-0 baski (0.5 Ust)",
         )
     return None
 
 
 @strat("FB_IY1_00_BASKI", "football",
        f"İlk Yarı 0-0 Baskı ({FB_IY1_00_MIN}-{FB_IY1_00_MAX}', GOL OLUR)",
-       "0-0 BASKI ALARMI — GOL OLUR", "0.5 / 1.5 / 2.5 Üst (Açık Çizgi)", (1.65, 2.15))
+       "0-0 BASKI ALARMI — GOL OLUR", "0.5 Üst (Açık Çizgi)", (1.65, 2.15))
 def fb_iy1_00_baski(p):
     if fb_in(p, FB_IY1_00_MIN, FB_IY1_00_MAX) and p["total"] == 0:
         return fb_res(
             p,
-            f"{fb_line(p)}\nKarar: GOL OLUR — kapalı çizgiyi atla, açık 0.5/1.5/2.5 Üst ({MIN_TARGET_ODDS:.2f}+) bak",
-            market_hint=f"GOL OLUR | Acik cizgi ({MIN_TARGET_ODDS:.2f}+) sec",
+            f"{fb_line(p)}\nKarar: GOL OLUR — 0.5 Üst ({MIN_TARGET_ODDS:.2f}+) açık oranını kontrol et, düşük/kapalıysa PAS",
+            market_hint=f"GOL OLUR | 0.5 Ust ({MIN_TARGET_ODDS:.2f}+)",
         )
 
 
 @strat("FB_ACIK_MAC_DEVAM_GOL", "football",
        f"Açık Maç İvmesi ({FB_OPEN_MIN_MIN}-{FB_OPEN_MAX_MIN}', {FB_OPEN_MIN_GOALS}+ gol)",
-       "FUTBOL DEĞER ALARMI (AÇIK MAÇ İVMESİ)", "Ek Gol / Açık Canlı Üst", (1.65, 2.15))
+       "FUTBOL DEĞER ALARMI (AÇIK MAÇ İVMESİ)", "Ek Gol / Tek Gol Üst", (1.65, 2.15))
 def fb_acik_mac_devam_gol(p):
     if (
         fb_in(p, FB_OPEN_MIN_MIN, FB_OPEN_MAX_MIN)
         and p["total"] >= FB_OPEN_MIN_GOALS
         and p["diff"] <= MAX_GOAL_DIFF_FOR_MOMENTUM
     ):
+        next_line = f"{p['total'] + 0.5:.1f} Üst"
         return fb_res(
             p,
-            f"{fb_line(p)}\nSkor açık, fark dengeli ve üretim sürüyor — açık üst çizgisini kontrol et",
-            market_hint=f"Hedef: {p['total'] + 0.5:.1f} / {p['total'] + 1.5:.1f} Acik Ust | Skor: {p['home']}-{p['away']}",
+            f"{fb_line(p)}\nSkor açık ve üretim sürüyor — yalnızca {next_line} ({MIN_TARGET_ODDS:.2f}+) kontrol et",
+            market_hint=f"Hedef: {next_line} ({MIN_TARGET_ODDS:.2f}+) | +1.5 çizgiye kaçma",
         )
 
 
 @strat("FB_IY2_00", "football", f"0-0 değer penceresi ({FB_IY2_00_MIN}-{FB_IY2_00_MAX}')",
-       "FUTBOL DEĞER ALARMI (0-0, 1.65+ HEDEF)", "1.5 Üst / İkinci Yarı Gol", (1.65, 2.15))
+       "FUTBOL DEĞER ALARMI (0-0, 1.65+ HEDEF)", "0.5 Üst / İkinci Yarı Gol", (1.65, 2.15))
 def fb_iy2_00(p):
     if fb_in(p, FB_IY2_00_MIN, FB_IY2_00_MAX) and p["total"] == 0:
-        return fb_res(p, f"{fb_line(p)}\nİkinci yarı değer penceresi — 1.09 0.5 Üst yerine 1.65+ değer marketi kontrol et")
+        return fb_res(p, f"{fb_line(p)}\nİkinci yarı değer penceresi — 0.5 Üst ({MIN_TARGET_ODDS:.2f}+) açık oranını kontrol et")
 
 
 @strat("FB_KG_VAR_ACIK_MAC", "football", f"İki Yönlü Açık Maç KG Var ({FB_KG_MIN}-{FB_KG_MAX}')",
@@ -1259,37 +1264,37 @@ def fb_kg_var_acik_mac(p):
         return fb_res(
             p,
             f"{fb_line(p)}\nTek gollü açık maç penceresi — iki yönlü şut ve hücum dengesi onaylı",
-            market_hint=f"Hedef: KG Var (1.65+ bandi) | Skor: {p['home']}-{p['away']}",
+            market_hint=f"Hedef: KG Var ({MIN_TARGET_ODDS:.2f}+ bandi) | Skor: {p['home']}-{p['away']}",
         )
 
 
 @strat("FB_COK_GOLLU_ERKEN", "football", f"Yüksek Tempolu Erken Maç ({FB_EARLY_HIGH_MIN_START}-{FB_EARLY_HIGH_MIN_END}', 3+ gol)",
-       "FUTBOL DEĞER ALARMI (TEMPO / EK GOL)", "Sıradaki Gol / Canlı Üst", (1.65, 2.10))
+       "FUTBOL DEĞER ALARMI (TEMPO / EK GOL)", "Sıradaki Gol / Tek Gol Üst", (1.65, 2.10))
 def fb_cok_gollu(p):
     if (
         fb_in(p, FB_EARLY_HIGH_MIN_START, FB_EARLY_HIGH_MIN_END)
         and p["total"] >= 3
         and p["diff"] <= MAX_GOAL_DIFF_FOR_MOMENTUM
     ):
-        return fb_res(p, f"{fb_line(p)}\nYüksek tempolu ve kopmamış erken maç — açık üst çizgisini kontrol et")
+        return fb_res(p, f"{fb_line(p)}\nYüksek tempolu ve kopmamış erken maç — {p['total'] + 0.5:.1f} Üst çizgisini kontrol et")
 
 
 @strat("FB_GERIDEN_FARK2", "football", "2 gol fark baskısı, 55-80'",
-       "FUTBOL DEĞER ALARMI (2 FARK BASKI)", "Sıradaki Gol / Canlı Üst", (1.65, 2.15))
+       "FUTBOL DEĞER ALARMI (2 FARK BASKI)", "Sıradaki Gol / Tek Gol Üst", (1.65, 2.15))
 def fb_fark2(p):
     if fb_in(p, 55, 80) and p["diff"] == 2:
         return fb_res(p, f"{fb_line(p)}\n2 gol fark baskısı — reaksiyon ve açık oyun potansiyeli")
 
 
 @strat("FB_TEK_FARK_70", "football", f"Tek farkla önde, {FB_LATE_MIN}-{FB_LATE_MAX}'",
-       "FUTBOL DEĞER ALARMI (TEK FARK)", "Ek Gol Olur / Canlı Üst", (1.65, 2.05))
+       "FUTBOL DEĞER ALARMI (TEK FARK)", "Ek Gol Olur / Tek Gol Üst", (1.65, 2.05))
 def fb_tek_fark(p):
     if fb_in(p, FB_LATE_MIN, FB_LATE_MAX) and p["diff"] == 1:
-        return fb_res(p, f"{fb_line(p)}\nTek fark üstünlüğü — 1.65+ bandındaki gol marketini kontrol et")
+        return fb_res(p, f"{fb_line(p)}\nTek fark üstünlüğü — {p['total'] + 0.5:.1f} Üst ({MIN_TARGET_ODDS:.2f}+) marketini kontrol et")
 
 
 @strat("OZEL_FB_BASKI_SIKISMA", "football", "Görünmeyen Baskı ve Sıkışma (Değer Sinyali)",
-       "🔔 DEĞER SİNYALİ (1.65+ Hedef)", "Sıradaki Gol Olur / Canlı Üst", (1.70, 2.20), is_special=True)
+       "🔔 DEĞER SİNYALİ (1.65+ Hedef)", "Sıradaki Gol Olur / Tek Gol Üst", (1.70, 2.20), is_special=True)
 def ozel_fb_baski(p):
     if fb_in(p, 65, 78) and p["total"] <= 1:
         return {
@@ -1451,7 +1456,7 @@ def build_message(p, sd, res, state=None, stat_line=None, q_meta=None):
         f"🎲 Başa baş isabet: %{be_pct:.0f}",
         f"📌 Form & Not: {note}",
         "",
-        f"🛑 Açık çizgi yoksa, oran {min_o:.2f} altındaysa veya PAS uyarısı varsa PAS",
+        f"🛑 Tek gol ana çizgisi {min_o:.2f} altındaysa veya +1.5 çizgiye kaçıyorsa PAS",
     ]
     return "\n".join(lines)
 
@@ -1564,8 +1569,8 @@ def _record_profit_tl(rec):
     return round(((used_odds - 1.0) * st_amt) if won else -st_amt, 2)
 
 
-def record_signal_history(rec):
-    if rec.get("history_logged") or rec.get("status") not in ("won", "lost"):
+def record_signal_history(rec, force=False):
+    if (rec.get("history_logged") and not force) or rec.get("status") not in ("won", "lost"):
         return
     used_odds = env_float_or_none(rec.get("actual_odds"))
     profit = _record_profit_tl(rec)
@@ -1654,7 +1659,14 @@ def settle(rec, final_total, state=None):
         return
     avg = (final_total - base) / max(rec.get("n", 1), 1)
     ref = rec.get("ref", 0.0)
-    ok = avg > ref if rec.get("direction") == "over" else avg < ref
+
+    line_str = rec.get("actual_line") or rec.get("recommended_pick") or ""
+    threshold = _parse_over_line_threshold(line_str) if rec.get("sport") == "football" else None
+    if threshold is not None and "(" not in line_str:
+        ok = final_total > threshold
+    else:
+        ok = avg > ref if rec.get("direction") == "over" else avg < ref
+
     rec["status"] = "won" if ok else "lost"
     rec["seg_avg"] = round(avg, 1)
     record_signal_history(rec)
@@ -1782,11 +1794,11 @@ def process_sport(state, sport, momentum_store=None):
 # ------------------------------------------------------------------
 # GERÇEK ORAN KAYDI, ORAN BANDI KIYASI & ROI RAPORU
 # ------------------------------------------------------------------
-def set_actual_odds(state, query, odds_val, line_label=None):
+def set_actual_odds(state, query, odds_val, line_label=None, status_override=None):
     q = str(query or "").strip().lower()
     odds = env_float_or_none(odds_val)
     if not q or odds is None:
-        log("Kullanım: python sinyal_botu.py set_odds <maç_adı> <oran> [çizgi]")
+        log("Kullanım: python sinyal_botu.py set_odds <maç_adı> <oran> [çizgi] [won|lost]")
         return False
 
     matches = [
@@ -1803,12 +1815,17 @@ def set_actual_odds(state, query, odds_val, line_label=None):
     target["has_live_odds"] = True
     if line_label:
         target["actual_line"] = str(line_label).strip()
+    if status_override and str(status_override).strip().lower() in ("won", "lost"):
+        target["status"] = str(status_override).strip().lower()
+        target["result_sent"] = True
+        record_signal_history(target, force=True)
     ref_prob = target.get("probability_30") or target.get("probability_15") or 65
     ev_val, _, _ = calculate_ev(ref_prob, target["actual_odds"])
     target["ev_value"] = ev_val
     log(
         f"Gerçek bülten kaydı güncellendi: {target['match']} | "
-        f"Oran: {target['actual_odds']:.2f} | Çizgi: {target.get('actual_line') or '-'} | EV: {ev_val:+d}%"
+        f"Oran: {target['actual_odds']:.2f} | Çizgi: {target.get('actual_line') or '-'} | "
+        f"Durum: {target.get('status')} | EV: {ev_val:+d}%"
     )
     return True
 
@@ -1994,9 +2011,10 @@ def main():
         q = sys.argv[2] if len(sys.argv) > 2 else ""
         o = sys.argv[3] if len(sys.argv) > 3 else ""
         l_txt = sys.argv[4] if len(sys.argv) > 4 else None
-        set_actual_odds(state, q, o, l_txt)
+        st_ovr = sys.argv[5] if len(sys.argv) > 5 else None
+        set_actual_odds(state, q, o, l_txt, st_ovr)
     elif cmd == "test":
-        success = send_telegram("🤖 *Test Başarılı!* v4.2.2 aktif: Açık market çözümleyici, oran görünürlüğü, eleme teşhisi ve ROI modülleri devrede.")
+        success = send_telegram("🤖 *Test Başarılı!* v4.2.4 aktif: Tek gol basamağı disiplini, açık market çözümleyici, eleme teşhisi ve ROI modülleri devrede.")
         if success:
             log("Test mesajı Telegram'a başarıyla gönderildi!")
         else:
