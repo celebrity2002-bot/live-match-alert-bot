@@ -2529,6 +2529,46 @@
       "final_total": 5,
       "settled": "2026-12-07T15:50:32.759488+00:00",
       "seg_avg": 2.0
+    },
+    "fb_1873596|FB_ACIK_MAC_DEVAM_GOL": {
+      "key": "fb_1873596|FB_ACIK_MAC_DEVAM_GOL",
+      "sport": "football",
+      "match_id": "fb_1873596",
+      "match": "Al-Wasl - Al Ittihad",
+      "league": "Asia AFC Champions League Elite: West",
+      "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+      "pick": "Ek Gol / Açık Canlı Üst",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-07T16:40:35.192025+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 2,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 2,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "2-0",
+      "last_score": "2-0",
+      "stats_summary": "Isabetli Sut 3/12 (3-0) | Korner 4 | Sari Kart 2",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "2.5 Üst (3.5 Üst / 4.5 Üst açık ise)",
+      "recommended_pick": "2.5 Üst (3.5 Üst / 4.5 Üst açık ise)",
+      "recommended_odds": null,
+      "recommendation_action": "KONTROL_ET",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 82,
+      "momentum_score": 62,
+      "probability_15": 54,
+      "probability_30": 79,
+      "ev_value": null
     }
   }
 }
