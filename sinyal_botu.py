@@ -1,7 +1,8 @@
+
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v4.2.1 - Açık Market Yönlendirme, Gerçek Oran Görünürlüğü,
+Canlı Sinyal Botu v4.2.2 - Açık Market Yönlendirme, Gerçek Oran Görünürlüğü,
 Güven Skoru, VIP Filtre, Sahte Baskı, Momentum, Gol Olasılığı, EV, ROI & Neon PNG Kart
 """
 import csv
@@ -108,7 +109,7 @@ DEFAULT_DISABLED = {
 ENV_DISABLED = {x.strip().upper() for x in os.getenv("DISABLE_STRATEGIES", "").split(",") if x.strip()}
 DISABLED = DEFAULT_DISABLED | ENV_DISABLED
 
-# Her maçtan en fazla 1 sinyal
+# Her maçtan en fazla 1 aktif/gönderilmiş sinyal
 MAX_LIVE_PER_MATCH = env_num("MAX_LIVE_PER_MATCH", 1, int)
 SEND_RESULTS = (os.getenv("SEND_RESULTS", "on") or "on").strip().lower()
 HIDE_DISABLED_IN_SUMMARY = os.getenv("HIDE_DISABLED_IN_SUMMARY", "1") == "1"
@@ -192,8 +193,15 @@ def log(msg):
 
 
 # ------------------------------------------------------------------
-# STATE & MOMENTUM STORAGE
+# STATE & MOMENTUM STORAGE (ATOMİK YAZMA)
 # ------------------------------------------------------------------
+def _atomic_write_json(target_path: Path, payload):
+    tmp_path = target_path.with_name(f"{target_path.name}.{os.getpid()}.tmp")
+    data_str = json.dumps(payload, ensure_ascii=False, indent=2)
+    tmp_path.write_text(data_str, encoding="utf-8")
+    os.replace(tmp_path, target_path)
+
+
 def load_state():
     if STATE_PATH.exists():
         try:
@@ -204,7 +212,7 @@ def load_state():
 
 
 def save_state(state):
-    STATE_PATH.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    _atomic_write_json(STATE_PATH, state)
 
 
 def load_momentum_store():
@@ -219,7 +227,7 @@ def load_momentum_store():
 
 
 def save_momentum_store(store):
-    MOMENTUM_PATH.write_text(json.dumps(store, ensure_ascii=False, indent=2), encoding="utf-8")
+    _atomic_write_json(MOMENTUM_PATH, store)
 
 
 # ------------------------------------------------------------------
@@ -447,9 +455,9 @@ def fetch_bilyoner_live_markets(p, sd):
 
 
 def resolve_open_market_and_odds(p, sd, prob_pct=65):
-    band = sd.get("band") or (1.65, 2.15)
-    min_o = float(band[0])
-    max_o = float(band[1])
+    band = sd.get("band") or (MIN_TARGET_ODDS, 2.15)
+    min_o = max(float(band[0]), MIN_TARGET_ODDS)
+    max_o = max(float(band[1]), min_o)
     priority = _priority_lines_for_signal(p, sd)
     markets_map = fetch_bilyoner_live_markets(p, sd)
 
@@ -809,9 +817,9 @@ def fb_goal_line_hint(p, res, q_meta=None):
         return f"Hedef: ALT ({MIN_TARGET_ODDS:.2f}+ oran bandi) | Skor: {p['total']}"
     tot = p.get("total", 0)
     if tot == 0:
-        return "GOL OLUR | 0.5 kapaliysa 1.5/2.5 Ust (1.65+ acik cizgi)"
+        return f"GOL OLUR | 0.5 kapaliysa 1.5/2.5 Ust ({MIN_TARGET_ODDS:.2f}+ acik cizgi)"
     if tot == 1:
-        return "Hedef: 1.5 Ust / 2.5 Ust (1.65+ bandi) | Skor: 1 gol"
+        return f"Hedef: 1.5 Ust / 2.5 Ust ({MIN_TARGET_ODDS:.2f}+ bandi) | Skor: 1 gol"
     if tot == 2:
         return f"Hedef: 3.5 Ust / 4.5 Ust (2.5 Ust kapali olabilir) | Skor: {p['home']}-{p['away']}"
     return f"Hedef: {tot + 1.5:.1f} Ust ({tot + 0.5:.1f} kapaliysa) | Skor: {p['home']}-{p['away']}"
@@ -877,7 +885,7 @@ def send_telegram_photo(png_bytes, caption=""):
 
 
 # ------------------------------------------------------------------
-# DİNAMİK NEON PNG SİNYAL KARTI (V4.2)
+# DİNAMİK NEON PNG SİNYAL KARTI (V4.2.2)
 # ------------------------------------------------------------------
 def _load_font(size, bold=False):
     if not HAS_PIL:
@@ -986,15 +994,17 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
         mb = draw.textbbox((0, 0), match_txt, font=f_match)
         draw.text(((w - (mb[2] - mb[0])) // 2, 258), match_txt, fill=text_main, font=f_match)
 
-        first_line = res["detail"].split("\n")[0]
+        detail_parts = res["detail"].split("\n")
+        first_line = detail_parts[0]
         sub_txt, f_sub = _fit_text(draw, first_line, w - 140, 30, bold=True, min_size=20)
         sb = draw.textbbox((0, 0), sub_txt, font=f_sub)
-        draw.text(((w - (sb[2] - sb[0])) // 2, 316), sub_txt, fill=text_muted, font=f_sub)
+        draw.text(((w - (sb[2] - sb[0])) // 2, 312), sub_txt, fill=text_muted, font=f_sub)
 
-        if p.get("league"):
-            lg_txt, f_lg = _fit_text(draw, p["league"], w - 160, 22, bold=False, min_size=18)
+        second_line = detail_parts[1] if len(detail_parts) > 1 else (p.get("league") or "")
+        if second_line:
+            lg_txt, f_lg = _fit_text(draw, second_line, w - 120, 22, bold=False, min_size=18)
             lb = draw.textbbox((0, 0), lg_txt, font=f_lg)
-            draw.text(((w - (lb[2] - lb[0])) // 2, 356), lg_txt, fill=text_muted, font=f_lg)
+            draw.text(((w - (lb[2] - lb[0])) // 2, 352), lg_txt, fill=text_muted, font=f_lg)
 
         ev_str = f"{ev_val:+d}%" if ev_val is not None else "N/A"
         metric_rows = [
@@ -1017,8 +1027,9 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
         draw.text(((w - (pb[2] - pb[0])) // 2, y_cursor + 28), play_txt, fill=text_main, font=f_play)
 
         band = sd["band"]
+        min_req_odds = max(float(band[0]), MIN_TARGET_ODDS)
         cur_stake = recommended_stake_tl(state, sd, rec_odds)
-        band_str = f"Hedef Bant: {band[0]:.2f}-{band[1]:.2f}   |   Tutar: {cur_stake} TL"
+        band_str = f"Hedef Bant: {min_req_odds:.2f}-{band[1]:.2f}   |   Tutar: {cur_stake} TL"
         band_txt, f_band = _fit_text(draw, band_str, w - 160, 30, bold=True, min_size=22)
         _draw_rounded_box(draw, (74, y_cursor + 98, w - 74, y_cursor + 176), 38, (20, 46, 30), outline=accent, width=3)
         bb2 = draw.textbbox((0, 0), band_txt, font=f_band)
@@ -1026,7 +1037,7 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
 
         warn_txt, f_warn = _fit_text(
             draw,
-            f"Bilyoner'de {band[0]:.2f}+ acik oran yoksa veya PAS uyarisi varsa PAS",
+            f"Bilyoner'de {min_req_odds:.2f}+ acik oran yoksa veya PAS uyarisi varsa PAS",
             w - 130,
             24,
             bold=True,
@@ -1115,7 +1126,8 @@ def form_note(state, sid, band, sport):
         status_tag = "Karne zayıf" if (done >= 4 and rate < be) else "Karne izleniyor"
         hist = f"Geçmiş {won}/{done} (%{rate:.0f}) | {sample_tag} | {status_tag}"
 
-    band_txt = f"Değer bandı {band[0]:.2f}-{band[1]:.2f}"
+    min_o = max(float(band[0]), MIN_TARGET_ODDS)
+    band_txt = f"Değer bandı {min_o:.2f}-{band[1]:.2f}"
     action = f"{band_txt} (çizgi/oran sende)" if sport == "basketball" else f"{band_txt} (Bilyoner açık çizgi ve oranı kontrol et)"
     return f"{hist} — {action}"
 
@@ -1397,6 +1409,7 @@ def bb_q4_yakin(p):
 # ------------------------------------------------------------------
 def build_message(p, sd, res, state=None, stat_line=None, q_meta=None):
     band = sd["band"]
+    min_o = max(float(band[0]), MIN_TARGET_ODDS)
     line = "━━━━━━━━━━━━━━"
     icon = "⚽" if p["sport"] == "football" else "🏀"
     detail = res["detail"].split("\n")
@@ -1412,7 +1425,7 @@ def build_message(p, sd, res, state=None, stat_line=None, q_meta=None):
     rec_action = qm.get("recommendation_action", "OYNA")
     rec_summary = decay_risk_note(p, sd=sd, q_meta=qm)
     cur_stake = recommended_stake_tl(state, sd, rec_odds)
-    be_pct = breakeven_from_odds(rec_odds) if rec_odds is not None else breakeven(band)
+    be_pct = breakeven_from_odds(rec_odds) if rec_odds is not None else breakeven((min_o, max(float(band[1]), min_o)))
     ev_str = f"{ev_val:+d}%" if ev_val is not None else "Oran bekleniyor"
     odds_str = f"{rec_odds:.2f}" if rec_odds is not None else "OKUNAMADI / KONTROL ET"
 
@@ -1438,7 +1451,7 @@ def build_message(p, sd, res, state=None, stat_line=None, q_meta=None):
         f"🎲 Başa baş isabet: %{be_pct:.0f}",
         f"📌 Form & Not: {note}",
         "",
-        f"🛑 Açık çizgi yoksa, oran {band[0]:.2f} altındaysa veya PAS uyarısı varsa PAS",
+        f"🛑 Açık çizgi yoksa, oran {min_o:.2f} altındaysa veya PAS uyarısı varsa PAS",
     ]
     return "\n".join(lines)
 
@@ -1453,7 +1466,11 @@ def dispatch_signal_telegram(p, sd, res, state=None, stat_line=None, q_meta=None
 
 
 def match_already_has_signal(state, match_id):
-    return any(r.get("match_id") == match_id for r in state.get("signals", {}).values())
+    return any(
+        r.get("match_id") == match_id
+        and (r.get("status") == "pending" or r.get("sent") is True)
+        for r in state.get("signals", {}).values()
+    )
 
 
 def register_signal(state, p, sd, res, stat_line=None, q_meta=None):
@@ -1802,12 +1819,14 @@ def _calc_strategy_roi_stats(recs, fallback_band):
     done = won + lost
     net_profit = 0.0
     total_staked = 0.0
+    priced_count = 0
     for r in recs:
         if r.get("status") not in ("won", "lost"):
             continue
         used_odds = env_float_or_none(r.get("actual_odds"))
         if used_odds is None:
             continue
+        priced_count += 1
         st_amt = float(r.get("stake_tl") or stake_tl())
         total_staked += st_amt
         net_profit += ((used_odds - 1.0) * st_amt) if r.get("status") == "won" else -st_amt
@@ -1816,6 +1835,8 @@ def _calc_strategy_roi_stats(recs, fallback_band):
         "total": done,
         "won": won,
         "lost": lost,
+        "priced": priced_count,
+        "unpriced": max(0, done - priced_count),
         "roi_pct": roi_pct,
         "net_profit": net_profit,
     }
@@ -1826,6 +1847,8 @@ def roi_report(state):
     total_sig = len(closed)
     total_won = sum(1 for r in closed if r.get("status") == "won")
     total_lost = sum(1 for r in closed if r.get("status") == "lost")
+    priced_closed = [r for r in closed if env_float_or_none(r.get("actual_odds")) is not None]
+    unpriced_cnt = total_sig - len(priced_closed)
 
     by_strat = {}
     for r in closed:
@@ -1857,10 +1880,10 @@ def roi_report(state):
 
     lines = [
         "📈 ROI RAPORU",
-        f"Toplam Sinyal: {total_sig}",
+        f"Toplam Sonuçlanan: {total_sig} (Oranlı: {len(priced_closed)} | Oransız: {unpriced_cnt})",
         f"Toplam Kazanan: {total_won}",
         f"Toplam Kaybeden: {total_lost}",
-        f"ROI %: {overall_roi:+.1f}%",
+        f"Oranlı Kupon ROI %: {overall_roi:+.1f}%",
         f"Net Kar: {overall_net:+.0f} TL",
         f"En Karlı Strateji: {best_label}",
         f"En Zararlı Strateji: {worst_label}",
@@ -1936,7 +1959,10 @@ def summary(state):
         roi_st = _calc_strategy_roi_stats(recs, band)
         lines.append(f"{label}")
         if recs[0]["sport"] == "football":
-            lines.append(f"  Toplam Sinyal {done} | Kazanan {won} | Kaybeden {lost} | Bekleyen {pend}")
+            lines.append(
+                f"  Toplam Sinyal {done} (Oranlı {roi_st['priced']}) | "
+                f"Kazanan {won} | Kaybeden {lost} | Bekleyen {pend}"
+            )
             lines.append(
                 f"  İsabet {rate} (başa baş %{breakeven(band):.0f}) | "
                 f"ROI {roi_st['roi_pct']:+.1f}% | Net Kar {roi_st['net_profit']:+.0f} TL"
@@ -1970,7 +1996,7 @@ def main():
         l_txt = sys.argv[4] if len(sys.argv) > 4 else None
         set_actual_odds(state, q, o, l_txt)
     elif cmd == "test":
-        success = send_telegram("🤖 *Test Başarılı!* v4.2.1 aktif: Açık market çözümleyici, oran görünürlüğü, eleme teşhisi ve ROI modülleri devrede.")
+        success = send_telegram("🤖 *Test Başarılı!* v4.2.2 aktif: Açık market çözümleyici, oran görünürlüğü, eleme teşhisi ve ROI modülleri devrede.")
         if success:
             log("Test mesajı Telegram'a başarıyla gönderildi!")
         else:
