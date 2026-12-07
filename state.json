@@ -2701,6 +2701,46 @@
       "final_total": 3,
       "settled": "2026-12-07T19:40:36.127825+00:00",
       "seg_avg": 1.0
+    },
+    "fb_1785464|FB_ACIK_MAC_DEVAM_GOL": {
+      "key": "fb_1785464|FB_ACIK_MAC_DEVAM_GOL",
+      "sport": "football",
+      "match_id": "fb_1785464",
+      "match": "Fiorentina - Cagliari",
+      "league": "Italy Serie A",
+      "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+      "pick": "Ek Gol / Tek Gol Üst",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-07T20:30:49.773695+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 2,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 2,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "1-1",
+      "last_score": "1-1",
+      "stats_summary": "xG 1.50 | Isabetli Sut 7/13 (4-3) | Korner 4",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "2.5 Üst",
+      "recommended_pick": "2.5 Üst",
+      "recommended_odds": null,
+      "recommendation_action": "KONTROL_ET",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 100,
+      "momentum_score": 100,
+      "probability_15": 64,
+      "probability_30": 87,
+      "ev_value": null
     }
   }
 }
