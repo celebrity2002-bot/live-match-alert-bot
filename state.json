@@ -2486,6 +2486,46 @@
       "final_total": 5,
       "settled": "2026-12-07T13:10:35.870122+00:00",
       "seg_avg": 3.0
+    },
+    "fb_1873599|FB_ACIK_MAC_DEVAM_GOL": {
+      "key": "fb_1873599|FB_ACIK_MAC_DEVAM_GOL",
+      "sport": "football",
+      "match_id": "fb_1873599",
+      "match": "Pakhtakor Tashkent - Tractor FC",
+      "league": "Asia AFC Champions League Elite: West",
+      "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+      "pick": "Ek Gol / Açık Canlı Üst",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-07T14:25:28.147233+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 3,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 3,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "2-1",
+      "last_score": "2-1",
+      "stats_summary": "Isabetli Sut 4/7 (2-2) | Korner 5 | Sari Kart 2",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "3.5 Üst (4.5 Üst / 5.5 Üst açık ise)",
+      "recommended_pick": "3.5 Üst (4.5 Üst / 5.5 Üst açık ise)",
+      "recommended_odds": null,
+      "recommendation_action": "KONTROL_ET",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 86,
+      "momentum_score": 43,
+      "probability_15": 50,
+      "probability_30": 75,
+      "ev_value": null
     }
   }
 }
