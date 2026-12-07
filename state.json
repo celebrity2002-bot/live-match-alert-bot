@@ -2655,6 +2655,46 @@
       "probability_15": 54,
       "probability_30": 79,
       "ev_value": null
+    },
+    "fb_1785465|FB_ACIK_MAC_DEVAM_GOL": {
+      "key": "fb_1785465|FB_ACIK_MAC_DEVAM_GOL",
+      "sport": "football",
+      "match_id": "fb_1785465",
+      "match": "Venezia - Sassuolo",
+      "league": "Italy Serie A",
+      "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+      "pick": "Ek Gol / Açık Canlı Üst",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-07T18:40:37.256166+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 2,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 2,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "1-1",
+      "last_score": "1-1",
+      "stats_summary": "xG 1.92 | Isabetli Sut 5/10 (4-1) | Korner 5 | Kirmizi Kart 1",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "2.5 Üst (3.5 Üst / 4.5 Üst açık ise)",
+      "recommended_pick": "2.5 Üst (3.5 Üst / 4.5 Üst açık ise)",
+      "recommended_odds": null,
+      "recommendation_action": "KONTROL_ET",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 100,
+      "momentum_score": 100,
+      "probability_15": 64,
+      "probability_30": 87,
+      "ev_value": null
     }
   }
 }
