@@ -2870,6 +2870,46 @@
       "probability_15": 64,
       "probability_30": 87,
       "ev_value": null
+    },
+    "fb_1882867|FB_ACIK_MAC_DEVAM_GOL": {
+      "key": "fb_1882867|FB_ACIK_MAC_DEVAM_GOL",
+      "sport": "football",
+      "match_id": "fb_1882867",
+      "match": "Viking - Feyenoord",
+      "league": "Champions League League Stage",
+      "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+      "pick": "Ek Gol / Tek Gol Üst",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-08T18:25:39.748321+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 3,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 3,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "2-1",
+      "last_score": "2-1",
+      "stats_summary": "xG 1.05 | Isabetli Sut 3/9 (2-1) | Korner 3",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "3.5 Üst",
+      "recommended_pick": "3.5 Üst",
+      "recommended_odds": null,
+      "recommendation_action": "KONTROL_ET",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 91,
+      "momentum_score": 86,
+      "probability_15": 51,
+      "probability_30": 76,
+      "ev_value": null
     }
   }
 }
