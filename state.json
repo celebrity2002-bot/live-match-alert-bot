@@ -3036,6 +3036,46 @@
       "probability_15": 63,
       "probability_30": 86,
       "ev_value": null
+    },
+    "fb_1882854|FB_ACIK_MAC_DEVAM_GOL": {
+      "key": "fb_1882854|FB_ACIK_MAC_DEVAM_GOL",
+      "sport": "football",
+      "match_id": "fb_1882854",
+      "match": "AEK Athens - Galatasaray",
+      "league": "Champions League League Stage",
+      "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+      "pick": "Ek Gol / Tek Gol Üst",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-08T20:45:32.531487+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 2,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 2,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "1-1",
+      "last_score": "1-1",
+      "stats_summary": "xG 2.06 | Isabetli Sut 5/12 (2-3) | Korner 7 | Sari Kart 3",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "2.5 Üst",
+      "recommended_pick": "2.5 Üst",
+      "recommended_odds": null,
+      "recommendation_action": "KONTROL_ET",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 100,
+      "momentum_score": 100,
+      "probability_15": 64,
+      "probability_30": 87,
+      "ev_value": null
     }
   }
 }
