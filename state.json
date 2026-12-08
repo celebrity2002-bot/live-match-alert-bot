@@ -2744,6 +2744,46 @@
       "final_total": 3,
       "settled": "2026-12-07T21:55:28.007149+00:00",
       "seg_avg": 1.0
+    },
+    "fb_1857577|FB_IY1_00_BASKI": {
+      "key": "fb_1857577|FB_IY1_00_BASKI",
+      "sport": "football",
+      "match_id": "fb_1857577",
+      "match": "National Bank - El Gounah",
+      "league": "Egypt Premier League",
+      "strategy": "FB_IY1_00_BASKI",
+      "pick": "0.5 Üst (Açık Çizgi)",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-08T15:20:36.004223+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 0,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 0,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "0-0",
+      "last_score": "0-0",
+      "stats_summary": "Isabetli Sut 4/8 (3-1) | Korner 2",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "0.5 Üst",
+      "recommended_pick": "0.5 Üst",
+      "recommended_odds": null,
+      "recommendation_action": "KONTROL_ET",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 84,
+      "momentum_score": 34,
+      "probability_15": 64,
+      "probability_30": 87,
+      "ev_value": null
     }
   }
 }
