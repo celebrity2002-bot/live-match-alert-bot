@@ -3131,6 +3131,46 @@
       "final_total": 3,
       "settled": "2026-12-09T12:00:54.511264+00:00",
       "seg_avg": 0.0
+    },
+    "fb_1873827|FB_ACIK_MAC_DEVAM_GOL": {
+      "key": "fb_1873827|FB_ACIK_MAC_DEVAM_GOL",
+      "sport": "football",
+      "match_id": "fb_1873827",
+      "match": "Arkadag - Al-Jazira",
+      "league": "Asia AFC Champions League Two: Group B",
+      "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+      "pick": "Ek Gol / Tek Gol Üst",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-09T14:55:35.849567+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 2,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 2,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "0-2",
+      "last_score": "0-2",
+      "stats_summary": "Isabetli Sut 6/10 (3-3) | Korner 5 | Sari Kart 1",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "2.5 Üst",
+      "recommended_pick": "2.5 Üst",
+      "recommended_odds": null,
+      "recommendation_action": "KONTROL_ET",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 78,
+      "momentum_score": 60,
+      "probability_15": 58,
+      "probability_30": 82,
+      "ev_value": null
     }
   }
 }
