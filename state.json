@@ -3619,7 +3619,7 @@
       ],
       "created": "2026-12-10T18:35:28.567968+00:00",
       "status": "pending",
-      "missing_runs": 1,
+      "missing_runs": 2,
       "last_total": 3,
       "sent": true,
       "result_sent": false,
