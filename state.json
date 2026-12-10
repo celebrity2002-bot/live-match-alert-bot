@@ -3586,6 +3586,46 @@
       "probability_15": 55,
       "probability_30": 80,
       "ev_value": null
+    },
+    "fb_1857564|FB_ACIK_MAC_DEVAM_GOL": {
+      "key": "fb_1857564|FB_ACIK_MAC_DEVAM_GOL",
+      "sport": "football",
+      "match_id": "fb_1857564",
+      "match": "Ghazl Al Mehalla - Al Ahly",
+      "league": "Egypt Premier League",
+      "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+      "pick": "Ek Gol / Tek Gol Üst",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-10T18:35:28.567968+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 3,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 3,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "1-2",
+      "last_score": "1-2",
+      "stats_summary": "Isabetli Sut 4/7 (1-3) | Korner 4",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "3.5 Üst",
+      "recommended_pick": "3.5 Üst",
+      "recommended_odds": null,
+      "recommendation_action": "KONTROL_ET",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 85,
+      "momentum_score": 43,
+      "probability_15": 53,
+      "probability_30": 78,
+      "ev_value": null
     }
   }
 }
