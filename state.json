@@ -3303,6 +3303,46 @@
       "final_total": 4,
       "settled": "2026-12-09T22:05:33.253365+00:00",
       "seg_avg": 2.0
+    },
+    "fb_1857570|FB_ACIK_MAC_DEVAM_GOL": {
+      "key": "fb_1857570|FB_ACIK_MAC_DEVAM_GOL",
+      "sport": "football",
+      "match_id": "fb_1857570",
+      "match": "Petrojet - Pyramids FC",
+      "league": "Egypt Premier League",
+      "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+      "pick": "Ek Gol / Tek Gol Üst",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-10T16:10:36.203335+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 2,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 2,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "0-2",
+      "last_score": "0-2",
+      "stats_summary": "Isabetli Sut 6/10 (2-4) | Korner 4 | Sari Kart 2",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "2.5 Üst",
+      "recommended_pick": "2.5 Üst",
+      "recommended_odds": null,
+      "recommendation_action": "KONTROL_ET",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 77,
+      "momentum_score": 60,
+      "probability_15": 58,
+      "probability_30": 82,
+      "ev_value": null
     }
   }
 }
