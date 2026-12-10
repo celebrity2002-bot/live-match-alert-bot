@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v4.2.4 - Tek Gol Basamağı Disiplini, Açık Market Yönlendirme,
+Canlı Sinyal Botu v4.2.5 - Tek Gol Basamağı Disiplini, Açık Market Yönlendirme,
 Güven Skoru, VIP Filtre, Sahte Baskı, Momentum, Gol Olasılığı, EV, ROI & Neon PNG Kart
 """
 import csv
@@ -889,7 +889,7 @@ def send_telegram_photo(png_bytes, caption=""):
 
 
 # ------------------------------------------------------------------
-# DİNAMİK NEON PNG SİNYAL KARTI (V4.2.4)
+# DİNAMİK NEON PNG SİNYAL KARTI (V4.2.5)
 # ------------------------------------------------------------------
 def _load_font(size, bold=False):
     if not HAS_PIL:
@@ -2014,7 +2014,7 @@ def main():
         st_ovr = sys.argv[5] if len(sys.argv) > 5 else None
         set_actual_odds(state, q, o, l_txt, st_ovr)
     elif cmd == "test":
-        success = send_telegram("🤖 *Test Başarılı!* v4.2.4 aktif: Tek gol basamağı disiplini, açık market çözümleyici, eleme teşhisi ve ROI modülleri devrede.")
+        success = send_telegram("🤖 *Test Başarılı!* v4.2.5 aktif: Tek gol basamağı disiplini, açık market çözümleyici, eleme teşhisi ve ROI modülleri devrede.")
         if success:
             log("Test mesajı Telegram'a başarıyla gönderildi!")
         else:
