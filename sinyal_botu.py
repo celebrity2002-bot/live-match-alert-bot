@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v4.2.6 - Erken Pencere Yakalama, Radar/Açık Market Ayrımı,
-Tek Gol Basamağı Disiplini, Güven Skoru, Sahte Baskı, Momentum, EV, ROI & Neon PNG Kart
+Canlı Sinyal Botu v4.2.7 - ÜST Odaklı Futbol & Basketbol Strateji Paketi,
+Erken Pencere Yakalama, Radar/Açık Market Ayrımı, Tek Gol Basamağı, EV, ROI & Neon PNG Kart
 """
 import csv
 import io
@@ -62,7 +62,7 @@ MODE = (os.getenv("BOT_MODE", "paper") or "paper").strip().lower()   # paper | l
 BANKROLL = env_num("BANKROLL_TL", 2000)
 STAKE_PCT = env_num("STAKE_PCT", 1.0)
 VIP_ONLY = os.getenv("VIP_ONLY", "0") == "1"
-ENABLE_BASKETBALL = os.getenv("ENABLE_BASKETBALL", "0") == "1"
+ENABLE_BASKETBALL = os.getenv("ENABLE_BASKETBALL", "1") == "1"
 ENABLE_FOOTBALL = os.getenv("ENABLE_FOOTBALL", "1") == "1"
 ENABLE_STAT_FILTER = os.getenv("ENABLE_STAT_FILTER", "1") == "1"
 REQUIRE_STAT_FOR_00 = os.getenv("REQUIRE_STAT_FOR_00", "1") == "1"
@@ -75,7 +75,7 @@ SURPRISE_MIN_ODDS = env_num("SURPRISE_MIN_ODDS", 2.00, float)
 SURPRISE_MAX_ODDS = env_num("SURPRISE_MAX_ODDS", 2.60, float)
 MIN_TOTAL_XG = env_num("MIN_TOTAL_XG", 0.50, float)
 
-# Bülten ışığı kapanmadan önce ivmeyi yakalamak için biraz daha erken/esnek eşikler
+# Bülten ışığı kapanmadan önce ivmeyi yakalamak için erken/esnek eşikler
 MIN_OPEN_MATCH_XG = env_num("MIN_OPEN_MATCH_XG", 0.80, float)
 MIN_OPEN_MATCH_ACTIVITY = env_num("MIN_OPEN_MATCH_ACTIVITY", 9, int)
 MAX_GOAL_DIFF_FOR_MOMENTUM = env_num("MAX_GOAL_DIFF_FOR_MOMENTUM", 2, int)
@@ -91,18 +91,14 @@ MIN_KG_ACTIVITY = env_num("MIN_KG_ACTIVITY", 7, int)
 MIN_KG_TRAILING_SHOTS = env_num("MIN_KG_TRAILING_SHOTS", 3, int)
 MIN_KG_TRAILING_SOT = env_num("MIN_KG_TRAILING_SOT", 2, int)
 
-# Yalnızca Açık Maç İvmesi ve İlk Yarı 0-0 Baskı aktif; diğer tüm stratejiler pasif
+# ÜST odaklı çekirdek paket aktif; düşük verimli / ALT / yüksek varyans stratejiler pasif
 DEFAULT_DISABLED = {
     "FB_COK_GOLLU_ERKEN",
     "FB_SURPRIZ_200_PLUS",
     "FB_IY2_00",
     "FB_TEK_FARK_70",
     "FB_GERIDEN_FARK2",
-    "FB_KG_VAR_ACIK_MAC",
     "OZEL_FB_BASKI_SIKISMA",
-    "BB_HT_DUSUK_UST",
-    "BB_Q1_DUSUK_UST",
-    "BB_Q4_YAKIN_UST",
     "BB_Q4_FARK_ALT",
     "OZEL_BB_BENCH_COKUS",
     "BB_TEMPO_DUSUSU_ALT",
@@ -152,13 +148,12 @@ ALLOWED_BASKETBALL_KEYWORDS = {
 }
 
 BB_Q1_HIGH = env_num("BB_Q1_HIGH", 56, int)
-BB_Q1_LOW = env_num("BB_Q1_LOW", 36, int)
-BB_Q2_MAX_POINTS = env_num("BB_Q2_MAX_POINTS", 15, int)
-BB_Q4_MAX_POINTS = env_num("BB_Q4_MAX_POINTS", 8, int)
+BB_Q1_LOW = env_num("BB_Q1_LOW", 38, int)
+BB_Q2_MAX_POINTS = env_num("BB_Q2_MAX_POINTS", 16, int)
+BB_Q4_MAX_POINTS = env_num("BB_Q4_MAX_POINTS", 9, int)
 BB_HT_HIGH = env_num("BB_HT_HIGH", 95, int)
-BB_HT_LOW = env_num("BB_HT_LOW", 70, int)
+BB_HT_LOW = env_num("BB_HT_LOW", 74, int)
 
-# Piyasa kilitlenmeden önce yakalamak için pencereleri 2-3 dakika öne çektik
 FB_IY1_00_MIN = env_num("FB_IY1_00_MIN", 18, int)
 FB_IY1_00_MAX = env_num("FB_IY1_00_MAX", 29, int)
 FB_SURPRISE_IY1_MIN = env_num("FB_SURPRISE_IY1_MIN", 17, int)
@@ -400,7 +395,7 @@ def _extract_entry_odds(entry):
 
 def _priority_lines_for_signal(p, sd):
     if p.get("sport") != "football":
-        return [sd.get("pick", "Canlı Toplam")]
+        return [sd.get("pick", "Canlı Toplam ÜST")]
     tot = int(p.get("total", 0) or 0)
     # Tek gol basamağı (+0.5) ana hedef; +1.5 üst basamaklara otomatik zorlama yapılmaz
     return [f"{tot + 0.5:.1f} Üst"]
@@ -655,7 +650,7 @@ def calculate_signal_score(p, sd, st, momentum_score=40):
 
     score = 52.0
 
-    if sd.get("id") in ("FB_ACIK_MAC_DEVAM_GOL", "FB_IY1_00_BASKI"):
+    if sd.get("id") in ("FB_ACIK_MAC_DEVAM_GOL", "FB_IY1_00_BASKI", "FB_KG_VAR_ACIK_MAC"):
         score += 10.0
 
     if xg_tot is not None:
@@ -777,13 +772,13 @@ def passes_fb_stat_filter(p, sd, st):
 
     if sid == "FB_KG_VAR_ACIK_MAC":
         if not st:
-            return False, "KG Var için canlı istatistik verisi bulunamadı"
+            return False, "KG Var / ÜST için canlı istatistik verisi bulunamadı"
         sot1, sot2 = st.get("sot1", 0), st.get("sot2", 0)
         shots1, shots2 = st.get("shots1", 0), st.get("shots2", 0)
         activity = st.get("shots_total", 0) + st.get("corners_total", 0)
         if sot1 < 1 or sot2 < 1 or activity < MIN_KG_ACTIVITY:
             return False, (
-                f"KG Var iki yönlü üretim filtresi (isabetli şut {sot1}-{sot2}, "
+                f"İki yönlü üretim filtresi (isabetli şut {sot1}-{sot2}, "
                 f"şut+korner {activity}/{MIN_KG_ACTIVITY})"
             )
         if p.get("home", 0) > p.get("away", 0):
@@ -794,7 +789,7 @@ def passes_fb_stat_filter(p, sd, st):
             trailing_shots, trailing_sot = min(shots1, shots2), min(sot1, sot2)
         if trailing_sot < MIN_KG_TRAILING_SOT or trailing_shots < MIN_KG_TRAILING_SHOTS:
             return False, (
-                f"KG Var geride kalan takım şut dengesi (şut {trailing_shots}/{MIN_KG_TRAILING_SHOTS}, "
+                f"Geride kalan takım şut dengesi (şut {trailing_shots}/{MIN_KG_TRAILING_SHOTS}, "
                 f"isabetli şut {trailing_sot}/{MIN_KG_TRAILING_SOT})"
             )
         return True, None
@@ -892,7 +887,7 @@ def send_telegram_photo(png_bytes, caption=""):
 
 
 # ------------------------------------------------------------------
-# DİNAMİK NEON PNG SİNYAL KARTI (V4.2.6)
+# DİNAMİK NEON PNG SİNYAL KARTI (V4.2.7)
 # ------------------------------------------------------------------
 def _load_font(size, bold=False):
     if not HAS_PIL:
@@ -1008,7 +1003,7 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
             ],
             fill=accent,
         )
-        main_title = "RADAR / ISIK KONTROLU" if is_radar else ("VIP GOL / UST SINYALI" if is_vip else ("GOL / UST SINYALI" if p["sport"] == "football" else "UST SINYALI"))
+        main_title = "RADAR / ISIK KONTROLU" if is_radar else ("VIP GOL / UST SINYALI" if is_vip else "GOL / UST SINYALI")
         t_main, f_main = _fit_text(draw, main_title, w - 260, 46, bold=True, min_size=30)
         draw.text((195, 160), t_main, fill=accent, font=f_main)
 
@@ -1131,7 +1126,7 @@ def decay_risk_note(p, sd=None, q_meta=None):
         if p.get("minute") is not None and p["minute"] >= 42:
             return f"Yüksek — geç an; ışık kapalıysa, {MIN_TARGET_ODDS:.2f} altındaysa veya +1.5 çizgiye kaçıyorsa PAS"
         return f"Orta — tek gol çizgisinde ışık açıksa ve {MIN_TARGET_ODDS:.2f}+ ise değerlendir, kapalıysa PAS"
-    return f"Orta — çizgi/oran {MIN_TARGET_ODDS:.2f} bandındaysa değerlendir, düşükse PAS"
+    return f"Orta — ÜST çizgi/oran {MIN_TARGET_ODDS:.2f} bandındaysa değerlendir, ışık kapalı veya düşükse PAS"
 
 
 def form_note(state, sid, band, sport):
@@ -1150,7 +1145,7 @@ def form_note(state, sid, band, sport):
 
     min_o = max(float(band[0]), MIN_TARGET_ODDS)
     band_txt = f"Değer bandı {min_o:.2f}-{band[1]:.2f}"
-    action = f"{band_txt} (çizgi/oran sende)" if sport == "basketball" else f"{band_txt} (bültende ışık açıksa kontrol et)"
+    action = f"{band_txt} (ÜST çizgi/oran sende)" if sport == "basketball" else f"{band_txt} (bültende ışık açıksa kontrol et)"
     return f"{hist} — {action}"
 
 
@@ -1275,14 +1270,15 @@ def fb_iy2_00(p):
         return fb_res(p, f"{fb_line(p)}\nİkinci yarı değer penceresi — 0.5 Üst ({MIN_TARGET_ODDS:.2f}+) açık oranını kontrol et")
 
 
-@strat("FB_KG_VAR_ACIK_MAC", "football", f"İki Yönlü Açık Maç KG Var ({FB_KG_MIN}-{FB_KG_MAX}')",
-       "FUTBOL DEĞER ALARMI (KG VAR 1.65+)", "KG Var (Karşılıklı Gol)", (1.65, 2.15))
+@strat("FB_KG_VAR_ACIK_MAC", "football", f"İki Yönlü Açık Maç ÜST / KG ({FB_KG_MIN}-{FB_KG_MAX}')",
+       "FUTBOL ÜST ALARMI (AÇIK MAÇ ÜST)", f"{1.5:.1f}+ Tek Gol Üst / KG", (1.65, 2.15))
 def fb_kg_var_acik_mac(p):
     if fb_in(p, FB_KG_MIN, FB_KG_MAX) and p["total"] == 1:
+        next_line = f"{p['total'] + 0.5:.1f} Üst"
         return fb_res(
             p,
-            f"{fb_line(p)}\nTek gollü açık maç penceresi — iki yönlü şut ve hücum dengesi onaylı",
-            market_hint=f"Hedef: KG Var ({MIN_TARGET_ODDS:.2f}+ bandi) | Skor: {p['home']}-{p['away']}",
+            f"{fb_line(p)}\nTek gollü açık maç — iki yönlü şut üretimi onaylı; {next_line} ({MIN_TARGET_ODDS:.2f}+) ışığını kontrol et",
+            market_hint=f"Hedef: {next_line} ({MIN_TARGET_ODDS:.2f}+) | Skor: {p['home']}-{p['away']}",
         )
 
 
@@ -1324,7 +1320,7 @@ def ozel_fb_baski(p):
 
 
 # ------------------------------------------------------------------
-# BASKETBOL
+# BASKETBOL (ÜST ODAKLI PAKET)
 # ------------------------------------------------------------------
 def parse_basketball(league, ev):
     eps = str(ev.get("Eps", "")).upper().strip()
@@ -1390,7 +1386,7 @@ def bb_tempo_dususu(p):
 
 
 @strat("BB_HT_DUSUK_UST", "basketball", "Devre arası düşük skor ÜST",
-       "BASKETBOL DEĞER ALARMI (DEVRE ARASI ÜST)", "Canlı Toplam Sayı ÜST", (1.65, 1.95))
+       "BASKETBOL ÜST ALARMI (DEVRE ARASI ÜST)", "Canlı Toplam Sayı ÜST", (1.65, 1.95))
 def bb_ht_dusuk(p):
     if p["ht"] and 0 < p["total"] <= BB_HT_LOW:
         return {"direction": "over", "base": p["total"], "n": 2, "ref": p["total"] / 2.0,
@@ -1398,7 +1394,7 @@ def bb_ht_dusuk(p):
 
 
 @strat("BB_Q1_DUSUK_UST", "basketball", "Tempo yükselişi ÜST (Q1 düşük)",
-       "BASKETBOL DEĞER ALARMI (TEMPO YÜKSELİŞİ ÜST)", "Canlı Toplam Sayı ÜST", (1.65, 2.00))
+       "BASKETBOL ÜST ALARMI (TEMPO YÜKSELİŞİ ÜST)", "Canlı Toplam Sayı ÜST", (1.65, 2.00))
 def bb_q1_dusuk(p):
     q1 = p["q"][0]
     if p["period"] == 2 and q1 is not None and q1 <= BB_Q1_LOW \
@@ -1418,7 +1414,7 @@ def bb_q4_fark(p):
 
 
 @strat("BB_Q4_YAKIN_UST", "basketball", "4. çeyrek başı yakın skor ÜST",
-       "BASKETBOL DEĞER ALARMI (4. ÇEYREK YAKIN ÜST)", "Canlı Toplam Sayı ÜST", (1.65, 2.05))
+       "BASKETBOL ÜST ALARMI (4. ÇEYREK YAKIN ÜST)", "Canlı Toplam Sayı ÜST", (1.65, 2.05))
 def bb_q4_yakin(p):
     info = _q4_info(p)
     if info and p["diff"] <= 3:
@@ -2037,7 +2033,7 @@ def main():
         st_ovr = sys.argv[5] if len(sys.argv) > 5 else None
         set_actual_odds(state, q, o, l_txt, st_ovr)
     elif cmd == "test":
-        success = send_telegram("🤖 *Test Başarılı!* v4.2.6 aktif: Erken pencere yakalama, radar/ışık ayrımı, tek gol basamağı disiplini ve ROI modülleri devrede.")
+        success = send_telegram("🤖 *Test Başarılı!* v4.2.7 aktif: ÜST odaklı futbol & basketbol strateji paketi, radar/ışık ayrımı ve ROI modülleri devrede.")
         if success:
             log("Test mesajı Telegram'a başarıyla gönderildi!")
         else:
