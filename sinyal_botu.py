@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v4.2.5 - Tek Gol Basamağı Disiplini, Açık Market Yönlendirme,
-Güven Skoru, VIP Filtre, Sahte Baskı, Momentum, Gol Olasılığı, EV, ROI & Neon PNG Kart
+Canlı Sinyal Botu v4.2.6 - Erken Pencere Yakalama, Radar/Açık Market Ayrımı,
+Tek Gol Basamağı Disiplini, Güven Skoru, Sahte Baskı, Momentum, EV, ROI & Neon PNG Kart
 """
 import csv
 import io
@@ -67,22 +67,24 @@ ENABLE_FOOTBALL = os.getenv("ENABLE_FOOTBALL", "1") == "1"
 ENABLE_STAT_FILTER = os.getenv("ENABLE_STAT_FILTER", "1") == "1"
 REQUIRE_STAT_FOR_00 = os.getenv("REQUIRE_STAT_FOR_00", "1") == "1"
 ENABLE_PNG_CARD = os.getenv("ENABLE_PNG_CARD", "1") == "1"
-# Canlı oran URL'si yokken veya eşleşmediğinde sinyali öldürmek yerine sinyal üret (0 yapılırsa katı PAS)
+# Canlı oran URL'si yokken veya eşleşmediğinde sinyali öldürmek yerine RADAR sinyali üret
 ALLOW_FALLBACK_WITHOUT_LIVE_ODDS = os.getenv("ALLOW_FALLBACK_WITHOUT_LIVE_ODDS", "1") == "1"
 MIN_TARGET_ODDS = env_num("MIN_TARGET_ODDS", 1.65, float)
 MIN_EV_PCT = env_num("MIN_EV_PCT", 2.0, float)
 SURPRISE_MIN_ODDS = env_num("SURPRISE_MIN_ODDS", 2.00, float)
 SURPRISE_MAX_ODDS = env_num("SURPRISE_MAX_ODDS", 2.60, float)
-MIN_TOTAL_XG = env_num("MIN_TOTAL_XG", 0.55, float)
-MIN_OPEN_MATCH_XG = env_num("MIN_OPEN_MATCH_XG", 0.90, float)
-MIN_OPEN_MATCH_ACTIVITY = env_num("MIN_OPEN_MATCH_ACTIVITY", 11, int)
+MIN_TOTAL_XG = env_num("MIN_TOTAL_XG", 0.50, float)
+
+# Bülten ışığı kapanmadan önce ivmeyi yakalamak için biraz daha erken/esnek eşikler
+MIN_OPEN_MATCH_XG = env_num("MIN_OPEN_MATCH_XG", 0.80, float)
+MIN_OPEN_MATCH_ACTIVITY = env_num("MIN_OPEN_MATCH_ACTIVITY", 9, int)
 MAX_GOAL_DIFF_FOR_MOMENTUM = env_num("MAX_GOAL_DIFF_FOR_MOMENTUM", 2, int)
-MIN_IY1_00_XG = env_num("MIN_IY1_00_XG", 0.55, float)
-MIN_IY1_00_SOT = env_num("MIN_IY1_00_SOT", 3, int)
-MIN_IY1_00_ACTIVITY = env_num("MIN_IY1_00_ACTIVITY", 10, int)
-MIN_SURPRISE_XG = env_num("MIN_SURPRISE_XG", 0.75, float)
-MIN_SURPRISE_SOT = env_num("MIN_SURPRISE_SOT", 3, int)
-MIN_SURPRISE_ACTIVITY = env_num("MIN_SURPRISE_ACTIVITY", 10, int)
+MIN_IY1_00_XG = env_num("MIN_IY1_00_XG", 0.48, float)
+MIN_IY1_00_SOT = env_num("MIN_IY1_00_SOT", 2, int)
+MIN_IY1_00_ACTIVITY = env_num("MIN_IY1_00_ACTIVITY", 8, int)
+MIN_SURPRISE_XG = env_num("MIN_SURPRISE_XG", 0.65, float)
+MIN_SURPRISE_SOT = env_num("MIN_SURPRISE_SOT", 2, int)
+MIN_SURPRISE_ACTIVITY = env_num("MIN_SURPRISE_ACTIVITY", 8, int)
 MIN_IY2_SOT = env_num("MIN_IY2_SOT", 3, int)
 MIN_IY2_ACTIVITY = env_num("MIN_IY2_ACTIVITY", 9, int)
 MIN_KG_ACTIVITY = env_num("MIN_KG_ACTIVITY", 7, int)
@@ -156,14 +158,15 @@ BB_Q4_MAX_POINTS = env_num("BB_Q4_MAX_POINTS", 8, int)
 BB_HT_HIGH = env_num("BB_HT_HIGH", 95, int)
 BB_HT_LOW = env_num("BB_HT_LOW", 70, int)
 
-FB_IY1_00_MIN = env_num("FB_IY1_00_MIN", 20, int)
+# Piyasa kilitlenmeden önce yakalamak için pencereleri 2-3 dakika öne çektik
+FB_IY1_00_MIN = env_num("FB_IY1_00_MIN", 18, int)
 FB_IY1_00_MAX = env_num("FB_IY1_00_MAX", 29, int)
-FB_SURPRISE_IY1_MIN = env_num("FB_SURPRISE_IY1_MIN", 18, int)
+FB_SURPRISE_IY1_MIN = env_num("FB_SURPRISE_IY1_MIN", 17, int)
 FB_SURPRISE_IY1_MAX = env_num("FB_SURPRISE_IY1_MAX", 32, int)
 FB_LATE_MIN = env_num("FB_LATE_MIN", 65, int)
 FB_LATE_MAX = env_num("FB_LATE_MAX", 80, int)
 FB_OPEN_MIN_GOALS = env_num("FB_OPEN_MIN_GOALS", 2, int)
-FB_OPEN_MIN_MIN = env_num("FB_OPEN_MIN_MIN", 25, int)
+FB_OPEN_MIN_MIN = env_num("FB_OPEN_MIN_MIN", 22, int)
 FB_OPEN_MAX_MIN = env_num("FB_OPEN_MAX_MIN", 52, int)
 FB_IY2_00_MIN = env_num("FB_IY2_00_MIN", 47, int)
 FB_IY2_00_MAX = env_num("FB_IY2_00_MAX", 56, int)
@@ -521,10 +524,10 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
                 "has_live_odds": False,
                 "pick_line": pick_txt,
                 "odds": None,
-                "action": "KONTROL_ET",
-                "reason": f"Bilyoner'de kapalı/oransız ({checked_txt}) — {min_o:.2f}+ varsa kontrol et, yoksa PAS",
+                "action": "RADAR",
+                "reason": f"Bültende ışık kapalı/oransız ({checked_txt}) — açılırsa {min_o:.2f}+ kontrol et, kapalıysa PAS",
                 "source": "no_open_market_ref",
-                "summary": f"{pick_txt} | {min_o:.2f}+ açık oran yoksa veya +1.5 çizgiye kaçıyorsa PAS",
+                "summary": f"RADAR: {pick_txt} | Işık kapalıysa PAS, {min_o:.2f}+ açıksa değerlendir",
             }
         return {
             "has_live_odds": False,
@@ -542,10 +545,10 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
             "has_live_odds": False,
             "pick_line": pick_txt,
             "odds": None,
-            "action": "KONTROL_ET",
-            "reason": "Canlı oran akışı yok; ana çizgide 1.65+ açık oran kontrol et",
+            "action": "RADAR",
+            "reason": "Canlı oran akışı yok; bültende çizgi açıksa ve 1.65+ ise kontrol et, kapalıysa PAS",
             "source": "no_odds_ref",
-            "summary": f"{pick_txt} | Hedef {min_o:.2f}-{max_o:.2f} (düşük/kapalıysa PAS)",
+            "summary": f"RADAR: {pick_txt} | Bültende açıksa {min_o:.2f}-{max_o:.2f}, ışık kapalıysa PAS",
         }
 
     return {
@@ -666,12 +669,12 @@ def calculate_signal_score(p, sd, st, momentum_score=40):
     score += (momentum_score - 50) * 0.16
 
     if sd.get("id") == "FB_IY1_00_BASKI":
-        if 20 <= minute <= 28:
+        if 18 <= minute <= 27:
             score += 4.0
-        elif minute >= 29:
+        elif minute >= 28:
             score -= 3.0
     elif sd.get("id") == "FB_ACIK_MAC_DEVAM_GOL":
-        if 25 <= minute <= 40:
+        if 22 <= minute <= 39:
             score += 3.0
         elif minute >= 42:
             score -= 5.0
@@ -760,9 +763,9 @@ def passes_fb_stat_filter(p, sd, st):
             activity = st.get("shots_total", 0) + st.get("corners_total", 0)
             xg_tot = st.get("xg_total")
             is_balanced_or_late = (p.get("home") == p.get("away")) or ((p.get("minute") or 0) >= 42)
-            min_act = (MIN_OPEN_MATCH_ACTIVITY + 3) if is_balanced_or_late else MIN_OPEN_MATCH_ACTIVITY
-            min_sot = 4 if is_balanced_or_late else 3
-            min_xg = max(MIN_OPEN_MATCH_XG, 1.15) if is_balanced_or_late else MIN_OPEN_MATCH_XG
+            min_act = (MIN_OPEN_MATCH_ACTIVITY + 2) if is_balanced_or_late else MIN_OPEN_MATCH_ACTIVITY
+            min_sot = 3 if is_balanced_or_late else 2
+            min_xg = max(MIN_OPEN_MATCH_XG, 1.00) if is_balanced_or_late else MIN_OPEN_MATCH_XG
             if sot_tot < min_sot or activity < min_act:
                 return False, (
                     f"İvme üretim filtresi (isabetli şut {sot_tot}/{min_sot}, "
@@ -889,7 +892,7 @@ def send_telegram_photo(png_bytes, caption=""):
 
 
 # ------------------------------------------------------------------
-# DİNAMİK NEON PNG SİNYAL KARTI (V4.2.5)
+# DİNAMİK NEON PNG SİNYAL KARTI (V4.2.6)
 # ------------------------------------------------------------------
 def _load_font(size, bold=False):
     if not HAS_PIL:
@@ -947,10 +950,25 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
         is_vip = conf_score >= 85
         is_under = res.get("direction") == "under"
         is_pas = is_under or rec_action == "PAS"
+        is_radar = (not is_pas) and (rec_action in ("RADAR", "KONTROL_ET") or rec_odds is None)
 
-        accent = (255, 68, 78) if is_pas else ((255, 198, 46) if is_vip else (46, 255, 118))
-        accent_dark = (72, 16, 22) if is_pas else ((82, 58, 8) if is_vip else (14, 62, 28))
-        pill_bg = (110, 22, 30) if is_pas else ((112, 78, 12) if is_vip else (22, 95, 42))
+        if is_pas:
+            accent = (255, 68, 78)
+            accent_dark = (72, 16, 22)
+            pill_bg = (110, 22, 30)
+        elif is_radar:
+            accent = (56, 189, 248)
+            accent_dark = (14, 48, 74)
+            pill_bg = (18, 66, 98)
+        elif is_vip:
+            accent = (255, 198, 46)
+            accent_dark = (82, 58, 8)
+            pill_bg = (112, 78, 12)
+        else:
+            accent = (46, 255, 118)
+            accent_dark = (14, 62, 28)
+            pill_bg = (22, 95, 42)
+
         bg_color = (7, 11, 10)
         panel_bg = (14, 21, 18)
         row_bg = (22, 30, 27)
@@ -967,7 +985,7 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
         f_badge = _load_font(22, bold=True)
         draw.text((74, 66), "CANLI MAC TAKIP BOTU V4.2", fill=text_main, font=f_top)
         _draw_rounded_box(draw, (w - 230, 60, w - 74, 106), 18, pill_bg, outline=accent, width=2)
-        b_txt = "PAS" if is_pas else ("VIP 85+" if is_vip else ("KONTROL" if rec_action == "KONTROL_ET" else "OYNA"))
+        b_txt = "PAS" if is_pas else ("RADAR" if is_radar else ("VIP 85+" if is_vip else "OYNA"))
         bb = draw.textbbox((0, 0), b_txt, font=f_badge)
         draw.text(
             (w - 152 - (bb[2] - bb[0]) // 2, 83 - (bb[3] - bb[1]) // 2),
@@ -990,8 +1008,8 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
             ],
             fill=accent,
         )
-        main_title = "VIP GOL / UST SINYALI" if is_vip else ("GOL / UST SINYALI" if p["sport"] == "football" else "UST SINYALI")
-        t_main, f_main = _fit_text(draw, main_title, w - 260, 48, bold=True, min_size=32)
+        main_title = "RADAR / ISIK KONTROLU" if is_radar else ("VIP GOL / UST SINYALI" if is_vip else ("GOL / UST SINYALI" if p["sport"] == "football" else "UST SINYALI"))
+        t_main, f_main = _fit_text(draw, main_title, w - 260, 46, bold=True, min_size=30)
         draw.text((195, 160), t_main, fill=accent, font=f_main)
 
         match_txt, f_match = _fit_text(draw, p["match"], w - 140, 46, bold=True, min_size=28)
@@ -1024,7 +1042,7 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
             draw.text((104, y_cursor + 28), m_fit, fill=text_main, font=f_m)
             y_cursor += 104
 
-        odds_label = f"{rec_odds:.2f}" if rec_odds is not None else "ORAN YOK"
+        odds_label = f"{rec_odds:.2f}" if rec_odds is not None else "ISIK KONTROL"
         play_txt, f_play = _fit_text(draw, f"{rec_action}: {rec_pick} @ {odds_label}", w - 160, 32, bold=True, min_size=22)
         _draw_rounded_box(draw, (74, y_cursor + 6, w - 74, y_cursor + 84), 38, pill_bg, outline=accent, width=3)
         pb = draw.textbbox((0, 0), play_txt, font=f_play)
@@ -1041,9 +1059,9 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
 
         warn_txt, f_warn = _fit_text(
             draw,
-            f"Ana cizgi {min_req_odds:.2f} altindaysa veya +1.5 cizgiye kaciyorsa PAS",
+            f"Isik kapaliysa, {min_req_odds:.2f} altindaysa veya +1.5 cizgiye kaciyorsa PAS",
             w - 130,
-            24,
+            23,
             bold=True,
             min_size=18,
         )
@@ -1108,11 +1126,11 @@ def decay_risk_note(p, sd=None, q_meta=None):
     if qm.get("recommendation_summary"):
         return qm["recommendation_summary"]
     if sd and sd.get("id") == "FB_SURPRIZ_200_PLUS":
-        return f"Yüksek Varyans — {SURPRISE_MIN_ODDS:.2f}+ açık ana çizgi varsa değerlendir, yoksa PAS"
+        return f"Yüksek Varyans — {SURPRISE_MIN_ODDS:.2f}+ açık ana çizgi varsa değerlendir, kapalıysa PAS"
     if p["sport"] == "football":
         if p.get("minute") is not None and p["minute"] >= 42:
-            return f"Yüksek — geç an; ana çizgi {MIN_TARGET_ODDS:.2f} altındaysa veya +1.5 çizgiye kaçıyorsa PAS"
-        return f"Orta — tek gol çizgisinde {MIN_TARGET_ODDS:.2f}+ açık oran varsa değerlendir, düşük/kapalıysa PAS"
+            return f"Yüksek — geç an; ışık kapalıysa, {MIN_TARGET_ODDS:.2f} altındaysa veya +1.5 çizgiye kaçıyorsa PAS"
+        return f"Orta — tek gol çizgisinde ışık açıksa ve {MIN_TARGET_ODDS:.2f}+ ise değerlendir, kapalıysa PAS"
     return f"Orta — çizgi/oran {MIN_TARGET_ODDS:.2f} bandındaysa değerlendir, düşükse PAS"
 
 
@@ -1132,7 +1150,7 @@ def form_note(state, sid, band, sport):
 
     min_o = max(float(band[0]), MIN_TARGET_ODDS)
     band_txt = f"Değer bandı {min_o:.2f}-{band[1]:.2f}"
-    action = f"{band_txt} (çizgi/oran sende)" if sport == "basketball" else f"{band_txt} (Bilyoner tek gol ana çizgisini kontrol et)"
+    action = f"{band_txt} (çizgi/oran sende)" if sport == "basketball" else f"{band_txt} (bültende ışık açıksa kontrol et)"
     return f"{hist} — {action}"
 
 
@@ -1228,7 +1246,7 @@ def fb_iy1_00_baski(p):
     if fb_in(p, FB_IY1_00_MIN, FB_IY1_00_MAX) and p["total"] == 0:
         return fb_res(
             p,
-            f"{fb_line(p)}\nKarar: GOL OLUR — 0.5 Üst ({MIN_TARGET_ODDS:.2f}+) açık oranını kontrol et, düşük/kapalıysa PAS",
+            f"{fb_line(p)}\nKarar: GOL OLUR — bültende 0.5 Üst ({MIN_TARGET_ODDS:.2f}+) ışığı açıksa kontrol et, kapalıysa PAS",
             market_hint=f"GOL OLUR | 0.5 Ust ({MIN_TARGET_ODDS:.2f}+)",
         )
 
@@ -1245,8 +1263,8 @@ def fb_acik_mac_devam_gol(p):
         next_line = f"{p['total'] + 0.5:.1f} Üst"
         return fb_res(
             p,
-            f"{fb_line(p)}\nSkor açık ve üretim sürüyor — yalnızca {next_line} ({MIN_TARGET_ODDS:.2f}+) kontrol et",
-            market_hint=f"Hedef: {next_line} ({MIN_TARGET_ODDS:.2f}+) | +1.5 çizgiye kaçma",
+            f"{fb_line(p)}\nSkor açık ve ivme erken yakalandı — bültende {next_line} ({MIN_TARGET_ODDS:.2f}+) ışığı açıksa değerlendir",
+            market_hint=f"Hedef: {next_line} ({MIN_TARGET_ODDS:.2f}+) | Kapalıysa PAS",
         )
 
 
@@ -1431,10 +1449,15 @@ def build_message(p, sd, res, state=None, stat_line=None, q_meta=None):
     rec_summary = decay_risk_note(p, sd=sd, q_meta=qm)
     cur_stake = recommended_stake_tl(state, sd, rec_odds)
     be_pct = breakeven_from_odds(rec_odds) if rec_odds is not None else breakeven((min_o, max(float(band[1]), min_o)))
-    ev_str = f"{ev_val:+d}%" if ev_val is not None else "Oran bekleniyor"
-    odds_str = f"{rec_odds:.2f}" if rec_odds is not None else "OKUNAMADI / KONTROL ET"
+    ev_str = f"{ev_val:+d}%" if ev_val is not None else "Işık kontrolü"
+    odds_str = f"{rec_odds:.2f}" if rec_odds is not None else "IŞIK KONTROL ET"
 
-    header = "🔥 VIP SİNYAL" if conf_score >= 85 else f"🚨 {sd['title']}"
+    if conf_score >= 85 and rec_odds is not None:
+        header = "🔥 VIP SİNYAL"
+    elif rec_action in ("RADAR", "KONTROL_ET") or rec_odds is None:
+        header = f"📡 RADAR — {sd['title']}"
+    else:
+        header = f"🚨 {sd['title']}"
 
     lines = [header, line, f"Maç: {icon} {p['match']}"]
     if p.get("league"):
@@ -1456,7 +1479,7 @@ def build_message(p, sd, res, state=None, stat_line=None, q_meta=None):
         f"🎲 Başa baş isabet: %{be_pct:.0f}",
         f"📌 Form & Not: {note}",
         "",
-        f"🛑 Tek gol ana çizgisi {min_o:.2f} altındaysa veya +1.5 çizgiye kaçıyorsa PAS",
+        f"🛑 Bültende ışık kapalıysa, {min_o:.2f} altındaysa veya +1.5 çizgiye kaçıyorsa PAS",
     ]
     return "\n".join(lines)
 
@@ -1620,7 +1643,7 @@ def notify_result(state, rec):
               f"📊 Skor: {rec.get('signal_score', '-')} ➜ {rec.get('last_score', '-')}"]
     used_odds = env_float_or_none(rec.get("actual_odds"))
     if rec.get("actual_line") or used_odds is not None:
-        o_disp = f"{used_odds:.2f}" if used_odds is not None else "ORAN YOK"
+        o_disp = f"{used_odds:.2f}" if used_odds is not None else "IŞIK/ORAN YOK"
         lines.append(f"🎯 Kayıtlı Bülten: {rec.get('actual_line') or '-'} @ {o_disp}")
     if rec["sport"] == "football":
         goals = rec["final_total"] - rec["base"]
@@ -2014,7 +2037,7 @@ def main():
         st_ovr = sys.argv[5] if len(sys.argv) > 5 else None
         set_actual_odds(state, q, o, l_txt, st_ovr)
     elif cmd == "test":
-        success = send_telegram("🤖 *Test Başarılı!* v4.2.5 aktif: Tek gol basamağı disiplini, açık market çözümleyici, eleme teşhisi ve ROI modülleri devrede.")
+        success = send_telegram("🤖 *Test Başarılı!* v4.2.6 aktif: Erken pencere yakalama, radar/ışık ayrımı, tek gol basamağı disiplini ve ROI modülleri devrede.")
         if success:
             log("Test mesajı Telegram'a başarıyla gönderildi!")
         else:
