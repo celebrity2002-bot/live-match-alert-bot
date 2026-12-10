@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v4.2.7 - ÜST Odaklı Futbol & Basketbol Strateji Paketi,
+Canlı Sinyal Botu v4.2.9 - En Yüksek Kâr Potansiyelli Futbol & Basketbol Stratejileri,
 Erken Pencere Yakalama, Radar/Açık Market Ayrımı, Tek Gol Basamağı, EV, ROI & Neon PNG Kart
 """
 import csv
@@ -67,7 +67,6 @@ ENABLE_FOOTBALL = os.getenv("ENABLE_FOOTBALL", "1") == "1"
 ENABLE_STAT_FILTER = os.getenv("ENABLE_STAT_FILTER", "1") == "1"
 REQUIRE_STAT_FOR_00 = os.getenv("REQUIRE_STAT_FOR_00", "1") == "1"
 ENABLE_PNG_CARD = os.getenv("ENABLE_PNG_CARD", "1") == "1"
-# Canlı oran URL'si yokken veya eşleşmediğinde sinyali öldürmek yerine RADAR sinyali üret
 ALLOW_FALLBACK_WITHOUT_LIVE_ODDS = os.getenv("ALLOW_FALLBACK_WITHOUT_LIVE_ODDS", "1") == "1"
 MIN_TARGET_ODDS = env_num("MIN_TARGET_ODDS", 1.65, float)
 MIN_EV_PCT = env_num("MIN_EV_PCT", 2.0, float)
@@ -91,7 +90,7 @@ MIN_KG_ACTIVITY = env_num("MIN_KG_ACTIVITY", 7, int)
 MIN_KG_TRAILING_SHOTS = env_num("MIN_KG_TRAILING_SHOTS", 3, int)
 MIN_KG_TRAILING_SOT = env_num("MIN_KG_TRAILING_SOT", 2, int)
 
-# ÜST odaklı çekirdek paket aktif; düşük verimli / ALT / yüksek varyans stratejiler pasif
+# En yüksek başarı potansiyeli için seçili çekirdek stratejiler açık; diğerleri kapalı
 DEFAULT_DISABLED = {
     "FB_COK_GOLLU_ERKEN",
     "FB_SURPRIZ_200_PLUS",
@@ -99,6 +98,7 @@ DEFAULT_DISABLED = {
     "FB_TEK_FARK_70",
     "FB_GERIDEN_FARK2",
     "OZEL_FB_BASKI_SIKISMA",
+    "BB_Q1_DUSUK_UST",
     "BB_Q4_FARK_ALT",
     "OZEL_BB_BENCH_COKUS",
     "BB_TEMPO_DUSUSU_ALT",
@@ -395,9 +395,8 @@ def _extract_entry_odds(entry):
 
 def _priority_lines_for_signal(p, sd):
     if p.get("sport") != "football":
-        return [sd.get("pick", "Canlı Toplam ÜST")]
+        return [sd.get("pick", "Açık Sayı / Toplam Çizgi")]
     tot = int(p.get("total", 0) or 0)
-    # Tek gol basamağı (+0.5) ana hedef; +1.5 üst basamaklara otomatik zorlama yapılmaz
     return [f"{tot + 0.5:.1f} Üst"]
 
 
@@ -541,7 +540,7 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
             "pick_line": pick_txt,
             "odds": None,
             "action": "RADAR",
-            "reason": "Canlı oran akışı yok; bültende çizgi açıksa ve 1.65+ ise kontrol et, kapalıysa PAS",
+            "reason": "Canlı oran akışı yok; bültende açık ve 1.65+ sayı/gol çizgisi varsa kontrol et, ışık kapalıysa PAS",
             "source": "no_odds_ref",
             "summary": f"RADAR: {pick_txt} | Bültende açıksa {min_o:.2f}-{max_o:.2f}, ışık kapalıysa PAS",
         }
@@ -887,7 +886,7 @@ def send_telegram_photo(png_bytes, caption=""):
 
 
 # ------------------------------------------------------------------
-# DİNAMİK NEON PNG SİNYAL KARTI (V4.2.7)
+# DİNAMİK NEON PNG SİNYAL KARTI (V4.2.9)
 # ------------------------------------------------------------------
 def _load_font(size, bold=False):
     if not HAS_PIL:
@@ -1003,7 +1002,7 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
             ],
             fill=accent,
         )
-        main_title = "RADAR / ISIK KONTROLU" if is_radar else ("VIP GOL / UST SINYALI" if is_vip else "GOL / UST SINYALI")
+        main_title = "RADAR / ISIK KONTROLU" if is_radar else ("VIP GOL / SAYI SINYALI" if is_vip else "GOL / SAYI SINYALI")
         t_main, f_main = _fit_text(draw, main_title, w - 260, 46, bold=True, min_size=30)
         draw.text((195, 160), t_main, fill=accent, font=f_main)
 
@@ -1026,7 +1025,7 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
         ev_str = f"{ev_val:+d}%" if ev_val is not None else "N/A"
         metric_rows = [
             f"Guven Skoru: {conf_score}/100  |  Momentum: {mom_score}/100",
-            f"15DK Gol: %{p15}  |  30DK Gol: %{p30}",
+            f"15DK Gol/Tempo: %{p15}  |  30DK/Mac: %{p30}",
             f"EV Degeri: {ev_str}  |  {stat_line or fb_goal_line_hint(p, res, q_meta=qm)}",
         ]
 
@@ -1126,7 +1125,7 @@ def decay_risk_note(p, sd=None, q_meta=None):
         if p.get("minute") is not None and p["minute"] >= 42:
             return f"Yüksek — geç an; ışık kapalıysa, {MIN_TARGET_ODDS:.2f} altındaysa veya +1.5 çizgiye kaçıyorsa PAS"
         return f"Orta — tek gol çizgisinde ışık açıksa ve {MIN_TARGET_ODDS:.2f}+ ise değerlendir, kapalıysa PAS"
-    return f"Orta — ÜST çizgi/oran {MIN_TARGET_ODDS:.2f} bandındaysa değerlendir, ışık kapalı veya düşükse PAS"
+    return f"Orta — açık ve {MIN_TARGET_ODDS:.2f}+ sayı/toplam çizgisi varsa değerlendir, ışık kapalı veya düşükse PAS"
 
 
 def form_note(state, sid, band, sport):
@@ -1145,7 +1144,7 @@ def form_note(state, sid, band, sport):
 
     min_o = max(float(band[0]), MIN_TARGET_ODDS)
     band_txt = f"Değer bandı {min_o:.2f}-{band[1]:.2f}"
-    action = f"{band_txt} (ÜST çizgi/oran sende)" if sport == "basketball" else f"{band_txt} (bültende ışık açıksa kontrol et)"
+    action = f"{band_txt} (açık sayı/oran sende)" if sport == "basketball" else f"{band_txt} (bültende ışık açıksa kontrol et)"
     return f"{hist} — {action}"
 
 
@@ -1320,7 +1319,7 @@ def ozel_fb_baski(p):
 
 
 # ------------------------------------------------------------------
-# BASKETBOL (ÜST ODAKLI PAKET)
+# BASKETBOL (SEÇİLİ SAYI / TEMPO KIRILMA PAKETİ)
 # ------------------------------------------------------------------
 def parse_basketball(league, ev):
     eps = str(ev.get("Eps", "")).upper().strip()
@@ -1385,8 +1384,8 @@ def bb_tempo_dususu(p):
                 "detail": f"Süre: 2. Çeyrek Başı | Toplam Skor: {p['total']}\n1. Çeyrek Toplamı: {q1} sayı"}
 
 
-@strat("BB_HT_DUSUK_UST", "basketball", "Devre arası düşük skor ÜST",
-       "BASKETBOL ÜST ALARMI (DEVRE ARASI ÜST)", "Canlı Toplam Sayı ÜST", (1.65, 1.95))
+@strat("BB_HT_DUSUK_UST", "basketball", "Devre arası düşük sayı / tempo ÜST",
+       "BASKETBOL SAYI ALARMI (DEVRE ARASI ÜST)", "Açık Sayı / Toplam ÜST", (1.65, 1.95))
 def bb_ht_dusuk(p):
     if p["ht"] and 0 < p["total"] <= BB_HT_LOW:
         return {"direction": "over", "base": p["total"], "n": 2, "ref": p["total"] / 2.0,
@@ -1394,7 +1393,7 @@ def bb_ht_dusuk(p):
 
 
 @strat("BB_Q1_DUSUK_UST", "basketball", "Tempo yükselişi ÜST (Q1 düşük)",
-       "BASKETBOL ÜST ALARMI (TEMPO YÜKSELİŞİ ÜST)", "Canlı Toplam Sayı ÜST", (1.65, 2.00))
+       "BASKETBOL SAYI ALARMI (TEMPO YÜKSELİŞİ ÜST)", "Açık Sayı / Toplam ÜST", (1.65, 2.00))
 def bb_q1_dusuk(p):
     q1 = p["q"][0]
     if p["period"] == 2 and q1 is not None and q1 <= BB_Q1_LOW \
@@ -1413,8 +1412,8 @@ def bb_q4_fark(p):
                 "detail": f"Süre: 4. Çeyrek Başı | Skor: {p['home']}-{p['away']} (fark {p['diff']})\nİlk 3 çeyrek ortalaması: {first3 / 3:.1f} sayı"}
 
 
-@strat("BB_Q4_YAKIN_UST", "basketball", "4. çeyrek başı yakın skor ÜST",
-       "BASKETBOL ÜST ALARMI (4. ÇEYREK YAKIN ÜST)", "Canlı Toplam Sayı ÜST", (1.65, 2.05))
+@strat("BB_Q4_YAKIN_UST", "basketball", "4. çeyrek başı yakın skor / sayı ÜST",
+       "BASKETBOL SAYI ALARMI (4. ÇEYREK YAKIN ÜST)", "Açık Sayı / Toplam ÜST", (1.65, 2.05))
 def bb_q4_yakin(p):
     info = _q4_info(p)
     if info and p["diff"] <= 3:
@@ -1468,7 +1467,7 @@ def build_message(p, sd, res, state=None, stat_line=None, q_meta=None):
     lines += [
         line,
         f"Güven: {conf_score}/100 | Momentum: {mom_score}/100",
-        f"15 Dakika Gol: %{p15} | 30 Dakika Gol: %{p30}",
+        f"15 Dakika Gol/Tempo: %{p15} | 30 Dakika/Maç: %{p30}",
         f"EV: {ev_str}",
         f"👉 Bilyoner Önerisi: {rec_summary}",
         f"💰 Önerilen Tutar: {cur_stake} TL (Taban: {MIN_STAKE_TL} TL)",
@@ -2033,7 +2032,7 @@ def main():
         st_ovr = sys.argv[5] if len(sys.argv) > 5 else None
         set_actual_odds(state, q, o, l_txt, st_ovr)
     elif cmd == "test":
-        success = send_telegram("🤖 *Test Başarılı!* v4.2.7 aktif: ÜST odaklı futbol & basketbol strateji paketi, radar/ışık ayrımı ve ROI modülleri devrede.")
+        success = send_telegram("🤖 *Test Başarılı!* v4.2.9 aktif: En yüksek başarı potansiyelli futbol & basketbol stratejileri, radar/ışık ayrımı ve ROI modülleri devrede.")
         if success:
             log("Test mesajı Telegram'a başarıyla gönderildi!")
         else:
