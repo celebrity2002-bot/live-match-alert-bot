@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v4.2.9 - En Yüksek Kâr Potansiyelli Futbol & Basketbol Stratejileri,
-Erken Pencere Yakalama, Radar/Açık Market Ayrımı, Tek Gol Basamağı, EV, ROI & Neon PNG Kart
+Canlı Sinyal Botu v4.4.0 - Canlı Oran API Entegrasyonu (1.60 / 2.00 Gerçek Oran Gösterimi),
+ÜST Odaklı Futbol & Basketbol Stratejileri, EV, ROI & Neon PNG Kart
 """
 import csv
 import io
@@ -35,6 +35,10 @@ HISTORY_CSV_PATH = BASE / "signal_history.csv"
 TOKEN = os.getenv("TELEGRAM_TOKEN", "").strip()
 CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 LIVE_ODDS_URL = os.getenv("LIVE_ODDS_URL", "").strip()
+ODDS_API_KEY = os.getenv("ODDS_API_KEY", "").strip()
+ODDS_API_URL = os.getenv("ODDS_API_URL", "").strip()
+ODDS_API_SPORT = (os.getenv("ODDS_API_SPORT", "soccer") or "soccer").strip()
+ODDS_API_REGIONS = (os.getenv("ODDS_API_REGIONS", "eu,uk") or "eu,uk").strip()
 
 
 def env_num(name, default, cast=float):
@@ -228,7 +232,7 @@ def save_momentum_store(store):
 
 
 # ------------------------------------------------------------------
-# YARDIMCI & AÇIK MARKET / CANLI ORAN ÇÖZÜMLEYİCİ
+# YARDIMCI & CANLI ORAN API / AÇIK MARKET ÇÖZÜMLEYİCİ
 # ------------------------------------------------------------------
 def num(v):
     try:
@@ -400,64 +404,181 @@ def _priority_lines_for_signal(p, sd):
     return [f"{tot + 0.5:.1f} Üst"]
 
 
-def fetch_bilyoner_live_markets(p, sd):
-    if not LIVE_ODDS_URL:
-        return {}
-    try:
-        r = requests.get(LIVE_ODDS_URL, timeout=8)
-        if r.status_code != 200:
-            return {}
-        payload = r.json()
-        rows = payload.get("odds") if isinstance(payload, dict) else payload
-        if not isinstance(rows, list):
-            return {}
+def _has_odds_source_configured():
+    return bool(LIVE_ODDS_URL or (ODDS_API_KEY and ODDS_API_URL))
 
-        m_low = str(p.get("match", "")).lower().strip()
-        m_id = str(p.get("match_id", "")).strip()
-        e_id = str(p.get("eid", "")).strip()
-        collected = {}
 
-        for row in rows:
-            if not isinstance(row, dict):
-                continue
-            r_mid = str(row.get("match_id") or row.get("eid") or "").strip()
-            r_match = str(row.get("match") or "").lower().strip()
-            matched = (r_mid and r_mid in {m_id, e_id}) or (
-                r_match and (r_match in m_low or m_low in r_match)
-            )
-            if not matched:
-                continue
+def _odds_status_label(qm):
+    rec_odds = env_float_or_none((qm or {}).get("recommended_odds"))
+    if rec_odds is not None:
+        return f"{rec_odds:.2f}"
+    src = (qm or {}).get("odds_source") or ""
+    if not _has_odds_source_configured() or src in ("no_odds_ref", "no_odds"):
+        return "ORAN ALINAMADI"
+    return "IŞIK KAPALI"
 
-            mkts = row.get("markets")
-            if isinstance(mkts, dict):
-                for m_name, m_info in mkts.items():
-                    if isinstance(m_info, dict):
+
+def _match_names_overlap(match_str, candidate_str):
+    a = str(match_str or "").lower().strip()
+    b = str(candidate_str or "").lower().strip()
+    if not a or not b:
+        return False
+    if a in b or b in a:
+        return True
+    parts_a = [x.strip() for x in re.split(r"\s*-\s*|\s+vs\s+", a) if len(x.strip()) >= 3]
+    parts_b = [x.strip() for x in re.split(r"\s*-\s*|\s+vs\s+", b) if len(x.strip()) >= 3]
+    if len(parts_a) >= 2 and len(parts_b) >= 2:
+        return (parts_a[0] in b and parts_a[1] in b) or (parts_b[0] in a and parts_b[1] in a)
+    return False
+
+
+def _collect_from_json_rows(rows, p, sd):
+    m_low = str(p.get("match", "")).lower().strip()
+    m_id = str(p.get("match_id", "")).strip()
+    e_id = str(p.get("eid", "")).strip()
+    collected = {}
+
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        r_mid = str(row.get("match_id") or row.get("eid") or row.get("id") or "").strip()
+        r_match = str(
+            row.get("match")
+            or row.get("event")
+            or (f"{row.get('home_team', '')} - {row.get('away_team', '')}" if row.get("home_team") else "")
+            or ""
+        ).lower().strip()
+        matched = (r_mid and r_mid in {m_id, e_id}) or _match_names_overlap(m_low, r_match)
+        if not matched:
+            continue
+
+        mkts = row.get("markets")
+        if isinstance(mkts, dict):
+            for m_name, m_info in mkts.items():
+                if isinstance(m_info, dict):
+                    collected[_normalize_line_key(m_name)] = {
+                        "label": str(m_name).strip(),
+                        "open": _is_market_open_entry(m_info),
+                        "odds": _extract_entry_odds(m_info),
+                    }
+        elif isinstance(mkts, list):
+            for m_info in mkts:
+                if not isinstance(m_info, dict):
+                    continue
+                m_key = str(m_info.get("key") or m_info.get("market") or m_info.get("line") or m_info.get("name") or "").lower()
+                if m_key in ("totals", "over_under", "goals_over_under") and isinstance(m_info.get("outcomes"), list):
+                    for oc in m_info["outcomes"]:
+                        if not isinstance(oc, dict):
+                            continue
+                        side_txt = str(oc.get("name") or oc.get("label") or "").strip()
+                        pt = oc.get("point")
+                        if pt is not None and side_txt:
+                            label = f"{float(pt):.1f} {side_txt}"
+                            collected[_normalize_line_key(label)] = {
+                                "label": label,
+                                "open": _is_market_open_entry(oc),
+                                "odds": _extract_entry_odds(oc),
+                            }
+                else:
+                    m_name = m_info.get("line") or m_info.get("market") or m_info.get("name")
+                    if m_name:
                         collected[_normalize_line_key(m_name)] = {
                             "label": str(m_name).strip(),
                             "open": _is_market_open_entry(m_info),
                             "odds": _extract_entry_odds(m_info),
                         }
-            elif isinstance(mkts, list):
-                for m_info in mkts:
-                    if isinstance(m_info, dict):
-                        m_name = m_info.get("line") or m_info.get("market") or m_info.get("name")
-                        if m_name:
-                            collected[_normalize_line_key(m_name)] = {
-                                "label": str(m_name).strip(),
-                                "open": _is_market_open_entry(m_info),
-                                "odds": _extract_entry_odds(m_info),
-                            }
 
-            if row.get("line") or row.get("odds"):
-                m_name = row.get("line") or sd.get("pick") or "Canlı Çizgi"
-                collected[_normalize_line_key(m_name)] = {
-                    "label": str(m_name).strip(),
-                    "open": _is_market_open_entry(row),
-                    "odds": _extract_entry_odds(row),
-                }
-        return collected
+        if row.get("line") or row.get("odds"):
+            m_name = row.get("line") or sd.get("pick") or "Canlı Çizgi"
+            collected[_normalize_line_key(m_name)] = {
+                "label": str(m_name).strip(),
+                "open": _is_market_open_entry(row),
+                "odds": _extract_entry_odds(row),
+            }
+    return collected
+
+
+def fetch_live_api_markets(p, sd):
+    if not (ODDS_API_KEY and ODDS_API_URL):
+        return {}
+    try:
+        params = {}
+        if "{sport}" not in ODDS_API_URL and ODDS_API_SPORT:
+            params["sport"] = ODDS_API_SPORT
+        if ODDS_API_REGIONS:
+            params["regions"] = ODDS_API_REGIONS
+        params["markets"] = "totals"
+        params["apiKey"] = ODDS_API_KEY
+
+        url = ODDS_API_URL.format(sport=ODDS_API_SPORT, eid=p.get("eid", ""))
+        r = requests.get(
+            url,
+            params=params,
+            headers={"x-apisports-key": ODDS_API_KEY},
+            timeout=10,
+        )
+        if r.status_code != 200:
+            return {}
+        payload = r.json()
+        rows = payload.get("data") if isinstance(payload, dict) and isinstance(payload.get("data"), list) else (
+            payload.get("odds") if isinstance(payload, dict) and isinstance(payload.get("odds"), list) else (
+                payload if isinstance(payload, list) else []
+            )
+        )
+        normalized_rows = []
+        for item in rows:
+            if not isinstance(item, dict):
+                continue
+            home_t = item.get("home_team") or item.get("home") or ""
+            away_t = item.get("away_team") or item.get("away") or ""
+            match_title = item.get("match") or (f"{home_t} - {away_t}" if home_t or away_t else "")
+            markets_out = []
+            for bk in (item.get("bookmakers") or []):
+                if not isinstance(bk, dict):
+                    continue
+                for mkt in (bk.get("markets") or []):
+                    if not isinstance(mkt, dict):
+                        continue
+                    for oc in (mkt.get("outcomes") or []):
+                        if not isinstance(oc, dict):
+                            continue
+                        side_raw = str(oc.get("name") or "").lower()
+                        side_tr = "Üst" if "over" in side_raw or "üst" in side_raw else ("Alt" if "under" in side_raw or "alt" in side_raw else oc.get("name"))
+                        pt = oc.get("point")
+                        price = env_float_or_none(oc.get("price"))
+                        if pt is not None and side_tr and price is not None:
+                            markets_out.append({
+                                "line": f"{float(pt):.1f} {side_tr}",
+                                "open": True,
+                                "odds": price,
+                            })
+            normalized_rows.append({
+                "match_id": item.get("id") or item.get("match_id") or item.get("eid"),
+                "match": match_title,
+                "markets": markets_out if markets_out else item.get("markets", []),
+            })
+        return _collect_from_json_rows(normalized_rows, p, sd)
     except Exception:
         return {}
+
+
+def fetch_bilyoner_live_markets(p, sd):
+    collected = {}
+    if LIVE_ODDS_URL:
+        try:
+            r = requests.get(LIVE_ODDS_URL, timeout=8)
+            if r.status_code == 200:
+                payload = r.json()
+                rows = payload.get("odds") if isinstance(payload, dict) else payload
+                if isinstance(rows, list):
+                    collected.update(_collect_from_json_rows(rows, p, sd))
+        except Exception:
+            pass
+
+    if not collected and ODDS_API_KEY and ODDS_API_URL:
+        collected.update(fetch_live_api_markets(p, sd))
+
+    return collected
 
 
 def resolve_open_market_and_odds(p, sd, prob_pct=65):
@@ -486,9 +607,9 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
                     "pick_line": entry["label"],
                     "odds": round(odds, 2),
                     "action": "PAS",
-                    "reason": f"Açık oran ({odds:.2f}) hedef bant altı (<{min_o:.2f})",
-                    "source": "bilyoner_open",
-                    "summary": f"{entry['label']} @ {odds:.2f} (Açık) -> PAS (Oran < {min_o:.2f})",
+                    "reason": f"Canlı oran {odds:.2f} (<{min_o:.2f} hedef bant altı)",
+                    "source": "live_api_open",
+                    "summary": f"Canlı Oran: {odds:.2f} ({entry['label']}) -> PAS (<{min_o:.2f})",
                 }
             if ev_val is not None and ev_val < MIN_EV_PCT:
                 return {
@@ -496,9 +617,9 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
                     "pick_line": entry["label"],
                     "odds": round(odds, 2),
                     "action": "PAS",
-                    "reason": f"EV düşük ({ev_val:+d}% < {MIN_EV_PCT:+.0f}%)",
-                    "source": "bilyoner_open",
-                    "summary": f"{entry['label']} @ {odds:.2f} (Açık) -> PAS (EV {ev_val:+d}%)",
+                    "reason": f"Canlı oran {odds:.2f} ama EV düşük ({ev_val:+d}%)",
+                    "source": "live_api_open",
+                    "summary": f"Canlı Oran: {odds:.2f} ({entry['label']}) -> PAS (EV {ev_val:+d}%)",
                 }
             note = "Ana değer bandı" if odds <= max_o else "Yüksek oran bandı"
             return {
@@ -507,8 +628,8 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
                 "odds": round(odds, 2),
                 "action": "OYNA",
                 "reason": note,
-                "source": "bilyoner_open",
-                "summary": f"{entry['label']} @ {odds:.2f} (Açık) -> OYNA ({note})",
+                "source": "live_api_open",
+                "summary": f"Canlı Oran: {odds:.2f} ({entry['label']}) -> OYNA ({note})",
             }
 
         checked_txt = ", ".join(closed_seen) if closed_seen else ", ".join(priority)
@@ -519,18 +640,18 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
                 "pick_line": pick_txt,
                 "odds": None,
                 "action": "RADAR",
-                "reason": f"Bültende ışık kapalı/oransız ({checked_txt}) — açılırsa {min_o:.2f}+ kontrol et, kapalıysa PAS",
+                "reason": f"Bültende ışık kapalı ({checked_txt}) — açılırsa {min_o:.2f}+ kontrol et, kapalıysa PAS",
                 "source": "no_open_market_ref",
-                "summary": f"RADAR: {pick_txt} | Işık kapalıysa PAS, {min_o:.2f}+ açıksa değerlendir",
+                "summary": f"IŞIK KAPALI ({pick_txt}) | Bültende ışık açıksa ve {min_o:.2f}+ ise değerlendir, kapalıysa PAS",
             }
         return {
             "has_live_odds": False,
             "pick_line": f"Açık Çizgi Yok ({' / '.join(priority)})",
             "odds": None,
             "action": "PAS",
-            "reason": f"Bilyoner'de kapalı/oransız: {checked_txt}",
+            "reason": f"Bültende kapalı/oransız: {checked_txt}",
             "source": "no_open_market",
-            "summary": f"Açık market bulunamadı ({checked_txt}) -> PAS",
+            "summary": f"IŞIK KAPALI ({checked_txt}) -> PAS",
         }
 
     if ALLOW_FALLBACK_WITHOUT_LIVE_ODDS:
@@ -540,9 +661,9 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
             "pick_line": pick_txt,
             "odds": None,
             "action": "RADAR",
-            "reason": "Canlı oran akışı yok; bültende açık ve 1.65+ sayı/gol çizgisi varsa kontrol et, ışık kapalıysa PAS",
+            "reason": "Canlı oran API'sinden veri alınamadı; bültendeki oranı kontrol et",
             "source": "no_odds_ref",
-            "summary": f"RADAR: {pick_txt} | Bültende açıksa {min_o:.2f}-{max_o:.2f}, ışık kapalıysa PAS",
+            "summary": f"ORAN ALINAMADI ({pick_txt}) | Bültende açıksa ve {min_o:.2f}+ ise değerlendir, ışık kapalıysa PAS",
         }
 
     return {
@@ -550,9 +671,9 @@ def resolve_open_market_and_odds(p, sd, prob_pct=65):
         "pick_line": " / ".join(priority),
         "odds": None,
         "action": "PAS",
-        "reason": "Canlı Bilyoner oranı okunamadı",
+        "reason": "Canlı oran okunamadı",
         "source": "no_odds",
-        "summary": f"{' / '.join(priority)} | Oran Okunamadı -> PAS",
+        "summary": f"ORAN ALINAMADI ({' / '.join(priority)}) -> PAS",
     }
 
 
@@ -815,7 +936,7 @@ def passes_fb_stat_filter(p, sd, st):
 def fb_goal_line_hint(p, res, q_meta=None):
     qm = q_meta or {}
     if qm.get("has_live_odds") and qm.get("recommended_pick") and qm.get("recommended_odds") is not None:
-        return f"Açık Çizgi: {qm['recommended_pick']} @ {float(qm['recommended_odds']):.2f}"
+        return f"Canlı Oran: {float(qm['recommended_odds']):.2f} ({qm['recommended_pick']})"
     if res.get("market_hint"):
         return res["market_hint"]
     direction = res.get("direction", "over")
@@ -886,7 +1007,7 @@ def send_telegram_photo(png_bytes, caption=""):
 
 
 # ------------------------------------------------------------------
-# DİNAMİK NEON PNG SİNYAL KARTI (V4.2.9)
+# DİNAMİK NEON PNG SİNYAL KARTI (V4.4.0)
 # ------------------------------------------------------------------
 def _load_font(size, bold=False):
     if not HAS_PIL:
@@ -977,7 +1098,7 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
 
         f_top = _load_font(28, bold=True)
         f_badge = _load_font(22, bold=True)
-        draw.text((74, 66), "CANLI MAC TAKIP BOTU V4.2", fill=text_main, font=f_top)
+        draw.text((74, 66), "CANLI MAC TAKIP BOTU V4.4", fill=text_main, font=f_top)
         _draw_rounded_box(draw, (w - 230, 60, w - 74, 106), 18, pill_bg, outline=accent, width=2)
         b_txt = "PAS" if is_pas else ("RADAR" if is_radar else ("VIP 85+" if is_vip else "OYNA"))
         bb = draw.textbbox((0, 0), b_txt, font=f_badge)
@@ -1002,7 +1123,7 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
             ],
             fill=accent,
         )
-        main_title = "RADAR / ISIK KONTROLU" if is_radar else ("VIP GOL / SAYI SINYALI" if is_vip else "GOL / SAYI SINYALI")
+        main_title = "RADAR / ORAN KONTROL" if is_radar else ("VIP GOL / SAYI SINYALI" if is_vip else "GOL / SAYI SINYALI")
         t_main, f_main = _fit_text(draw, main_title, w - 260, 46, bold=True, min_size=30)
         draw.text((195, 160), t_main, fill=accent, font=f_main)
 
@@ -1036,7 +1157,7 @@ def build_signal_card_png(p, sd, res, stat_line=None, q_meta=None, state=None):
             draw.text((104, y_cursor + 28), m_fit, fill=text_main, font=f_m)
             y_cursor += 104
 
-        odds_label = f"{rec_odds:.2f}" if rec_odds is not None else "ISIK KONTROL"
+        odds_label = _odds_status_label(qm)
         play_txt, f_play = _fit_text(draw, f"{rec_action}: {rec_pick} @ {odds_label}", w - 160, 32, bold=True, min_size=22)
         _draw_rounded_box(draw, (74, y_cursor + 6, w - 74, y_cursor + 84), 38, pill_bg, outline=accent, width=3)
         pb = draw.textbbox((0, 0), play_txt, font=f_play)
@@ -1444,8 +1565,8 @@ def build_message(p, sd, res, state=None, stat_line=None, q_meta=None):
     rec_summary = decay_risk_note(p, sd=sd, q_meta=qm)
     cur_stake = recommended_stake_tl(state, sd, rec_odds)
     be_pct = breakeven_from_odds(rec_odds) if rec_odds is not None else breakeven((min_o, max(float(band[1]), min_o)))
-    ev_str = f"{ev_val:+d}%" if ev_val is not None else "Işık kontrolü"
-    odds_str = f"{rec_odds:.2f}" if rec_odds is not None else "IŞIK KONTROL ET"
+    ev_str = f"{ev_val:+d}%" if ev_val is not None else "Oran bekleniyor"
+    odds_val_txt = _odds_status_label(qm)
 
     if conf_score >= 85 and rec_odds is not None:
         header = "🔥 VIP SİNYAL"
@@ -1459,9 +1580,12 @@ def build_message(p, sd, res, state=None, stat_line=None, q_meta=None):
         lines.append(f"🏆 {p['league']}")
     lines.append(f"⏱ {detail[0]}")
     lines += [f"📊 {d}" for d in detail[1:]]
+    if rec_odds is not None:
+        lines.append(f"🎯 Canlı Oran: {odds_val_txt} ({rec_pick} -> {rec_action})")
+    else:
+        lines.append(f"🎯 Canlı Oran: {odds_val_txt} ({rec_pick})")
     if p["sport"] == "football":
-        lines.append(f"🎯 Açık Market / Not: {fb_goal_line_hint(p, res, q_meta=qm)}")
-    lines.append(f"💹 Oran & Karar: {rec_pick} @ {odds_str} ({rec_action})")
+        lines.append(f"📌 Çizgi Notu: {fb_goal_line_hint(p, res, q_meta=qm)}")
     if stat_line:
         lines.append(f"📈 İstatistik: {stat_line}")
     lines += [
@@ -1469,7 +1593,7 @@ def build_message(p, sd, res, state=None, stat_line=None, q_meta=None):
         f"Güven: {conf_score}/100 | Momentum: {mom_score}/100",
         f"15 Dakika Gol/Tempo: %{p15} | 30 Dakika/Maç: %{p30}",
         f"EV: {ev_str}",
-        f"👉 Bilyoner Önerisi: {rec_summary}",
+        f"👉 Bülten Önerisi: {rec_summary}",
         f"💰 Önerilen Tutar: {cur_stake} TL (Taban: {MIN_STAKE_TL} TL)",
         f"🎲 Başa baş isabet: %{be_pct:.0f}",
         f"📌 Form & Not: {note}",
@@ -1638,8 +1762,8 @@ def notify_result(state, rec):
               f"📊 Skor: {rec.get('signal_score', '-')} ➜ {rec.get('last_score', '-')}"]
     used_odds = env_float_or_none(rec.get("actual_odds"))
     if rec.get("actual_line") or used_odds is not None:
-        o_disp = f"{used_odds:.2f}" if used_odds is not None else "IŞIK/ORAN YOK"
-        lines.append(f"🎯 Kayıtlı Bülten: {rec.get('actual_line') or '-'} @ {o_disp}")
+        o_disp = f"{used_odds:.2f}" if used_odds is not None else "ORAN KAYDI YOK"
+        lines.append(f"🎯 Kayıtlı Oran: {rec.get('actual_line') or '-'} @ {o_disp}")
     if rec["sport"] == "football":
         goals = rec["final_total"] - rec["base"]
         lines.append(f"🥅 Sinyalden sonra {goals} gol")
@@ -2032,7 +2156,7 @@ def main():
         st_ovr = sys.argv[5] if len(sys.argv) > 5 else None
         set_actual_odds(state, q, o, l_txt, st_ovr)
     elif cmd == "test":
-        success = send_telegram("🤖 *Test Başarılı!* v4.2.9 aktif: En yüksek başarı potansiyelli futbol & basketbol stratejileri, radar/ışık ayrımı ve ROI modülleri devrede.")
+        success = send_telegram("🤖 *Test Başarılı!* v4.4.0 aktif: Canlı oran API entegrasyonu, ÜST odaklı futbol & basketbol stratejileri ve ROI modülleri devrede.")
         if success:
             log("Test mesajı Telegram'a başarıyla gönderildi!")
         else:
