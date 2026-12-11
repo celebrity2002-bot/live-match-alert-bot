@@ -3946,7 +3946,11 @@
       "probability_30": 74,
       "ev_value": null,
       "final_total": 6,
+<<<<<<< Updated upstream
       "settled": "2026-12-11T14:10:45.001372+00:00",
+=======
+      "settled": "2026-12-11T14:11:00.527085+00:00",
+>>>>>>> Stashed changes
       "seg_avg": 4.0
     }
   }
