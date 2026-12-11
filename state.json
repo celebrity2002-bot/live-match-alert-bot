@@ -570,7 +570,7 @@
       ],
       "created": "2026-12-11T21:35:24.757782+00:00",
       "status": "pending",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "last_total": 186,
       "sent": true,
       "result_sent": false,
