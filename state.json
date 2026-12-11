@@ -1,3 +1,44 @@
 {
-  "signals": {}
+  "signals": {
+    "bb_1861283|BB_Q4_YAKIN_UST": {
+      "key": "bb_1861283|BB_Q4_YAKIN_UST",
+      "sport": "basketball",
+      "match_id": "bb_1861283",
+      "match": "Cayirova - Socar Spor",
+      "league": "Turkiye BSL",
+      "strategy": "BB_Q4_YAKIN_UST",
+      "pick": "Açık Sayı / Toplam ÜST",
+      "band": [
+        1.65,
+        2.05
+      ],
+      "created": "2026-12-11T17:25:36.276819+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 119,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 119,
+      "n": 1,
+      "ref": 39.666666666666664,
+      "signal_score": "58-61",
+      "last_score": "58-61",
+      "stats_summary": "",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "Açık Sayı / Toplam ÜST",
+      "recommended_pick": "Açık Sayı / Toplam ÜST",
+      "recommended_odds": null,
+      "recommendation_action": "RADAR",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 75,
+      "momentum_score": 50,
+      "probability_15": 50,
+      "probability_30": 70,
+      "ev_value": null
+    }
+  }
 }
