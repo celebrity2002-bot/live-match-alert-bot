@@ -1240,6 +1240,46 @@
       "probability_15": 46,
       "probability_30": 70,
       "ev_value": null
+    },
+    "fb_1812770|FB_ACIK_MAC_DEVAM_GOL": {
+      "key": "fb_1812770|FB_ACIK_MAC_DEVAM_GOL",
+      "sport": "football",
+      "match_id": "fb_1812770",
+      "match": "FC Cologne - RB Leipzig",
+      "league": "Germany Bundesliga",
+      "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+      "pick": "Ek Gol / Tek Gol Üst",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-12T15:15:34.086754+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 4,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 4,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "3-1",
+      "last_score": "3-1",
+      "stats_summary": "xG 1.88 | Isabetli Sut 4/10 (3-1) | Korner 7 | Sari Kart 1",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "4.5 Üst",
+      "recommended_pick": "4.5 Üst",
+      "recommended_odds": null,
+      "recommendation_action": "RADAR",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 97,
+      "momentum_score": 100,
+      "probability_15": 64,
+      "probability_30": 87,
+      "ev_value": null
     }
   }
 }
