@@ -744,12 +744,12 @@
         2.15
       ],
       "created": "2026-12-12T12:25:24.562375+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 3,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 0,
       "n": 1,
@@ -769,7 +769,10 @@
       "momentum_score": 37,
       "probability_15": 64,
       "probability_30": 87,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 3,
+      "settled": "2026-12-12T14:10:35.559663+00:00",
+      "seg_avg": 3.0
     },
     "fb_1813425|FB_ACIK_MAC_DEVAM_GOL": {
       "key": "fb_1813425|FB_ACIK_MAC_DEVAM_GOL",
@@ -827,12 +830,12 @@
         2.15
       ],
       "created": "2026-12-12T12:40:31.106504+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 6,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 4,
       "n": 1,
@@ -852,7 +855,10 @@
       "momentum_score": 34,
       "probability_15": 44,
       "probability_30": 69,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 6,
+      "settled": "2026-12-12T14:10:35.970559+00:00",
+      "seg_avg": 2.0
     },
     "fb_1870893|FB_ACIK_MAC_DEVAM_GOL": {
       "key": "fb_1870893|FB_ACIK_MAC_DEVAM_GOL",
