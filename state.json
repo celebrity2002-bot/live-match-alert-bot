@@ -1690,12 +1690,12 @@
         2.15
       ],
       "created": "2026-12-12T18:10:31.363098+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 4,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 2,
       "n": 1,
@@ -1715,7 +1715,10 @@
       "momentum_score": 69,
       "probability_15": 64,
       "probability_30": 87,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 4,
+      "settled": "2026-12-12T19:35:23.869627+00:00",
+      "seg_avg": 2.0
     },
     "bb_1861294|BB_HT_DUSUK_UST": {
       "key": "bb_1861294|BB_HT_DUSUK_UST",
@@ -1903,7 +1906,7 @@
       ],
       "created": "2026-12-12T18:45:33.525545+00:00",
       "status": "pending",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "last_total": 6,
       "sent": true,
       "result_sent": false,
