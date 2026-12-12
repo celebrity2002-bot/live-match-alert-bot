@@ -1389,12 +1389,12 @@
         1.95
       ],
       "created": "2026-12-12T15:50:30.012338+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 141,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 67,
       "n": 2,
@@ -1414,7 +1414,10 @@
       "momentum_score": 50,
       "probability_15": 50,
       "probability_30": 70,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 141,
+      "settled": "2026-12-12T17:10:30.879766+00:00",
+      "seg_avg": 37.0
     },
     "fb_1793644|FB_ACIK_MAC_DEVAM_GOL": {
       "key": "fb_1793644|FB_ACIK_MAC_DEVAM_GOL",
@@ -1429,12 +1432,12 @@
         2.15
       ],
       "created": "2026-12-12T15:50:32.167083+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "lost",
+      "missing_runs": 3,
       "last_total": 2,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 2,
       "n": 1,
@@ -1454,7 +1457,10 @@
       "momentum_score": 57,
       "probability_15": 51,
       "probability_30": 76,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 2,
+      "settled": "2026-12-12T17:10:32.910442+00:00",
+      "seg_avg": 0.0
     },
     "fb_1810494|FB_KG_VAR_ACIK_MAC": {
       "key": "fb_1810494|FB_KG_VAR_ACIK_MAC",
@@ -1469,12 +1475,12 @@
         2.15
       ],
       "created": "2026-12-12T15:50:34.218689+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 4,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 1,
       "n": 1,
@@ -1494,7 +1500,10 @@
       "momentum_score": 57,
       "probability_15": 56,
       "probability_30": 80,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 4,
+      "settled": "2026-12-12T17:10:33.387279+00:00",
+      "seg_avg": 3.0
     },
     "fb_1800709|FB_IY1_00_BASKI": {
       "key": "fb_1800709|FB_IY1_00_BASKI",
