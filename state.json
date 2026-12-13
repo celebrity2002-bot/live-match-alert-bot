@@ -2636,12 +2636,12 @@
         2.15
       ],
       "created": "2026-12-13T12:20:30.202414+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 3,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 2,
       "n": 1,
@@ -2661,7 +2661,10 @@
       "momentum_score": 90,
       "probability_15": 52,
       "probability_30": 77,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 3,
+      "settled": "2026-12-13T13:40:32.371467+00:00",
+      "seg_avg": 1.0
     },
     "fb_1870928|FB_IY1_00_BASKI": {
       "key": "fb_1870928|FB_IY1_00_BASKI",
@@ -2757,7 +2760,7 @@
       ],
       "created": "2026-12-13T13:05:25.453363+00:00",
       "status": "pending",
-      "missing_runs": 1,
+      "missing_runs": 2,
       "last_total": 190,
       "sent": true,
       "result_sent": false,
