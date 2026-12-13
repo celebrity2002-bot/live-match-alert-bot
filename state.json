@@ -3668,12 +3668,12 @@
         2.15
       ],
       "created": "2026-12-13T18:10:39.563947+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 4,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 2,
       "n": 1,
@@ -3693,7 +3693,10 @@
       "momentum_score": 40,
       "probability_15": 41,
       "probability_30": 65,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 4,
+      "settled": "2026-12-13T19:35:25.789519+00:00",
+      "seg_avg": 2.0
     },
     "bb_1854385|BB_Q4_YAKIN_UST": {
       "key": "bb_1854385|BB_Q4_YAKIN_UST",
@@ -3708,12 +3711,12 @@
         2.05
       ],
       "created": "2026-12-13T18:35:22.681050+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 213,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 148,
       "n": 1,
@@ -3733,7 +3736,10 @@
       "momentum_score": 50,
       "probability_15": 50,
       "probability_30": 70,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 213,
+      "settled": "2026-12-13T19:35:23.758543+00:00",
+      "seg_avg": 65.0
     },
     "fb_1834805|FB_ACIK_MAC_DEVAM_GOL": {
       "key": "fb_1834805|FB_ACIK_MAC_DEVAM_GOL",
@@ -3748,12 +3754,12 @@
         2.15
       ],
       "created": "2026-12-13T18:35:25.361303+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "lost",
+      "missing_runs": 3,
       "last_total": 2,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 2,
       "n": 1,
@@ -3773,7 +3779,10 @@
       "momentum_score": 57,
       "probability_15": 57,
       "probability_30": 81,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 2,
+      "settled": "2026-12-13T19:35:26.236232+00:00",
+      "seg_avg": 0.0
     },
     "fb_1894541|FB_IY1_00_BASKI": {
       "key": "fb_1894541|FB_IY1_00_BASKI",
