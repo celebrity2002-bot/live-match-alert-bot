@@ -4213,6 +4213,46 @@
       "final_total": 217,
       "settled": "2026-12-14T01:30:41.203712+00:00",
       "seg_avg": 38.0
+    },
+    "fb_1825709|FB_ACIK_MAC_DEVAM_GOL": {
+      "key": "fb_1825709|FB_ACIK_MAC_DEVAM_GOL",
+      "sport": "football",
+      "match_id": "fb_1825709",
+      "match": "FC Obolon Kyiv - Epicentr Kamianets-Podilskyi",
+      "league": "Ukraine Premier League",
+      "strategy": "FB_ACIK_MAC_DEVAM_GOL",
+      "pick": "Ek Gol / Tek Gol Üst",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-14T11:40:35.885452+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 2,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 2,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "2-0",
+      "last_score": "2-0",
+      "stats_summary": "Isabetli Sut 7/9 (6-1) | Korner 3",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "2.5 Üst",
+      "recommended_pick": "2.5 Üst",
+      "recommended_odds": null,
+      "recommendation_action": "RADAR",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 83,
+      "momentum_score": 60,
+      "probability_15": 64,
+      "probability_30": 87,
+      "ev_value": null
     }
   }
 }
