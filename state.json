@@ -4356,12 +4356,12 @@
         2.15
       ],
       "created": "2026-12-14T17:55:35.982728+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 3,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 0,
       "n": 1,
@@ -4381,7 +4381,10 @@
       "momentum_score": 31,
       "probability_15": 57,
       "probability_30": 81,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 3,
+      "settled": "2026-12-14T19:35:37.111409+00:00",
+      "seg_avg": 3.0
     },
     "fb_1834804|FB_KG_VAR_ACIK_MAC": {
       "key": "fb_1834804|FB_KG_VAR_ACIK_MAC",
