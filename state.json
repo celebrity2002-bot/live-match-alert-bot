@@ -4170,6 +4170,46 @@
       "final_total": 3,
       "settled": "2026-12-13T23:35:26.284413+00:00",
       "seg_avg": 1.0
+    },
+    "bb_1868626|BB_Q4_YAKIN_UST": {
+      "key": "bb_1868626|BB_Q4_YAKIN_UST",
+      "sport": "basketball",
+      "match_id": "bb_1868626",
+      "match": "Chicago Bulls - Houston Rockets",
+      "league": "NBA Regular season",
+      "strategy": "BB_Q4_YAKIN_UST",
+      "pick": "Açık Sayı / Toplam ÜST",
+      "band": [
+        1.65,
+        2.05
+      ],
+      "created": "2026-12-14T00:50:30.533314+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 181,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 179,
+      "n": 1,
+      "ref": 59.666666666666664,
+      "signal_score": "90-91",
+      "last_score": "90-91",
+      "stats_summary": "",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "Açık Sayı / Toplam ÜST",
+      "recommended_pick": "Açık Sayı / Toplam ÜST",
+      "recommended_odds": null,
+      "recommendation_action": "RADAR",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 75,
+      "momentum_score": 50,
+      "probability_15": 50,
+      "probability_30": 70,
+      "ev_value": null
     }
   }
 }
