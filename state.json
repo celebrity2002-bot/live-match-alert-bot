@@ -4772,6 +4772,46 @@
       "final_total": 2,
       "settled": "2026-12-14T22:10:32.980172+00:00",
       "seg_avg": 0.0
+    },
+    "bb_1868595|BB_Q4_YAKIN_UST": {
+      "key": "bb_1868595|BB_Q4_YAKIN_UST",
+      "sport": "basketball",
+      "match_id": "bb_1868595",
+      "match": "Memphis Grizzlies - Golden State Warriors",
+      "league": "NBA Regular season",
+      "strategy": "BB_Q4_YAKIN_UST",
+      "pick": "Açık Sayı / Toplam ÜST",
+      "band": [
+        1.65,
+        2.05
+      ],
+      "created": "2026-12-15T03:05:24.447709+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 199,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 199,
+      "n": 1,
+      "ref": 66.33333333333333,
+      "signal_score": "101-98",
+      "last_score": "101-98",
+      "stats_summary": "",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "Açık Sayı / Toplam ÜST",
+      "recommended_pick": "Açık Sayı / Toplam ÜST",
+      "recommended_odds": null,
+      "recommendation_action": "RADAR",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 75,
+      "momentum_score": 50,
+      "probability_15": 50,
+      "probability_30": 70,
+      "ev_value": null
     }
   }
 }
