@@ -5173,12 +5173,12 @@
         1.95
       ],
       "created": "2026-12-15T20:35:22.144202+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 135,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 67,
       "n": 2,
@@ -5198,7 +5198,10 @@
       "momentum_score": 50,
       "probability_15": 50,
       "probability_30": 70,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 135,
+      "settled": "2026-12-15T22:05:35.963276+00:00",
+      "seg_avg": 34.0
     },
     "bb_1829672|BB_Q4_YAKIN_UST": {
       "key": "bb_1829672|BB_Q4_YAKIN_UST",
@@ -5257,7 +5260,7 @@
       ],
       "created": "2026-12-15T21:20:29.973705+00:00",
       "status": "pending",
-      "missing_runs": 1,
+      "missing_runs": 2,
       "last_total": 199,
       "sent": true,
       "result_sent": false,
