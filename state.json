@@ -4858,6 +4858,46 @@
       "final_total": 2,
       "settled": "2026-12-15T17:20:29.974680+00:00",
       "seg_avg": 1.0
+    },
+    "bb_1896873|BB_HT_DUSUK_UST": {
+      "key": "bb_1896873|BB_HT_DUSUK_UST",
+      "sport": "basketball",
+      "match_id": "bb_1896873",
+      "match": "Salon Vilpas - AEK",
+      "league": "Champions League Group C",
+      "strategy": "BB_HT_DUSUK_UST",
+      "pick": "Açık Sayı / Toplam ÜST",
+      "band": [
+        1.65,
+        1.95
+      ],
+      "created": "2026-12-15T18:20:27.686828+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 68,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 68,
+      "n": 2,
+      "ref": 34.0,
+      "signal_score": "31-37",
+      "last_score": "31-37",
+      "stats_summary": "",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "Açık Sayı / Toplam ÜST",
+      "recommended_pick": "Açık Sayı / Toplam ÜST",
+      "recommended_odds": null,
+      "recommendation_action": "RADAR",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 75,
+      "momentum_score": 50,
+      "probability_15": 50,
+      "probability_30": 70,
+      "ev_value": null
     }
   }
 }
