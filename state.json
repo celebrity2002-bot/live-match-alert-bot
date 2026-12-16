@@ -5331,6 +5331,46 @@
       "final_total": 230,
       "settled": "2026-12-16T04:05:23.319663+00:00",
       "seg_avg": 54.0
+    },
+    "bb_1832245|BB_HT_DUSUK_UST": {
+      "key": "bb_1832245|BB_HT_DUSUK_UST",
+      "sport": "basketball",
+      "match_id": "bb_1832245",
+      "match": "Falco KC Szombathely - Antwerp Giants",
+      "league": "Champions League Group C",
+      "strategy": "BB_HT_DUSUK_UST",
+      "pick": "Açık Sayı / Toplam ÜST",
+      "band": [
+        1.65,
+        1.95
+      ],
+      "created": "2026-12-16T17:50:30.832635+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 71,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 71,
+      "n": 2,
+      "ref": 35.5,
+      "signal_score": "39-32",
+      "last_score": "39-32",
+      "stats_summary": "",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "Açık Sayı / Toplam ÜST",
+      "recommended_pick": "Açık Sayı / Toplam ÜST",
+      "recommended_odds": null,
+      "recommendation_action": "RADAR",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 75,
+      "momentum_score": 50,
+      "probability_15": 50,
+      "probability_30": 70,
+      "ev_value": null
     }
   }
 }
