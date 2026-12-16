@@ -44,14 +44,19 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          BOT_MODE: ${{ vars.BOT_MODE || 'paper' }}
+          BOT_MODE: ${{ vars.BOT_MODE || 'live' }}
           BANKROLL_TL: ${{ vars.BANKROLL_TL || '2000' }}
           STAKE_PCT: ${{ vars.STAKE_PCT || '1' }}
+          MIN_TARGET_ODDS: ${{ vars.MIN_TARGET_ODDS || '1.65' }}
           ENABLE_FOOTBALL: ${{ vars.ENABLE_FOOTBALL || '1' }}
           ENABLE_BASKETBALL: ${{ vars.ENABLE_BASKETBALL || '1' }}
-          DISABLE_STRATEGIES: ${{ vars.DISABLE_STRATEGIES || 'FB_BERABERLIK_GEC, FB_GEC_GOL, FB_11_IY2, FB_00_60_70, BB_HT_YUKSEK_ALT' }}
+          DISABLE_STRATEGIES: ${{ vars.DISABLE_STRATEGIES || 'FB_BERABERLIK_GEC, FB_GEC_GOL, FB_11_IY2, FB_00_60_70, BB_HT_YUKSEK_ALT, BB_Q4_YAKIN_UST' }}
           MAX_LIVE_PER_MATCH: ${{ vars.MAX_LIVE_PER_MATCH || '1' }}
           SEND_RESULTS: ${{ vars.SEND_RESULTS || 'on' }}
+          ODDS_API_URL: ${{ secrets.ODDS_API_URL }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          ODDS_API_SPORT: ${{ vars.ODDS_API_SPORT || 'soccer' }}
+          ODDS_API_REGIONS: ${{ vars.ODDS_API_REGIONS || 'eu,uk' }}
         run: |
           if [ "${{ github.event.schedule }}" = "0 19 * * *" ] || [ "${{ github.event.inputs.command }}" = "summary" ]; then
             python sinyal_botu.py summary
@@ -73,7 +78,13 @@ jobs:
           if [ -f "state.json" ]; then
             git add state.json
           fi
+          if [ -f "momentum.json" ]; then
+            git add momentum.json
+          fi
+          if [ -f "signal_history.csv" ]; then
+            git add signal_history.csv
+          fi
           for f in debug_sample_*.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
-          git diff --cached --quiet || (git commit -m "state güncellendi" && git push origin main)
+          git diff --cached --quiet || (git commit -m "state ve oran kayitlari guncellendi" && git push origin main)
