@@ -5288,6 +5288,46 @@
       "final_total": 199,
       "settled": "2026-12-15T22:10:29.396391+00:00",
       "seg_avg": 53.0
+    },
+    "bb_1868635|BB_Q4_YAKIN_UST": {
+      "key": "bb_1868635|BB_Q4_YAKIN_UST",
+      "sport": "basketball",
+      "match_id": "bb_1868635",
+      "match": "Cleveland Cavaliers - San Antonio Spurs",
+      "league": "NBA Regular season",
+      "strategy": "BB_Q4_YAKIN_UST",
+      "pick": "Açık Sayı / Toplam ÜST",
+      "band": [
+        1.65,
+        2.05
+      ],
+      "created": "2026-12-16T03:10:31.647080+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 178,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 176,
+      "n": 1,
+      "ref": 58.666666666666664,
+      "signal_score": "89-89",
+      "last_score": "89-89",
+      "stats_summary": "",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "Açık Sayı / Toplam ÜST",
+      "recommended_pick": "Açık Sayı / Toplam ÜST",
+      "recommended_odds": null,
+      "recommendation_action": "RADAR",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 75,
+      "momentum_score": 50,
+      "probability_15": 50,
+      "probability_30": 70,
+      "ev_value": null
     }
   }
 }
