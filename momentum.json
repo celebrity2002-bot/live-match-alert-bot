@@ -30,5 +30,29 @@
     "momentum_score": 28,
     "momentum_label": "Düşük",
     "updated": "2026-12-17T20:25:25.279057+00:00"
+  },
+  "fb_1883619": {
+    "xg": 0.0,
+    "shots": 10,
+    "corners": 5,
+    "momentum_score": 54,
+    "momentum_label": "Orta",
+    "updated": "2026-12-17T20:30:53.152781+00:00"
+  },
+  "fb_1883609": {
+    "xg": 0.0,
+    "shots": 8,
+    "corners": 5,
+    "momentum_score": 40,
+    "momentum_label": "Orta",
+    "updated": "2026-12-17T20:30:54.785397+00:00"
+  },
+  "fb_1883697": {
+    "xg": 0.0,
+    "shots": 6,
+    "corners": 3,
+    "momentum_score": 37,
+    "momentum_label": "Orta",
+    "updated": "2026-12-17T20:30:56.792554+00:00"
   }
 }
