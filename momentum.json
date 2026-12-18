@@ -118,5 +118,13 @@
     "momentum_score": 77,
     "momentum_label": "Yüksek",
     "updated": "2026-12-17T21:15:32.160702+00:00"
+  },
+  "fb_1918647": {
+    "xg": 0.0,
+    "shots": 0,
+    "corners": 0,
+    "momentum_score": 0,
+    "momentum_label": "Düşük",
+    "updated": "2026-12-18T12:05:34.973782+00:00"
   }
 }
