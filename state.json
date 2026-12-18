@@ -6062,6 +6062,46 @@
       "final_total": 1,
       "settled": "2026-12-18T14:05:28.733587+00:00",
       "seg_avg": 0.0
+    },
+    "fb_1869828|FB_KG_VAR_ACIK_MAC": {
+      "key": "fb_1869828|FB_KG_VAR_ACIK_MAC",
+      "sport": "football",
+      "match_id": "fb_1869828",
+      "match": "Sunderland U18 - Derby County U18",
+      "league": "England Premier League U18",
+      "strategy": "FB_KG_VAR_ACIK_MAC",
+      "pick": "1.5+ Tek Gol Üst / KG",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-18T14:30:45.002698+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 1,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 1,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "0-1",
+      "last_score": "0-1",
+      "stats_summary": "Isabetli Sut 5/7 (4-1) | Korner 6",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "1.5 Üst",
+      "recommended_pick": "1.5 Üst",
+      "recommended_odds": null,
+      "recommendation_action": "RADAR",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 88,
+      "momentum_score": 55,
+      "probability_15": 48,
+      "probability_30": 72,
+      "ev_value": null
     }
   }
 }
