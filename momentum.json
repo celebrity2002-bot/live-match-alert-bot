@@ -126,5 +126,13 @@
     "momentum_score": 0,
     "momentum_label": "Düşük",
     "updated": "2026-12-18T12:40:58.027284+00:00"
+  },
+  "fb_1800693": {
+    "xg": 0.0,
+    "shots": 4,
+    "corners": 3,
+    "momentum_score": 29,
+    "momentum_label": "Düşük",
+    "updated": "2026-12-18T13:10:43.796753+00:00"
   }
 }
