@@ -6119,12 +6119,12 @@
         2.15
       ],
       "created": "2026-12-18T17:05:33.661509+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "lost",
+      "missing_runs": 3,
       "last_total": 2,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 2,
       "n": 1,
@@ -6144,7 +6144,10 @@
       "momentum_score": 45,
       "probability_15": 49,
       "probability_30": 74,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 2,
+      "settled": "2026-12-18T18:05:55.495276+00:00",
+      "seg_avg": 0.0
     },
     "bb_1884625|BB_HT_DUSUK_UST": {
       "key": "bb_1884625|BB_HT_DUSUK_UST",
