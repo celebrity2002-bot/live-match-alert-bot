@@ -8160,6 +8160,46 @@
       "probability_15": 62,
       "probability_30": 86,
       "ev_value": null
+    },
+    "fb_1790295|FB_IY1_00_BASKI": {
+      "key": "fb_1790295|FB_IY1_00_BASKI",
+      "sport": "football",
+      "match_id": "fb_1790295",
+      "match": "Fortuna Sittard - Sparta Rotterdam",
+      "league": "Netherlands Eredivisie",
+      "strategy": "FB_IY1_00_BASKI",
+      "pick": "0.5 Üst (Açık Çizgi)",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-19T18:15:32.754585+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 0,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 0,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "0-0",
+      "last_score": "0-0",
+      "stats_summary": "Isabetli Sut 3/4 (0-3) | Korner 4 | Sari Kart 1",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "0.5 Üst",
+      "recommended_pick": "0.5 Üst",
+      "recommended_odds": null,
+      "recommendation_action": "RADAR",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 73,
+      "momentum_score": 29,
+      "probability_15": 46,
+      "probability_30": 71,
+      "ev_value": null
     }
   }
 }
