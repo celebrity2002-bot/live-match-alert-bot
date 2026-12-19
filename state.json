@@ -1,5 +1,22 @@
 {
-  "signals": {},
-  "skipped_no_odds": [],
-  "bankroll": 2000.0
+ "signals": {},
+ "skipped_no_odds": [],
+ "bankroll": 2000.0,
+ "v6": {
+  "pending": {},
+  "last_feat": {},
+  "last_bucket": {},
+  "meta": {},
+  "stats": {
+   "band": {},
+   "minute": {},
+   "signal": {
+    "n": 0,
+    "g": 0
+   },
+   "signal_min": {},
+   "unknown": 0,
+   "void": 0
+  }
+ }
 }
