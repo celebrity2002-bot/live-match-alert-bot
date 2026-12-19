@@ -61,12 +61,17 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           ODDS_API_SPORT: ${{ vars.ODDS_API_SPORT || 'soccer,basketball' }}
           ODDS_API_REGIONS: ${{ vars.ODDS_API_REGIONS || 'eu,uk' }}
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_SCHEDULE: ${{ github.event.schedule }}
+          INPUT_COMMAND: ${{ github.event.inputs.command }}
         run: |
-          if [ "${{ github.event.schedule }}" = "0 19 * * *" ] || [ "${{ github.event.inputs.command }}" = "summary" ]; then
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$GITHUB_SCHEDULE" = "0 19 * * *" ]; then
             python sinyal_botu.py summary
-          elif [ "${{ github.event.inputs.command }}" = "test" ]; then
+          elif [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] && [ "$INPUT_COMMAND" = "summary" ]; then
+            python sinyal_botu.py summary
+          elif [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] && [ "$INPUT_COMMAND" = "test" ]; then
             python sinyal_botu.py test
-          elif [ "${{ github.event.inputs.command }}" = "detay_test" ]; then
+          elif [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] && [ "$INPUT_COMMAND" = "detay_test" ]; then
             python detay_test.py
           else
             python sinyal_botu.py run
@@ -76,19 +81,11 @@ jobs:
         run: |
           git config user.name "sinyal-botu"
           git config user.email "bot@users.noreply.github.com"
-          git stash || true
-          git pull --rebase origin main || true
-          git stash pop || true
-          if [ -f "state.json" ]; then
-            git add state.json
-          fi
-          if [ -f "momentum.json" ]; then
-            git add momentum.json
-          fi
-          if [ -f "signal_history.csv" ]; then
-            git add signal_history.csv
-          fi
-          for f in debug_sample_*.json; do
+          git pull --rebase --autostash origin main || true
+          for f in state.json momentum.json signal_history.csv debug_sample_*.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
-          git diff --cached --quiet || (git commit -m "state ve oran kayitlari guncellendi" && git push origin main)
+          if ! git diff --cached --quiet; then
+            git commit -m "state ve oran kayitlari guncellendi"
+            git push origin main || true
+          fi
