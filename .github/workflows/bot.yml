@@ -44,34 +44,36 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          BOT_MODE: ${{ vars.BOT_MODE || 'live' }}
-          RADAR_MODE: ${{ vars.RADAR_MODE || 'breakout_cards_tempo' }}
+          BOT_MODE: ${{ vars.BOT_MODE || 'shadow' }}
           BANKROLL_TL: ${{ vars.BANKROLL_TL || '2000' }}
           STAKE_PCT: ${{ vars.STAKE_PCT || '1' }}
+          MIN_STAKE_TL: ${{ vars.MIN_STAKE_TL || '0' }}
           MIN_TARGET_ODDS: ${{ vars.MIN_TARGET_ODDS || '1.70' }}
+          MIN_EV_PCT: ${{ vars.MIN_EV_PCT || '2' }}
+          MIN_SIGNAL_SCORE: ${{ vars.MIN_SIGNAL_SCORE || '70' }}
           ALLOW_FALLBACK_WITHOUT_LIVE_ODDS: ${{ vars.ALLOW_FALLBACK_WITHOUT_LIVE_ODDS || '0' }}
           REQUIRE_LIVE_ODDS_FOR_SIGNAL: ${{ vars.REQUIRE_LIVE_ODDS_FOR_SIGNAL || '1' }}
           ENABLE_SIDE_MARKET_TEST: ${{ vars.ENABLE_SIDE_MARKET_TEST || '1' }}
           ENABLE_FOOTBALL: ${{ vars.ENABLE_FOOTBALL || '1' }}
           ENABLE_BASKETBALL: ${{ vars.ENABLE_BASKETBALL || '1' }}
-          DISABLE_STRATEGIES: ${{ vars.DISABLE_STRATEGIES || 'FB_BERABERLIK_GEC, FB_GEC_GOL, FB_11_IY2, FB_00_60_70, BB_HT_YUKSEK_ALT, BB_Q4_YAKIN_UST' }}
-          MAX_LIVE_PER_MATCH: ${{ vars.MAX_LIVE_PER_MATCH || '1' }}
+          DISABLE_STRATEGIES: ${{ vars.DISABLE_STRATEGIES || '' }}
           SEND_RESULTS: ${{ vars.SEND_RESULTS || 'on' }}
+          LIVE_ODDS_URL: ${{ secrets.LIVE_ODDS_URL }}
           ODDS_API_URL: ${{ secrets.ODDS_API_URL }}
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-          ODDS_API_SPORT: ${{ vars.ODDS_API_SPORT || 'soccer,basketball' }}
           ODDS_API_REGIONS: ${{ vars.ODDS_API_REGIONS || 'eu,uk' }}
-          GITHUB_EVENT_NAME: ${{ github.event_name }}
-          GITHUB_SCHEDULE: ${{ github.event.schedule }}
-          INPUT_COMMAND: ${{ github.event.inputs.command }}
+          ODDS_BOOKMAKER: ${{ vars.ODDS_BOOKMAKER || '' }}
         run: |
-          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$GITHUB_SCHEDULE" = "0 19 * * *" ]; then
+          EVENT="${{ github.event_name }}"
+          SCHED="${{ github.event.schedule }}"
+          CMD="${{ github.event.inputs.command }}"
+          if [ "$EVENT" = "schedule" ] && [ "$SCHED" = "0 19 * * *" ]; then
             python sinyal_botu.py summary
-          elif [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] && [ "$INPUT_COMMAND" = "summary" ]; then
+          elif [ "$EVENT" = "workflow_dispatch" ] && [ "$CMD" = "summary" ]; then
             python sinyal_botu.py summary
-          elif [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] && [ "$INPUT_COMMAND" = "test" ]; then
+          elif [ "$EVENT" = "workflow_dispatch" ] && [ "$CMD" = "test" ]; then
             python sinyal_botu.py test
-          elif [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] && [ "$INPUT_COMMAND" = "detay_test" ]; then
+          elif [ "$EVENT" = "workflow_dispatch" ] && [ "$CMD" = "detay_test" ]; then
             python detay_test.py
           else
             python sinyal_botu.py run
@@ -81,11 +83,14 @@ jobs:
         run: |
           git config user.name "sinyal-botu"
           git config user.email "bot@users.noreply.github.com"
-          git pull --rebase --autostash origin main || true
-          for f in state.json momentum.json signal_history.csv debug_sample_*.json; do
+          for f in state.json momentum.json signal_history_v2.csv debug_sample_*.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           if ! git diff --cached --quiet; then
             git commit -m "state ve oran kayitlari guncellendi"
-            git push origin main || true
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push origin main && break
+              git rebase --abort 2>/dev/null || true
+              sleep 3
+            done
           fi
