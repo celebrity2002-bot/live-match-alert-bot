@@ -310,5 +310,37 @@
     "momentum_score": 54,
     "momentum_label": "Orta",
     "updated": "2026-12-19T12:20:37.909311+00:00"
+  },
+  "fb_1813435": {
+    "xg": 0.0,
+    "shots": 7,
+    "corners": 2,
+    "momentum_score": 34,
+    "momentum_label": "Orta",
+    "updated": "2026-12-19T12:30:46.936627+00:00"
+  },
+  "fb_1869825": {
+    "xg": 0.0,
+    "shots": 9,
+    "corners": 1,
+    "momentum_score": 48,
+    "momentum_label": "Orta",
+    "updated": "2026-12-19T12:30:48.911837+00:00"
+  },
+  "fb_1869826": {
+    "xg": 0.0,
+    "shots": 6,
+    "corners": 2,
+    "momentum_score": 31,
+    "momentum_label": "Orta",
+    "updated": "2026-12-19T12:30:50.103003+00:00"
+  },
+  "fb_1869824": {
+    "xg": 0.0,
+    "shots": 8,
+    "corners": 3,
+    "momentum_score": 46,
+    "momentum_label": "Orta",
+    "updated": "2026-12-19T12:30:51.327226+00:00"
   }
 }
