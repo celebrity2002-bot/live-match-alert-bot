@@ -8183,12 +8183,12 @@
         2.15
       ],
       "created": "2026-12-19T18:15:32.754585+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 3,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 0,
       "n": 1,
@@ -8208,7 +8208,10 @@
       "momentum_score": 29,
       "probability_15": 46,
       "probability_30": 71,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 3,
+      "settled": "2026-12-19T19:50:35.260808+00:00",
+      "seg_avg": 3.0
     },
     "fb_1785459|FB_KG_VAR_ACIK_MAC": {
       "key": "fb_1785459|FB_KG_VAR_ACIK_MAC",
@@ -8295,6 +8298,46 @@
       "final_total": 3,
       "settled": "2026-12-19T19:35:29.320392+00:00",
       "seg_avg": 2.0
+    },
+    "bb_1854390|BB_HT_DUSUK_UST": {
+      "key": "bb_1854390|BB_HT_DUSUK_UST",
+      "sport": "basketball",
+      "match_id": "bb_1854390",
+      "match": "APU Udine - BC Roma",
+      "league": "Italy Lega Basket Serie A",
+      "strategy": "BB_HT_DUSUK_UST",
+      "pick": "Açık Sayı / Toplam ÜST",
+      "band": [
+        1.65,
+        1.95
+      ],
+      "created": "2026-12-19T19:50:33.149145+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 74,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 74,
+      "n": 2,
+      "ref": 37.0,
+      "signal_score": "43-31",
+      "last_score": "43-31",
+      "stats_summary": "",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "Açık Sayı / Toplam ÜST",
+      "recommended_pick": "Açık Sayı / Toplam ÜST",
+      "recommended_odds": null,
+      "recommendation_action": "RADAR",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 75,
+      "momentum_score": 50,
+      "probability_15": 50,
+      "probability_30": 70,
+      "ev_value": null
     }
   }
 }
