@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Canlı Sinyal Botu v4.6.0 - 2/4/5 Seçili Pazar Disiplini, Sıfır Oransız Bildirim,
-1.70+ Hedef Bant, Kart/Korner Yan Test Etiketi & Neon PNG Kart
+Canlı Sinyal Botu v4.7.0 - Futbol (2/4/5) + Basketbol (2/3) Pazar Disiplini,
+Sıfır Oransız Bildirim, 1.70+ Hedef Bant, Yan Test Etiketi & Neon PNG Kart
 """
 import csv
 import io
@@ -74,21 +74,16 @@ REQUIRE_LIVE_ODDS_FOR_SIGNAL = os.getenv("REQUIRE_LIVE_ODDS_FOR_SIGNAL", "1") ==
 ENABLE_SIDE_MARKET_TEST = os.getenv("ENABLE_SIDE_MARKET_TEST", "1") == "1"
 MIN_TARGET_ODDS = env_num("MIN_TARGET_ODDS", 1.70, float)
 MIN_EV_PCT = env_num("MIN_EV_PCT", 2.0, float)
-SURPRISE_MIN_ODDS = env_num("SURPRISE_MIN_ODDS", 2.00, float)
-SURPRISE_MAX_ODDS = env_num("SURPRISE_MAX_ODDS", 2.80, float)
 MIN_TOTAL_XG = env_num("MIN_TOTAL_XG", 0.50, float)
 
 MIN_OPEN_MATCH_XG = env_num("MIN_OPEN_MATCH_XG", 0.85, float)
 MIN_OPEN_MATCH_ACTIVITY = env_num("MIN_OPEN_MATCH_ACTIVITY", 9, int)
 MAX_GOAL_DIFF_FOR_MOMENTUM = env_num("MAX_GOAL_DIFF_FOR_MOMENTUM", 2, int)
-MIN_IY1_00_XG = env_num("MIN_IY1_00_XG", 0.48, float)
 MIN_IY1_00_SOT = env_num("MIN_IY1_00_SOT", 2, int)
 MIN_IY1_00_ACTIVITY = env_num("MIN_IY1_00_ACTIVITY", 8, int)
 MIN_KG_ACTIVITY = env_num("MIN_KG_ACTIVITY", 7, int)
-MIN_KG_TRAILING_SHOTS = env_num("MIN_KG_TRAILING_SHOTS", 3, int)
-MIN_KG_TRAILING_SOT = env_num("MIN_KG_TRAILING_SOT", 2, int)
 
-# 1 (MS/DNB/Handikap), 3 (İY/MS), 6 (Oyuncu) kapalı; BB_Q4_YAKIN_UST kapalı
+# Futbol: 1/3/6 kapalı; Basketbol: Moneyline/Handikap/Seri/Oyuncu/Q4_YAKIN_UST kapalı
 DEFAULT_DISABLED = {
     "FB_COK_GOLLU_ERKEN",
     "FB_SURPRIZ_200_PLUS",
@@ -146,6 +141,7 @@ ALLOWED_BASKETBALL_KEYWORDS = {
 BB_Q1_LOW = env_num("BB_Q1_LOW", 40, int)
 BB_Q2_MAX_POINTS = env_num("BB_Q2_MAX_POINTS", 18, int)
 BB_HT_LOW = env_num("BB_HT_LOW", 78, int)
+BB_Q3_MIN_TOTAL = env_num("BB_Q3_MIN_TOTAL", 112, int)
 
 FB_IY1_00_MIN = env_num("FB_IY1_00_MIN", 18, int)
 FB_IY1_00_MAX = env_num("FB_IY1_00_MAX", 29, int)
@@ -324,7 +320,7 @@ def _extract_entry_odds(entry):
 
 def _priority_lines_for_signal(p, sd):
     if p.get("sport") != "football":
-        return [sd.get("pick", "Açık Çeyrek / Toplam Üst")]
+        return [sd.get("pick", "Açık Çeyrek / Toplam Üst"), "Takım Sayı Üst"]
     if sd.get("id") == "FB_KART_GERILIM_KIRILMA":
         return ["Kart Üst (4.5/5.5)", "Takım Gol Üst"]
     if sd.get("id") == "FB_KORNER_TEST":
@@ -683,20 +679,37 @@ def parse_basketball(league, ev):
     return {"sport": "basketball", "eid": str(ev.get("Eid")), "match_id": f"bb_{ev.get('Eid')}", "match": f"{team_name(ev, 'T1')} - {team_name(ev, 'T2')}", "league": league, "eps": eps, "period": period, "ht": eps == "HT", "home": h, "away": a, "total": h + a, "diff": abs(h - a), "q": qs, "final": eps in FINAL_CODES}
 
 
-@strat("BB_HT_DUSUK_UST", "basketball", "5_ZAMAN", "Basketbol Devre Üst",
-       "OYNA: İY/TOPLAM ÜST", "Açık Sayı Üst", (MIN_TARGET_ODDS, 2.10))
+@strat("BB_HT_DUSUK_UST", "basketball", "3_BB_PERIYOT", "Basketbol Yarı/Toplam Üst",
+       "OYNA: YARI/TOPLAM ÜST", "Açık Sayı Üst", (MIN_TARGET_ODDS, 2.10))
 def bb_ht(p):
     if p["ht"] and 0 < p["total"] <= BB_HT_LOW:
         return {"direction": "over", "base": p["total"], "n": 2, "ref": p["total"] / 2.0, "detail": f"HT | {p['total']} sayı"}
     return None
 
 
-@strat("BB_Q1_DUSUK_UST", "basketball", "5_ZAMAN", "Basketbol Q1 Kırılım",
+@strat("BB_Q1_DUSUK_UST", "basketball", "3_BB_PERIYOT", "Basketbol Q1 Kırılım",
        "OYNA: ÇEYREK/TOPLAM ÜST", "Açık Sayı Üst", (MIN_TARGET_ODDS, 2.10))
 def bb_q1(p):
     q1 = p["q"][0]
     if p["period"] == 2 and q1 is not None and q1 <= BB_Q1_LOW and 0 <= p["total"] - q1 <= BB_Q2_MAX_POINTS:
         return {"direction": "over", "base": q1, "n": 3, "ref": float(q1), "detail": f"Q2 | Q1: {q1}"}
+    return None
+
+
+@strat("BB_Q2_PERIYOT_UST", "basketball", "3_BB_PERIYOT", "Basketbol Q2/Yarı Tempo",
+       "OYNA: YARI ALT/ÜST", "Açık Sayı Üst", (MIN_TARGET_ODDS, 2.10))
+def bb_q2_period(p):
+    q1, q2 = p["q"][0], p["q"][1]
+    if p["period"] == 3 and q1 is not None and q2 is not None and (q1 + q2) <= BB_HT_LOW:
+        return {"direction": "over", "base": p["total"], "n": 2, "ref": p["total"] / 2.0, "detail": f"Q3 Başlangıç | İY: {q1 + q2} sayı"}
+    return None
+
+
+@strat("BB_TAKIM_TEMPO_UST", "basketball", "2_BB_SAYI", "Basketbol Takım/Toplam Sayı",
+       "OYNA: TAKIM/TOPLAM ÜST", "Takım Sayı Üst", (MIN_TARGET_ODDS, 2.15))
+def bb_team_tempo(p):
+    if p["period"] == 3 and p["total"] >= BB_Q3_MIN_TOTAL and p["diff"] <= 8:
+        return {"direction": "over", "base": p["total"], "n": 2, "ref": p["total"] / 2.0, "detail": f"Q3 | Skor {p['home']}-{p['away']} (fark {p['diff']})"}
     return None
 
 
@@ -713,7 +726,7 @@ def build_card_png(p, sd, res, dec, stat_line=None):
         img = Image.new("RGB", (w, h), (7, 11, 10))
         draw = ImageDraw.Draw(img)
         draw.rounded_rectangle((24, 24, w - 24, h - 24), 40, fill=(14, 21, 18), outline=accent, width=6)
-        draw.text((70, 90), "CANLI MAC TAKIP BOTU V4.6", fill=accent, font=_load_font(28, True))
+        draw.text((70, 90), "CANLI MAC TAKIP BOTU V4.7", fill=accent, font=_load_font(28, True))
         draw.text((70, 180), p["match"][:42], fill=(244, 248, 246), font=_load_font(40, True))
         draw.text((70, 260), res["detail"][:60], fill=(166, 180, 173), font=_load_font(28, True))
         draw.text((70, 380), f"{sd['title']} -> {dec['pick_line']}", fill=(244, 248, 246), font=_load_font(34, True))
@@ -730,10 +743,11 @@ def build_card_png(p, sd, res, dec, stat_line=None):
 
 
 def dispatch_telegram(p, sd, res, dec, stat_line=None):
+    icon = "⚽" if p["sport"] == "football" else "🏀"
     odds_txt = f"{dec['odds']:.2f}" if dec.get("odds") else f"{MIN_TARGET_ODDS:.2f}+"
     msg = (
         f"🚨 {sd['title']}\n"
-        f"⚽ {p['match']} ({p.get('league','')})\n"
+        f"{icon} {p['match']} ({p.get('league','')})\n"
         f"⏱ {res['detail']}\n"
         f"🎯 OYNA: {dec['pick_line']} @ {odds_txt}\n"
         f"💰 Tutar: {stake_tl()} TL | Kapalıysa veya <{MIN_TARGET_ODDS:.2f} ise PAS"
@@ -789,7 +803,8 @@ def settle(rec, final_total, state):
     record_history(rec)
     if SEND_RESULTS != "off" and not rec.get("result_sent") and (MODE != "live" or rec.get("sent")):
         tag = "✅✅ TUTTU ✅✅" if ok else "❌❌ TUTMADI ❌❌"
-        if send_telegram(f"{tag}\n⚽ {rec['match']}\n🏷 {rec['strategy']} ({rec.get('market_group','')})\n📊 {rec.get('signal_score','-')} ➜ {rec.get('last_score','-')}"):
+        icon = "⚽" if rec["sport"] == "football" else "🏀"
+        if send_telegram(f"{tag}\n{icon} {rec['match']}\n🏷 {rec['strategy']} ({rec.get('market_group','')})\n📊 {rec.get('signal_score','-')} ➜ {rec.get('last_score','-')}"):
             rec["result_sent"] = True
 
 
@@ -858,7 +873,7 @@ def process_sport(state, sport, momentum_store):
 
 
 def summary(state):
-    lines = [f"GÜNLÜK ÖZET (v4.6.0 | {MODE.upper()} | Min {MIN_TARGET_ODDS:.2f})", ""]
+    lines = [f"GÜNLÜK ÖZET (v4.7.0 | {MODE.upper()} | Min {MIN_TARGET_ODDS:.2f})", ""]
     by = {}
     for rec in state.get("signals", {}).values():
         by.setdefault(rec["strategy"], []).append(rec)
@@ -883,7 +898,7 @@ def main():
     if cmd == "summary":
         summary(state)
     elif cmd == "test":
-        send_telegram("🤖 v4.6.0 aktif: 2/4/5 pazar disiplini, sıfır oransız bildirim ve 1.70+ bant devrede.")
+        send_telegram("🤖 v4.7.0 aktif: Futbol (2/4/5) + Basketbol (2/3) pazar disiplini ve 1.70+ bant devrede.")
     else:
         for sport, enabled in (("basketball", ENABLE_BASKETBALL), ("football", ENABLE_FOOTBALL)):
             if enabled or any(r["sport"] == sport and r["status"] == "pending" for r in state["signals"].values()):
