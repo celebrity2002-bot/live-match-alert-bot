@@ -445,7 +445,7 @@
     "corners": 0,
     "momentum_score": 0,
     "momentum_label": "Düşük",
-    "updated": "2026-12-19T15:30:51.517004+00:00"
+    "updated": "2026-12-19T15:35:30.220079+00:00"
   },
   "fb_1837623": {
     "xg": 0.0,
@@ -453,6 +453,30 @@
     "corners": 0,
     "momentum_score": 0,
     "momentum_label": "Düşük",
-    "updated": "2026-12-19T15:30:51.320820+00:00"
+    "updated": "2026-12-19T15:35:30.036707+00:00"
+  },
+  "fb_1812776": {
+    "xg": 0.0,
+    "shots": 8,
+    "corners": 2,
+    "momentum_score": 37,
+    "momentum_label": "Orta",
+    "updated": "2026-12-19T15:35:28.936189+00:00"
+  },
+  "fb_1837632": {
+    "xg": 0.0,
+    "shots": 0,
+    "corners": 0,
+    "momentum_score": 0,
+    "momentum_label": "Düşük",
+    "updated": "2026-12-19T15:35:29.891517+00:00"
+  },
+  "fb_1810489": {
+    "xg": 0.0,
+    "shots": 7,
+    "corners": 2,
+    "momentum_score": 34,
+    "momentum_label": "Orta",
+    "updated": "2026-12-19T15:35:30.330931+00:00"
   }
 }
