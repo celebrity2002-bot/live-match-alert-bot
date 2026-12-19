@@ -6861,6 +6861,46 @@
       "probability_15": 54,
       "probability_30": 79,
       "ev_value": null
+    },
+    "fb_1869818|FB_KG_VAR_ACIK_MAC": {
+      "key": "fb_1869818|FB_KG_VAR_ACIK_MAC",
+      "sport": "football",
+      "match_id": "fb_1869818",
+      "match": "Tottenham Hotspur U18 - Chelsea U18",
+      "league": "England Premier League U18",
+      "strategy": "FB_KG_VAR_ACIK_MAC",
+      "pick": "1.5+ Tek Gol Üst / KG",
+      "band": [
+        1.65,
+        2.15
+      ],
+      "created": "2026-12-19T12:20:37.909421+00:00",
+      "status": "pending",
+      "missing_runs": 0,
+      "last_total": 1,
+      "sent": true,
+      "result_sent": false,
+      "history_logged": false,
+      "direction": "over",
+      "base": 1,
+      "n": 1,
+      "ref": 0.0,
+      "signal_score": "1-0",
+      "last_score": "1-0",
+      "stats_summary": "Isabetli Sut 4/11 (2-2) | Korner 3 | Sari Kart 2",
+      "stake_tl": 50,
+      "has_live_odds": false,
+      "actual_odds": null,
+      "actual_line": "1.5 Üst",
+      "recommended_pick": "1.5 Üst",
+      "recommended_odds": null,
+      "recommendation_action": "RADAR",
+      "odds_source": "no_odds_ref",
+      "confidence_score": 85,
+      "momentum_score": 54,
+      "probability_15": 47,
+      "probability_30": 72,
+      "ev_value": null
     }
   }
 }
