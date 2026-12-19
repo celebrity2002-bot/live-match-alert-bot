@@ -6936,12 +6936,12 @@
         2.15
       ],
       "created": "2026-12-19T12:30:46.936765+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 7,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 3,
       "n": 1,
@@ -6961,7 +6961,10 @@
       "momentum_score": 34,
       "probability_15": 54,
       "probability_30": 78,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 7,
+      "settled": "2026-12-19T14:04:02.281468+00:00",
+      "seg_avg": 4.0
     },
     "fb_1869825|FB_ACIK_MAC_DEVAM_GOL": {
       "key": "fb_1869825|FB_ACIK_MAC_DEVAM_GOL",
@@ -6976,12 +6979,12 @@
         2.15
       ],
       "created": "2026-12-19T12:30:48.911967+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 9,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 2,
       "n": 1,
@@ -7001,7 +7004,10 @@
       "momentum_score": 48,
       "probability_15": 64,
       "probability_30": 87,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 9,
+      "settled": "2026-12-19T14:04:02.736470+00:00",
+      "seg_avg": 7.0
     },
     "fb_1869826|FB_IY1_00_BASKI": {
       "key": "fb_1869826|FB_IY1_00_BASKI",
@@ -7059,12 +7065,12 @@
         2.15
       ],
       "created": "2026-12-19T12:30:51.327360+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 6,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 2,
       "n": 1,
@@ -7084,7 +7090,10 @@
       "momentum_score": 46,
       "probability_15": 64,
       "probability_30": 87,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 6,
+      "settled": "2026-12-19T14:04:03.127034+00:00",
+      "seg_avg": 4.0
     },
     "fb_1813438|FB_ACIK_MAC_DEVAM_GOL": {
       "key": "fb_1813438|FB_ACIK_MAC_DEVAM_GOL",
@@ -7099,12 +7108,12 @@
         2.15
       ],
       "created": "2026-12-19T12:40:31.875253+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "lost",
+      "missing_runs": 3,
       "last_total": 2,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 2,
       "n": 1,
@@ -7124,7 +7133,10 @@
       "momentum_score": 60,
       "probability_15": 64,
       "probability_30": 87,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 2,
+      "settled": "2026-12-19T14:04:03.551718+00:00",
+      "seg_avg": 0.0
     },
     "fb_1813437|FB_ACIK_MAC_DEVAM_GOL": {
       "key": "fb_1813437|FB_ACIK_MAC_DEVAM_GOL",
@@ -7139,12 +7151,12 @@
         2.15
       ],
       "created": "2026-12-19T13:05:28.121011+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 5,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 2,
       "n": 1,
@@ -7164,7 +7176,10 @@
       "momentum_score": 69,
       "probability_15": 64,
       "probability_30": 87,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 5,
+      "settled": "2026-12-19T14:04:03.996851+00:00",
+      "seg_avg": 3.0
     },
     "fb_1793725|FB_ACIK_MAC_DEVAM_GOL": {
       "key": "fb_1793725|FB_ACIK_MAC_DEVAM_GOL",
@@ -7220,7 +7235,7 @@
       ],
       "created": "2026-12-19T13:25:30.742062+00:00",
       "status": "pending",
-      "missing_runs": 1,
+      "missing_runs": 2,
       "last_total": 2,
       "sent": true,
       "result_sent": false,
