@@ -6635,12 +6635,12 @@
         2.15
       ],
       "created": "2026-12-19T11:25:48.555410+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "lost",
+      "missing_runs": 3,
       "last_total": 0,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 0,
       "n": 1,
@@ -6660,7 +6660,10 @@
       "momentum_score": 24,
       "probability_15": 42,
       "probability_30": 66,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 0,
+      "settled": "2026-12-19T13:10:39.431779+00:00",
+      "seg_avg": 0.0
     },
     "fb_1869820|FB_ACIK_MAC_DEVAM_GOL": {
       "key": "fb_1869820|FB_ACIK_MAC_DEVAM_GOL",
@@ -6675,12 +6678,12 @@
         2.15
       ],
       "created": "2026-12-19T11:25:50.816953+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 5,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 2,
       "n": 1,
@@ -6700,7 +6703,10 @@
       "momentum_score": 49,
       "probability_15": 64,
       "probability_30": 87,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 5,
+      "settled": "2026-12-19T13:10:39.915738+00:00",
+      "seg_avg": 3.0
     },
     "fb_1869819|FB_ACIK_MAC_DEVAM_GOL": {
       "key": "fb_1869819|FB_ACIK_MAC_DEVAM_GOL",
@@ -6758,12 +6764,12 @@
         2.15
       ],
       "created": "2026-12-19T11:35:29.994183+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 3,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 2,
       "n": 1,
@@ -6783,7 +6789,10 @@
       "momentum_score": 60,
       "probability_15": 64,
       "probability_30": 87,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 3,
+      "settled": "2026-12-19T13:10:40.378714+00:00",
+      "seg_avg": 1.0
     },
     "fb_1869830|FB_ACIK_MAC_DEVAM_GOL": {
       "key": "fb_1869830|FB_ACIK_MAC_DEVAM_GOL",
@@ -6881,12 +6890,12 @@
         2.15
       ],
       "created": "2026-12-19T12:20:37.909421+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 3,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 1,
       "n": 1,
@@ -6906,7 +6915,10 @@
       "momentum_score": 54,
       "probability_15": 47,
       "probability_30": 72,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 3,
+      "settled": "2026-12-19T13:10:40.829807+00:00",
+      "seg_avg": 2.0
     },
     "fb_1813435|FB_ACIK_MAC_DEVAM_GOL": {
       "key": "fb_1813435|FB_ACIK_MAC_DEVAM_GOL",
@@ -6923,7 +6935,7 @@
       "created": "2026-12-19T12:30:46.936765+00:00",
       "status": "pending",
       "missing_runs": 0,
-      "last_total": 3,
+      "last_total": 4,
       "sent": true,
       "result_sent": false,
       "history_logged": false,
@@ -6932,7 +6944,7 @@
       "n": 1,
       "ref": 0.0,
       "signal_score": "1-2",
-      "last_score": "1-2",
+      "last_score": "1-3",
       "stats_summary": "Isabetli Sut 4/7 (1-3) | Korner 2",
       "stake_tl": 50,
       "has_live_odds": false,
