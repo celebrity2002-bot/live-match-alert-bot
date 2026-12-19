@@ -45,9 +45,10 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BOT_MODE: ${{ vars.BOT_MODE || 'live' }}
+          RADAR_MODE: ${{ vars.RADAR_MODE || 'breakout_cards_tempo' }}
           BANKROLL_TL: ${{ vars.BANKROLL_TL || '2000' }}
           STAKE_PCT: ${{ vars.STAKE_PCT || '1' }}
-          MIN_TARGET_ODDS: ${{ vars.MIN_TARGET_ODDS || '1.65' }}
+          MIN_TARGET_ODDS: ${{ vars.MIN_TARGET_ODDS || '1.70' }}
           ENABLE_FOOTBALL: ${{ vars.ENABLE_FOOTBALL || '1' }}
           ENABLE_BASKETBALL: ${{ vars.ENABLE_BASKETBALL || '1' }}
           DISABLE_STRATEGIES: ${{ vars.DISABLE_STRATEGIES || 'FB_BERABERLIK_GEC, FB_GEC_GOL, FB_11_IY2, FB_00_60_70, BB_HT_YUKSEK_ALT, BB_Q4_YAKIN_UST' }}
@@ -55,7 +56,7 @@ jobs:
           SEND_RESULTS: ${{ vars.SEND_RESULTS || 'on' }}
           ODDS_API_URL: ${{ secrets.ODDS_API_URL }}
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-          ODDS_API_SPORT: ${{ vars.ODDS_API_SPORT || 'soccer' }}
+          ODDS_API_SPORT: ${{ vars.ODDS_API_SPORT || 'soccer,basketball' }}
           ODDS_API_REGIONS: ${{ vars.ODDS_API_REGIONS || 'eu,uk' }}
         run: |
           if [ "${{ github.event.schedule }}" = "0 19 * * *" ] || [ "${{ github.event.inputs.command }}" = "summary" ]; then
