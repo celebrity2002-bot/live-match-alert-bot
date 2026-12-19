@@ -534,5 +534,13 @@
     "momentum_score": 40,
     "momentum_label": "Orta",
     "updated": "2026-12-19T17:10:37.632959+00:00"
+  },
+  "fb_1798189": {
+    "xg": 0.0,
+    "shots": 5,
+    "corners": 3,
+    "momentum_score": 35,
+    "momentum_label": "Orta",
+    "updated": "2026-12-19T17:40:33.711272+00:00"
   }
 }
