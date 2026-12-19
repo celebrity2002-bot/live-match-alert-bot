@@ -45,24 +45,20 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BOT_MODE: ${{ vars.BOT_MODE || 'shadow' }}
-          BANKROLL_TL: ${{ vars.BANKROLL_TL || '2000' }}
-          STAKE_PCT: ${{ vars.STAKE_PCT || '1' }}
-          MIN_STAKE_TL: ${{ vars.MIN_STAKE_TL || '0' }}
-          MIN_TARGET_ODDS: ${{ vars.MIN_TARGET_ODDS || '1.70' }}
-          MIN_EV_PCT: ${{ vars.MIN_EV_PCT || '2' }}
-          MIN_SIGNAL_SCORE: ${{ vars.MIN_SIGNAL_SCORE || '70' }}
-          ALLOW_FALLBACK_WITHOUT_LIVE_ODDS: ${{ vars.ALLOW_FALLBACK_WITHOUT_LIVE_ODDS || '0' }}
-          REQUIRE_LIVE_ODDS_FOR_SIGNAL: ${{ vars.REQUIRE_LIVE_ODDS_FOR_SIGNAL || '1' }}
-          ENABLE_SIDE_MARKET_TEST: ${{ vars.ENABLE_SIDE_MARKET_TEST || '1' }}
-          ENABLE_FOOTBALL: ${{ vars.ENABLE_FOOTBALL || '1' }}
-          ENABLE_BASKETBALL: ${{ vars.ENABLE_BASKETBALL || '1' }}
-          DISABLE_STRATEGIES: ${{ vars.DISABLE_STRATEGIES || '' }}
+          WINDOW_MIN: ${{ vars.WINDOW_MIN || '15' }}
+          OBS_TOLERANCE_MIN: ${{ vars.OBS_TOLERANCE_MIN || '3' }}
+          SAMPLE_MIN: ${{ vars.SAMPLE_MIN || '10' }}
+          SAMPLE_MAX: ${{ vars.SAMPLE_MAX || '70' }}
+          SIGNAL_MIN_SCORE: ${{ vars.SIGNAL_MIN_SCORE || '65' }}
+          MAX_GOAL_DIFF: ${{ vars.MAX_GOAL_DIFF || '2' }}
+          SIGNAL_GAP_MIN: ${{ vars.SIGNAL_GAP_MIN || '20' }}
+          MAX_SIGNALS_PER_MATCH: ${{ vars.MAX_SIGNALS_PER_MATCH || '3' }}
+          MAX_SIGNALS_PER_RUN: ${{ vars.MAX_SIGNALS_PER_RUN || '3' }}
+          MAX_STATS_PER_RUN: ${{ vars.MAX_STATS_PER_RUN || '30' }}
+          MISSING_MIN: ${{ vars.MISSING_MIN || '25' }}
           SEND_RESULTS: ${{ vars.SEND_RESULTS || 'on' }}
-          LIVE_ODDS_URL: ${{ secrets.LIVE_ODDS_URL }}
-          ODDS_API_URL: ${{ secrets.ODDS_API_URL }}
-          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-          ODDS_API_REGIONS: ${{ vars.ODDS_API_REGIONS || 'eu,uk' }}
-          ODDS_BOOKMAKER: ${{ vars.ODDS_BOOKMAKER || '' }}
+          ALLOWED_FOOTBALL_KEYWORDS: ${{ vars.ALLOWED_FOOTBALL_KEYWORDS || '' }}
+          BLOCKED_FOOTBALL_KEYWORDS: ${{ vars.BLOCKED_FOOTBALL_KEYWORDS || '' }}
         run: |
           EVENT="${{ github.event_name }}"
           SCHED="${{ github.event.schedule }}"
@@ -87,10 +83,18 @@ jobs:
             if [ -f "$f" ]; then git add "$f"; fi
           done
           if ! git diff --cached --quiet; then
-            git commit -m "state ve oran kayitlari guncellendi"
+            git commit -m "v6 state ve log guncellendi"
+            pushed=0
             for i in 1 2 3; do
-              git pull --rebase -X theirs origin main && git push origin main && break
-              git rebase --abort 2>/dev/null || true
+              if git push origin HEAD:main; then
+                pushed=1
+                break
+              fi
+              git fetch origin main && git rebase origin/main || { git rebase --abort 2>/dev/null || true; break; }
               sleep 3
             done
+            if [ "$pushed" -eq 0 ]; then
+              echo "Push basarisiz oldu"
+              exit 1
+            fi
           fi
