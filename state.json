@@ -8141,7 +8141,7 @@
       ],
       "created": "2026-12-19T18:05:29.837823+00:00",
       "status": "pending",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "last_total": 4,
       "sent": true,
       "result_sent": false,
@@ -8263,12 +8263,12 @@
         2.15
       ],
       "created": "2026-12-19T18:35:30.644298+00:00",
-      "status": "pending",
-      "missing_runs": 2,
+      "status": "won",
+      "missing_runs": 3,
       "last_total": 3,
       "sent": true,
-      "result_sent": false,
-      "history_logged": false,
+      "result_sent": true,
+      "history_logged": true,
       "direction": "over",
       "base": 1,
       "n": 1,
@@ -8288,7 +8288,10 @@
       "momentum_score": 71,
       "probability_15": 64,
       "probability_30": 87,
-      "ev_value": null
+      "ev_value": null,
+      "final_total": 3,
+      "settled": "2026-12-19T19:35:29.320392+00:00",
+      "seg_avg": 2.0
     }
   }
 }
