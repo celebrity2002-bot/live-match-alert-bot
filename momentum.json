@@ -350,5 +350,13 @@
     "momentum_score": 60,
     "momentum_label": "Orta",
     "updated": "2026-12-19T12:40:31.875175+00:00"
+  },
+  "fb_1813437": {
+    "xg": 0.0,
+    "shots": 10,
+    "corners": 10,
+    "momentum_score": 69,
+    "momentum_label": "Yüksek",
+    "updated": "2026-12-19T13:05:28.120819+00:00"
   }
 }
