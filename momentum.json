@@ -445,7 +445,7 @@
     "corners": 0,
     "momentum_score": 0,
     "momentum_label": "Düşük",
-    "updated": "2026-12-19T15:40:54.428362+00:00"
+    "updated": "2026-12-19T15:45:37.099599+00:00"
   },
   "fb_1837623": {
     "xg": 0.0,
@@ -453,7 +453,7 @@
     "corners": 0,
     "momentum_score": 0,
     "momentum_label": "Düşük",
-    "updated": "2026-12-19T15:40:54.226176+00:00"
+    "updated": "2026-12-19T15:45:36.910601+00:00"
   },
   "fb_1812776": {
     "xg": 0.0,
@@ -469,7 +469,7 @@
     "corners": 0,
     "momentum_score": 0,
     "momentum_label": "Düşük",
-    "updated": "2026-12-19T15:40:54.021879+00:00"
+    "updated": "2026-12-19T15:45:36.781186+00:00"
   },
   "fb_1810489": {
     "xg": 0.0,
@@ -478,5 +478,13 @@
     "momentum_score": 34,
     "momentum_label": "Orta",
     "updated": "2026-12-19T15:35:30.330931+00:00"
+  },
+  "fb_1812781": {
+    "xg": 0.0,
+    "shots": 11,
+    "corners": 7,
+    "momentum_score": 63,
+    "momentum_label": "Yüksek",
+    "updated": "2026-12-19T15:45:35.702006+00:00"
   }
 }
