@@ -4,58 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1785461|5": {
-    "id": "fb_1785461|5",
-    "mid": "fb_1785461",
-    "match": "Atalanta - Napoli",
-    "league": "Italy Serie A",
-    "minute0": 51,
-    "total0": 3,
-    "home0": 1,
-    "away0": 2,
-    "pressure": 63,
-    "band": "50-64",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 51,
-     "updated_at": "2026-12-20T20:35:28.892901+00:00",
-     "xg": 1.84,
-     "sot": 6,
-     "shots": 11,
-     "corners": 3,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T20:35:28.892901+00:00",
-    "last_seen": "2026-12-20T21:05:29.339903+00:00"
-   },
-   "fb_1811222|3": {
-    "id": "fb_1811222|3",
-    "mid": "fb_1811222",
-    "match": "Castellon - Granada",
-    "league": "Spain LaLiga 2",
-    "minute0": 34,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 44,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 34,
-     "updated_at": "2026-12-20T20:35:28.892901+00:00",
-     "xg": null,
-     "sot": 2,
-     "shots": 8,
-     "corners": 6,
-     "yc": 1,
-     "rc": 0
-    },
-    "created": "2026-12-20T20:35:28.892901+00:00",
-    "last_seen": "2026-12-20T21:05:29.762269+00:00"
-   },
    "fb_1810799|4": {
     "id": "fb_1810799|4",
     "mid": "fb_1810799",
@@ -80,7 +28,7 @@
      "rc": 0
     },
     "created": "2026-12-20T20:40:37.648272+00:00",
-    "last_seen": "2026-12-20T21:05:29.339869+00:00"
+    "last_seen": "2026-12-20T21:10:31.065023+00:00"
    },
    "fb_1811222|4": {
     "id": "fb_1811222|4",
@@ -106,59 +54,7 @@
      "rc": 0
     },
     "created": "2026-12-20T20:45:52.419477+00:00",
-    "last_seen": "2026-12-20T21:05:29.762273+00:00"
-   },
-   "fb_1816510|2": {
-    "id": "fb_1816510|2",
-    "mid": "fb_1816510",
-    "match": "Santa Clara - Vitoria de Guimaraes",
-    "league": "Portugal Primeira Liga",
-    "minute0": 26,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 37,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 26,
-     "updated_at": "2026-12-20T20:55:33.577313+00:00",
-     "xg": null,
-     "sot": 2,
-     "shots": 7,
-     "corners": 2,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T20:55:33.577313+00:00",
-    "last_seen": "2026-12-20T21:05:29.762233+00:00"
-   },
-   "fb_1814572|6": {
-    "id": "fb_1814572|6",
-    "mid": "fb_1814572",
-    "match": "Villarreal B - Sant Andreu",
-    "league": "Spain Primera Division RFEF: Group 2",
-    "minute0": 60,
-    "total0": 2,
-    "home0": 1,
-    "away0": 1,
-    "pressure": 23,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 60,
-     "updated_at": "2026-12-20T20:55:33.577313+00:00",
-     "xg": null,
-     "sot": 4,
-     "shots": 8,
-     "corners": 6,
-     "yc": 5,
-     "rc": 0
-    },
-    "created": "2026-12-20T20:55:33.577313+00:00",
-    "last_seen": "2026-12-20T21:05:29.762299+00:00"
+    "last_seen": "2026-12-20T21:10:33.597542+00:00"
    },
    "fb_1816510|3": {
     "id": "fb_1816510|3",
@@ -184,33 +80,7 @@
      "rc": 0
     },
     "created": "2026-12-20T21:00:53.510301+00:00",
-    "last_seen": "2026-12-20T21:05:29.762248+00:00"
-   },
-   "fb_1785461|6": {
-    "id": "fb_1785461|6",
-    "mid": "fb_1785461",
-    "match": "Atalanta - Napoli",
-    "league": "Italy Serie A",
-    "minute0": 60,
-    "total0": 3,
-    "home0": 1,
-    "away0": 2,
-    "pressure": 77,
-    "band": "65-79",
-    "has_delta": true,
-    "is_signal": true,
-    "feat": {
-     "minute": 60,
-     "updated_at": "2026-12-20T21:05:29.339696+00:00",
-     "xg": 2.4,
-     "sot": 7,
-     "shots": 14,
-     "corners": 5,
-     "yc": 1,
-     "rc": 0
-    },
-    "created": "2026-12-20T21:05:29.339696+00:00",
-    "last_seen": "2026-12-20T21:05:29.339696+00:00"
+    "last_seen": "2026-12-20T21:10:33.339155+00:00"
    },
    "fb_1814572|7": {
     "id": "fb_1814572|7",
@@ -236,7 +106,85 @@
      "rc": 0
     },
     "created": "2026-12-20T21:05:29.339696+00:00",
-    "last_seen": "2026-12-20T21:05:29.339696+00:00"
+    "last_seen": "2026-12-20T21:10:33.880524+00:00"
+   },
+   "fb_1810799|5": {
+    "id": "fb_1810799|5",
+    "mid": "fb_1810799",
+    "match": "Deportivo A Coruna - Real Madrid",
+    "league": "Spain LaLiga",
+    "minute0": 52,
+    "total0": 1,
+    "home0": 0,
+    "away0": 1,
+    "pressure": 90,
+    "band": "80+",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 52,
+     "updated_at": "2026-12-20T21:10:31.064838+00:00",
+     "xg": 2.9899999999999998,
+     "sot": 8,
+     "shots": 12,
+     "corners": 5,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T21:10:31.064838+00:00",
+    "last_seen": "2026-12-20T21:10:31.064838+00:00"
+   },
+   "fb_1816510|4": {
+    "id": "fb_1816510|4",
+    "mid": "fb_1816510",
+    "match": "Santa Clara - Vitoria de Guimaraes",
+    "league": "Portugal Primeira Liga",
+    "minute0": 41,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 37,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 41,
+     "updated_at": "2026-12-20T21:10:31.064838+00:00",
+     "xg": null,
+     "sot": 3,
+     "shots": 8,
+     "corners": 4,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T21:10:31.064838+00:00",
+    "last_seen": "2026-12-20T21:10:31.064838+00:00"
+   },
+   "fb_1811222|5": {
+    "id": "fb_1811222|5",
+    "mid": "fb_1811222",
+    "match": "Castellon - Granada",
+    "league": "Spain LaLiga 2",
+    "minute0": 53,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 49,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 53,
+     "updated_at": "2026-12-20T21:10:31.064838+00:00",
+     "xg": null,
+     "sot": 5,
+     "shots": 13,
+     "corners": 7,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T21:10:31.064838+00:00",
+    "last_seen": "2026-12-20T21:10:31.064838+00:00"
    }
   },
   "last_feat": {
@@ -1491,12 +1439,12 @@
     "rc": 0
    },
    "fb_1810799": {
-    "minute": 40,
-    "updated_at": "2026-12-20T20:40:37.648272+00:00",
-    "xg": 2.4699999999999998,
-    "sot": 7,
-    "shots": 11,
-    "corners": 4,
+    "minute": 52,
+    "updated_at": "2026-12-20T21:10:31.064838+00:00",
+    "xg": 2.9899999999999998,
+    "sot": 8,
+    "shots": 12,
+    "corners": 5,
     "yc": 1,
     "rc": 0
    },
@@ -1511,22 +1459,22 @@
     "rc": 0
    },
    "fb_1811222": {
-    "minute": 44,
-    "updated_at": "2026-12-20T20:45:52.419477+00:00",
+    "minute": 53,
+    "updated_at": "2026-12-20T21:10:31.064838+00:00",
     "xg": null,
-    "sot": 3,
-    "shots": 10,
+    "sot": 5,
+    "shots": 13,
     "corners": 7,
     "yc": 1,
     "rc": 0
    },
    "fb_1816510": {
-    "minute": 31,
-    "updated_at": "2026-12-20T21:00:53.510301+00:00",
+    "minute": 41,
+    "updated_at": "2026-12-20T21:10:31.064838+00:00",
     "xg": null,
-    "sot": 2,
-    "shots": 7,
-    "corners": 2,
+    "sot": 3,
+    "shots": 8,
+    "corners": 4,
     "yc": 1,
     "rc": 0
    }
@@ -1657,10 +1605,10 @@
    "fb_1790301": 6,
    "fb_1814572": 7,
    "fb_1785461": 6,
-   "fb_1810799": 4,
+   "fb_1810799": 5,
    "fb_1924286": 2,
-   "fb_1811222": 4,
-   "fb_1816510": 3
+   "fb_1811222": 5,
+   "fb_1816510": 4
   },
   "meta": {
    "fb_1821085": {
@@ -1807,19 +1755,19 @@
   "stats": {
    "band": {
     "65-79": {
-     "n": 34,
-     "g": 16
+     "n": 35,
+     "g": 17
     },
     "30-49": {
-     "n": 285,
+     "n": 287,
      "g": 131
     },
     "50-64": {
-     "n": 106,
-     "g": 48
+     "n": 107,
+     "g": 49
     },
     "0-29": {
-     "n": 310,
+     "n": 311,
      "g": 107
     },
     "80+": {
@@ -1833,11 +1781,11 @@
      "g": 47
     },
     "2": {
-     "n": 121,
+     "n": 122,
      "g": 36
     },
     "3": {
-     "n": 126,
+     "n": 127,
      "g": 44
     },
     "4": {
@@ -1845,12 +1793,12 @@
      "g": 66
     },
     "5": {
-     "n": 122,
-     "g": 56
+     "n": 123,
+     "g": 57
     },
     "6": {
-     "n": 118,
-     "g": 49
+     "n": 120,
+     "g": 50
     },
     "7": {
      "n": 21,
@@ -1858,8 +1806,8 @@
     }
    },
    "signal": {
-    "n": 35,
-    "g": 13
+    "n": 36,
+    "g": 14
    },
    "signal_min": {
     "1": {
@@ -1879,8 +1827,8 @@
      "g": 2
     },
     "6": {
-     "n": 7,
-     "g": 3
+     "n": 8,
+     "g": 4
     },
     "3": {
      "n": 3,
