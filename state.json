@@ -4,84 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1803665|1": {
-    "id": "fb_1803665|1",
-    "mid": "fb_1803665",
-    "match": "Colchester United - Fleetwood Town",
-    "league": "England League 2",
-    "minute0": 11,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 22,
-    "band": "0-29",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 11,
-     "updated_at": "2026-12-20T13:10:31.596967+00:00",
-     "xg": 0.16,
-     "sot": 0,
-     "shots": 1,
-     "corners": 1,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:10:31.596967+00:00",
-    "last_seen": "2026-12-20T13:20:47.830735+00:00"
-   },
-   "fb_1821094|1": {
-    "id": "fb_1821094|1",
-    "mid": "fb_1821094",
-    "match": "Samsunspor - Gaziantep FK",
-    "league": "Turkiye Süper Lig",
-    "minute0": 10,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 0,
-    "band": "0-29",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 10,
-     "updated_at": "2026-12-20T13:10:31.596967+00:00",
-     "xg": null,
-     "sot": 0,
-     "shots": 0,
-     "corners": 0,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:10:31.596967+00:00",
-    "last_seen": "2026-12-20T13:20:48.211165+00:00"
-   },
-   "fb_1850349|5": {
-    "id": "fb_1850349|5",
-    "mid": "fb_1850349",
-    "match": "Charlton Athletic W - Arsenal W",
-    "league": "England FA Women’s Super League",
-    "minute0": 52,
-    "total0": 2,
-    "home0": 0,
-    "away0": 2,
-    "pressure": 51,
-    "band": "50-64",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 52,
-     "updated_at": "2026-12-20T13:10:31.596967+00:00",
-     "xg": null,
-     "sot": 5,
-     "shots": 10,
-     "corners": 7,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:10:31.596967+00:00",
-    "last_seen": "2026-12-20T13:20:48.633158+00:00"
-   },
    "fb_1813433|4": {
     "id": "fb_1813433|4",
     "mid": "fb_1813433",
@@ -106,111 +28,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:10:31.596967+00:00",
-    "last_seen": "2026-12-20T13:20:49.064953+00:00"
-   },
-   "fb_1813429|4": {
-    "id": "fb_1813429|4",
-    "mid": "fb_1813429",
-    "match": "Hannover 96 - Kaiserslautern",
-    "league": "Germany 2. Bundesliga",
-    "minute0": 41,
-    "total0": 2,
-    "home0": 1,
-    "away0": 1,
-    "pressure": 19,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 41,
-     "updated_at": "2026-12-20T13:10:31.596967+00:00",
-     "xg": null,
-     "sot": 2,
-     "shots": 4,
-     "corners": 0,
-     "yc": 1,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:10:31.596967+00:00",
-    "last_seen": "2026-12-20T13:20:49.064971+00:00"
-   },
-   "fb_1850518|5": {
-    "id": "fb_1850518|5",
-    "mid": "fb_1850518",
-    "match": "Durham W - Ipswich Town W",
-    "league": "England WSL 2",
-    "minute0": 52,
-    "total0": 3,
-    "home0": 0,
-    "away0": 3,
-    "pressure": 46,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 52,
-     "updated_at": "2026-12-20T13:10:31.596967+00:00",
-     "xg": null,
-     "sot": 5,
-     "shots": 13,
-     "corners": 6,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:10:31.596967+00:00",
-    "last_seen": "2026-12-20T13:20:49.247067+00:00"
-   },
-   "fb_1795680|1": {
-    "id": "fb_1795680|1",
-    "mid": "fb_1795680",
-    "match": "FC Vaduz - Lugano",
-    "league": "Switzerland Super League",
-    "minute0": 11,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 0,
-    "band": "0-29",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 11,
-     "updated_at": "2026-12-20T13:10:31.596967+00:00",
-     "xg": null,
-     "sot": 0,
-     "shots": 0,
-     "corners": 0,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:10:31.596967+00:00",
-    "last_seen": "2026-12-20T13:20:49.454373+00:00"
-   },
-   "fb_1848442|1": {
-    "id": "fb_1848442|1",
-    "mid": "fb_1848442",
-    "match": "AEK Larnaca - Nea Salamis",
-    "league": "Cyprus 1st Division",
-    "minute0": 10,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 54,
-    "band": "50-64",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 10,
-     "updated_at": "2026-12-20T13:10:31.596967+00:00",
-     "xg": null,
-     "sot": 2,
-     "shots": 2,
-     "corners": 2,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:10:31.596967+00:00",
-    "last_seen": "2026-12-20T13:20:49.881597+00:00"
+    "last_seen": "2026-12-20T13:25:30.977865+00:00"
    },
    "fb_1822640|4": {
     "id": "fb_1822640|4",
@@ -236,111 +54,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:10:31.596967+00:00",
-    "last_seen": "2026-12-20T13:20:50.061386+00:00"
-   },
-   "fb_1809627|5": {
-    "id": "fb_1809627|5",
-    "mid": "fb_1809627",
-    "match": "Budapest Honved - Gyori ETO",
-    "league": "Hungary NB I",
-    "minute0": 52,
-    "total0": 1,
-    "home0": 0,
-    "away0": 1,
-    "pressure": 46,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 52,
-     "updated_at": "2026-12-20T13:10:31.596967+00:00",
-     "xg": null,
-     "sot": 5,
-     "shots": 12,
-     "corners": 4,
-     "yc": 1,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:10:31.596967+00:00",
-    "last_seen": "2026-12-20T13:20:50.246863+00:00"
-   },
-   "fb_1847102|5": {
-    "id": "fb_1847102|5",
-    "mid": "fb_1847102",
-    "match": "Ratchaburi FC - Pattani FC",
-    "league": "Thailand Thai League",
-    "minute0": 54,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 30,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 54,
-     "updated_at": "2026-12-20T13:10:31.596967+00:00",
-     "xg": null,
-     "sot": 3,
-     "shots": 9,
-     "corners": 4,
-     "yc": 1,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:10:31.596967+00:00",
-    "last_seen": "2026-12-20T13:20:50.811958+00:00"
-   },
-   "fb_1825385|1": {
-    "id": "fb_1825385|1",
-    "mid": "fb_1825385",
-    "match": "Igdir FK - Van Spor Kulubu",
-    "league": "Turkiye 1st Lig",
-    "minute0": 10,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 27,
-    "band": "0-29",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 10,
-     "updated_at": "2026-12-20T13:10:31.596967+00:00",
-     "xg": null,
-     "sot": 1,
-     "shots": 1,
-     "corners": 1,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:10:31.596967+00:00",
-    "last_seen": "2026-12-20T13:20:51.775410+00:00"
-   },
-   "fb_1810806|1": {
-    "id": "fb_1810806|1",
-    "mid": "fb_1810806",
-    "match": "Rayo Vallecano - Malaga",
-    "league": "Spain LaLiga",
-    "minute0": 14,
-    "total0": 1,
-    "home0": 0,
-    "away0": 1,
-    "pressure": 30,
-    "band": "30-49",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 14,
-     "updated_at": "2026-12-20T13:15:51.786125+00:00",
-     "xg": 0.24000000000000002,
-     "sot": 1,
-     "shots": 4,
-     "corners": 1,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:15:51.786125+00:00",
-    "last_seen": "2026-12-20T13:20:47.830699+00:00"
+    "last_seen": "2026-12-20T13:25:31.393794+00:00"
    },
    "fb_1798191|4": {
     "id": "fb_1798191|4",
@@ -366,7 +80,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:15:51.786125+00:00",
-    "last_seen": "2026-12-20T13:20:48.414341+00:00"
+    "last_seen": "2026-12-20T13:25:30.746605+00:00"
    },
    "fb_1792893|5": {
     "id": "fb_1792893|5",
@@ -392,7 +106,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:15:51.786125+00:00",
-    "last_seen": "2026-12-20T13:20:48.414368+00:00"
+    "last_seen": "2026-12-20T13:25:30.746624+00:00"
    },
    "fb_1811216|1": {
     "id": "fb_1811216|1",
@@ -418,7 +132,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:15:51.786125+00:00",
-    "last_seen": "2026-12-20T13:20:49.064932+00:00"
+    "last_seen": "2026-12-20T13:25:30.746849+00:00"
    },
    "fb_1813434|4": {
     "id": "fb_1813434|4",
@@ -444,7 +158,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:15:51.786125+00:00",
-    "last_seen": "2026-12-20T13:20:49.064964+00:00"
+    "last_seen": "2026-12-20T13:25:30.977886+00:00"
    },
    "fb_1834808|1": {
     "id": "fb_1834808|1",
@@ -470,7 +184,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:15:51.786125+00:00",
-    "last_seen": "2026-12-20T13:20:49.635857+00:00"
+    "last_seen": "2026-12-20T13:25:30.978313+00:00"
    },
    "fb_1803665|2": {
     "id": "fb_1803665|2",
@@ -496,7 +210,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:20:47.830532+00:00",
-    "last_seen": "2026-12-20T13:20:47.830532+00:00"
+    "last_seen": "2026-12-20T13:25:30.544563+00:00"
    },
    "fb_1821094|2": {
     "id": "fb_1821094|2",
@@ -522,7 +236,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:20:47.830532+00:00",
-    "last_seen": "2026-12-20T13:20:47.830532+00:00"
+    "last_seen": "2026-12-20T13:25:30.746571+00:00"
    },
    "fb_1792893|6": {
     "id": "fb_1792893|6",
@@ -548,59 +262,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:20:47.830532+00:00",
-    "last_seen": "2026-12-20T13:20:47.830532+00:00"
-   },
-   "fb_1850349|6": {
-    "id": "fb_1850349|6",
-    "mid": "fb_1850349",
-    "match": "Charlton Athletic W - Arsenal W",
-    "league": "England FA Women’s Super League",
-    "minute0": 62,
-    "total0": 2,
-    "home0": 0,
-    "away0": 2,
-    "pressure": 50,
-    "band": "50-64",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 62,
-     "updated_at": "2026-12-20T13:20:47.830532+00:00",
-     "xg": null,
-     "sot": 7,
-     "shots": 14,
-     "corners": 7,
-     "yc": 1,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:20:47.830532+00:00",
-    "last_seen": "2026-12-20T13:20:47.830532+00:00"
-   },
-   "fb_1850357|6": {
-    "id": "fb_1850357|6",
-    "mid": "fb_1850357",
-    "match": "Manchester City W - Everton W",
-    "league": "England FA Women’s Super League",
-    "minute0": 60,
-    "total0": 3,
-    "home0": 2,
-    "away0": 1,
-    "pressure": 73,
-    "band": "65-79",
-    "has_delta": true,
-    "is_signal": true,
-    "feat": {
-     "minute": 60,
-     "updated_at": "2026-12-20T13:20:47.830532+00:00",
-     "xg": null,
-     "sot": 9,
-     "shots": 15,
-     "corners": 4,
-     "yc": 2,
-     "rc": 0
-    },
-    "created": "2026-12-20T13:20:47.830532+00:00",
-    "last_seen": "2026-12-20T13:20:47.830532+00:00"
+    "last_seen": "2026-12-20T13:25:30.746627+00:00"
    },
    "fb_1813429|5": {
     "id": "fb_1813429|5",
@@ -626,7 +288,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:20:47.830532+00:00",
-    "last_seen": "2026-12-20T13:20:47.830532+00:00"
+    "last_seen": "2026-12-20T13:25:30.978031+00:00"
    },
    "fb_1850518|6": {
     "id": "fb_1850518|6",
@@ -652,33 +314,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:20:47.830532+00:00",
-    "last_seen": "2026-12-20T13:20:47.830532+00:00"
-   },
-   "fb_1795680|2": {
-    "id": "fb_1795680|2",
-    "mid": "fb_1795680",
-    "match": "FC Vaduz - Lugano",
-    "league": "Switzerland Super League",
-    "minute0": 21,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 13,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 21,
-     "updated_at": "2026-12-20T13:20:47.830532+00:00",
-     "xg": null,
-     "sot": 0,
-     "shots": 0,
-     "corners": 2,
-     "yc": 0,
-     "rc": 1
-    },
-    "created": "2026-12-20T13:20:47.830532+00:00",
-    "last_seen": "2026-12-20T13:20:47.830532+00:00"
+    "last_seen": "2026-12-20T13:25:30.978142+00:00"
    },
    "fb_1848442|2": {
     "id": "fb_1848442|2",
@@ -704,7 +340,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:20:47.830532+00:00",
-    "last_seen": "2026-12-20T13:20:47.830532+00:00"
+    "last_seen": "2026-12-20T13:25:31.393759+00:00"
    },
    "fb_1809627|6": {
     "id": "fb_1809627|6",
@@ -730,7 +366,7 @@
      "rc": 1
     },
     "created": "2026-12-20T13:20:47.830532+00:00",
-    "last_seen": "2026-12-20T13:20:47.830532+00:00"
+    "last_seen": "2026-12-20T13:25:31.570215+00:00"
    },
    "fb_1847102|6": {
     "id": "fb_1847102|6",
@@ -756,7 +392,7 @@
      "rc": 0
     },
     "created": "2026-12-20T13:20:47.830532+00:00",
-    "last_seen": "2026-12-20T13:20:47.830532+00:00"
+    "last_seen": "2026-12-20T13:25:31.930805+00:00"
    },
    "fb_1825385|2": {
     "id": "fb_1825385|2",
@@ -782,7 +418,85 @@
      "rc": 0
     },
     "created": "2026-12-20T13:20:47.830532+00:00",
-    "last_seen": "2026-12-20T13:20:47.830532+00:00"
+    "last_seen": "2026-12-20T13:25:32.750029+00:00"
+   },
+   "fb_1810806|2": {
+    "id": "fb_1810806|2",
+    "mid": "fb_1810806",
+    "match": "Rayo Vallecano - Malaga",
+    "league": "Spain LaLiga",
+    "minute0": 24,
+    "total0": 2,
+    "home0": 1,
+    "away0": 1,
+    "pressure": 38,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 24,
+     "updated_at": "2026-12-20T13:25:30.286092+00:00",
+     "xg": 0.31000000000000005,
+     "sot": 2,
+     "shots": 6,
+     "corners": 2,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T13:25:30.286092+00:00",
+    "last_seen": "2026-12-20T13:25:30.286092+00:00"
+   },
+   "fb_1811216|2": {
+    "id": "fb_1811216|2",
+    "mid": "fb_1811216",
+    "match": "Albacete - Mallorca",
+    "league": "Spain LaLiga 2",
+    "minute0": 24,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 25,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 24,
+     "updated_at": "2026-12-20T13:25:30.286092+00:00",
+     "xg": null,
+     "sot": 1,
+     "shots": 2,
+     "corners": 3,
+     "yc": 2,
+     "rc": 0
+    },
+    "created": "2026-12-20T13:25:30.286092+00:00",
+    "last_seen": "2026-12-20T13:25:30.286092+00:00"
+   },
+   "fb_1834808|2": {
+    "id": "fb_1834808|2",
+    "mid": "fb_1834808",
+    "match": "RB Leipzig W - Hoffenheim W",
+    "league": "Germany Frauen-Bundesliga",
+    "minute0": 24,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 15,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 24,
+     "updated_at": "2026-12-20T13:25:30.286092+00:00",
+     "xg": null,
+     "sot": 1,
+     "shots": 2,
+     "corners": 1,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T13:25:30.286092+00:00",
+    "last_seen": "2026-12-20T13:25:30.286092+00:00"
    }
   },
   "last_feat": {
@@ -1117,31 +831,31 @@
     "rc": 0
    },
    "fb_1810806": {
-    "minute": 14,
-    "updated_at": "2026-12-20T13:15:51.786125+00:00",
-    "xg": 0.24000000000000002,
-    "sot": 1,
-    "shots": 4,
-    "corners": 1,
+    "minute": 24,
+    "updated_at": "2026-12-20T13:25:30.286092+00:00",
+    "xg": 0.31000000000000005,
+    "sot": 2,
+    "shots": 6,
+    "corners": 2,
     "yc": 0,
     "rc": 0
    },
    "fb_1811216": {
-    "minute": 14,
-    "updated_at": "2026-12-20T13:15:51.786125+00:00",
+    "minute": 24,
+    "updated_at": "2026-12-20T13:25:30.286092+00:00",
     "xg": null,
     "sot": 1,
     "shots": 2,
-    "corners": 1,
-    "yc": 0,
+    "corners": 3,
+    "yc": 2,
     "rc": 0
    },
    "fb_1834808": {
-    "minute": 15,
-    "updated_at": "2026-12-20T13:15:51.786125+00:00",
+    "minute": 24,
+    "updated_at": "2026-12-20T13:25:30.286092+00:00",
     "xg": null,
     "sot": 1,
-    "shots": 1,
+    "shots": 2,
     "corners": 1,
     "yc": 0,
     "rc": 0
@@ -1181,9 +895,9 @@
    "fb_1795680": 2,
    "fb_1848442": 2,
    "fb_1825385": 2,
-   "fb_1810806": 1,
-   "fb_1811216": 1,
-   "fb_1834808": 1
+   "fb_1810806": 2,
+   "fb_1811216": 2,
+   "fb_1834808": 2
   },
   "meta": {
    "fb_1884877": {
@@ -1225,20 +939,20 @@
   "stats": {
    "band": {
     "65-79": {
-     "n": 9,
-     "g": 3
+     "n": 10,
+     "g": 4
     },
     "30-49": {
-     "n": 57,
-     "g": 26
+     "n": 61,
+     "g": 27
     },
     "50-64": {
-     "n": 14,
-     "g": 5
+     "n": 17,
+     "g": 7
     },
     "0-29": {
-     "n": 61,
-     "g": 24
+     "n": 67,
+     "g": 26
     },
     "80+": {
      "n": 2,
@@ -1247,28 +961,28 @@
    },
    "minute": {
     "1": {
-     "n": 26,
-     "g": 11
+     "n": 32,
+     "g": 13
     },
     "2": {
-     "n": 28,
-     "g": 7
+     "n": 29,
+     "g": 8
     },
     "3": {
      "n": 28,
      "g": 12
     },
     "4": {
-     "n": 24,
+     "n": 25,
      "g": 13
     },
     "5": {
-     "n": 18,
-     "g": 8
+     "n": 22,
+     "g": 9
     },
     "6": {
-     "n": 17,
-     "g": 7
+     "n": 19,
+     "g": 9
     },
     "7": {
      "n": 2,
@@ -1276,8 +990,8 @@
     }
    },
    "signal": {
-    "n": 8,
-    "g": 3
+    "n": 9,
+    "g": 4
    },
    "signal_min": {
     "1": {
@@ -1295,6 +1009,10 @@
     "4": {
      "n": 1,
      "g": 0
+    },
+    "6": {
+     "n": 1,
+     "g": 1
     }
    },
    "unknown": 1,
