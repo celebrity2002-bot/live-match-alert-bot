@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Baskı Sinyal Botu v6.0.0 (futbol, oransız, ölçüm odaklı)
+Baskı Sinyal Botu v6.1.1 (futbol, oransız, ölçüm odaklı)
 
 Hipotez: Yüksek baskı skoru olan anlardan sonraki WINDOW_MIN dakikada gol olma
 ihtimali, aynı dakikadaki sıradan anlardan yüksektir.
@@ -30,7 +30,7 @@ from pathlib import Path
 
 import requests
 
-VERSION = "6.0.0"
+VERSION = "6.1.1"
 BASE = Path(__file__).resolve().parent
 STATE_PATH = BASE / "state.json"
 LOG_CSV_PATH = BASE / "signal_history_v2.csv"
@@ -56,7 +56,8 @@ MAX_DIFF = env_num("MAX_GOAL_DIFF", 2, int)
 SIGNAL_GAP_MIN = env_num("SIGNAL_GAP_MIN", 20, int)
 MAX_SIGNALS_PER_MATCH = env_num("MAX_SIGNALS_PER_MATCH", 3, int)
 MAX_SIGNALS_PER_RUN = env_num("MAX_SIGNALS_PER_RUN", 3, int)
-MAX_STATS_PER_RUN = env_num("MAX_STATS_PER_RUN", 30, int)
+MAX_STATS_PER_RUN = env_num("MAX_STATS_PER_RUN", 50, int)
+STATS_BUDGET_SEC = env_num("STATS_BUDGET_SEC", 150, int)  # istatistik çekimi için süre bütçesi (job timeout 4 dk)
 MISSING_MIN = env_num("MISSING_MIN", 25, int)
 SEND_RESULTS = (os.getenv("SEND_RESULTS", "on") or "on").strip().lower()
 
@@ -112,8 +113,8 @@ def parse_float(v):
 # Durum
 # ----------------------------------------------------------------------------
 def new_v6():
-    return {"pending": {}, "last_feat": {}, "last_bucket": {}, "meta": {},
-            "stats": {"band": {}, "minute": {}, "signal": {"n": 0, "g": 0}, "signal_min": {}, "unknown": 0, "void": 0}}
+    return {"pending": {}, "last_feat": {}, "last_bucket": {}, "meta": {}, "seen_ts": {},
+            "stats": {"band": {}, "minute": {}, "signal": {"n": 0, "g": 0}, "signal_min": {}, "unknown": 0, "void": 0, "nodata": 0}}
 
 
 def load_state():
@@ -168,11 +169,14 @@ def fetch_stats(eid):
             return None
         t1, t2 = sl[0] or {}, sl[1] or {}
         xg1, xg2 = parse_float(t1.get("Xg")), parse_float(t2.get("Xg"))
-        sot = (num(t1.get("Shon")) or 0) + (num(t2.get("Shon")) or 0)
-        shof = (num(t1.get("Shof")) or 0) + (num(t2.get("Shof")) or 0)
+        s1, s2 = num(t1.get("Shon")) or 0, num(t2.get("Shon")) or 0
+        f1, f2 = num(t1.get("Shof")) or 0, num(t2.get("Shof")) or 0
+        sot, shof = s1 + s2, f1 + f2
         return {
             "xg": ((xg1 or 0.0) + (xg2 or 0.0)) if (xg1 is not None or xg2 is not None) else None,
             "sot": sot, "shots": sot + shof,
+            "sot1": s1, "sot2": s2, "shots1": s1 + f1, "shots2": s2 + f2,
+            "c1": num(t1.get("Cos")) or 0, "c2": num(t2.get("Cos")) or 0,
             "corners": (num(t1.get("Cos")) or 0) + (num(t2.get("Cos")) or 0),
             "yc": (num(t1.get("Ycs")) or 0) + (num(t2.get("Ycs")) or 0),
             "rc": (num(t1.get("Rcs")) or 0) + (num(t2.get("Rcs")) or 0),
@@ -250,6 +254,17 @@ def pressure_score(f, prev):
     return int(round(clamp(s, 0, 100))), has_delta
 
 
+def pressure_side(f):
+    """Baskıyı kuran taraf: H ev, A deplasman, E dengeli (şut kalitesi + korner)."""
+    a = f.get("sot1", 0) * 2 + (f.get("shots1", 0) - f.get("sot1", 0)) + f.get("c1", 0)
+    b = f.get("sot2", 0) * 2 + (f.get("shots2", 0) - f.get("sot2", 0)) + f.get("c2", 0)
+    if a > 1.3 * b + 1:
+        return "H"
+    if b > 1.3 * a + 1:
+        return "A"
+    return "E"
+
+
 def band_of(score):
     for lo, hi, name in BANDS:
         if lo <= score < hi:
@@ -273,23 +288,38 @@ def rate_ci(g, n):
 # ----------------------------------------------------------------------------
 # Örnek takibi ve sonuç
 # ----------------------------------------------------------------------------
-def append_csv(s, result):
+CSV_HEADER = ["date", "match", "league", "minute0", "score0", "pressure", "band", "is_signal", "xg", "sot", "shots",
+              "corners", "yc", "rc", "has_delta", "result", "goal_obs_min", "no_data", "pressure_side", "scorer_side", "reason"]
+
+
+def append_csv(s, result, reason=""):
+    if LOG_CSV_PATH.exists():  # eski başlığı yeni kolonlara taşı (eski satırlar boş kolonla tamamlanır)
+        with LOG_CSV_PATH.open(encoding="utf-8", newline="") as fh:
+            rows = list(csv.reader(fh))
+        if rows and rows[0] != CSV_HEADER:
+            body = [r + [""] * (len(CSV_HEADER) - len(r)) for r in rows[1:]]
+            with LOG_CSV_PATH.open("w", newline="", encoding="utf-8") as fh:
+                w = csv.writer(fh)
+                w.writerow(CSV_HEADER)
+                w.writerows(body)
     exists = LOG_CSV_PATH.exists()
     f = s["feat"]
     with LOG_CSV_PATH.open("a", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         if not exists:
-            w.writerow(["date", "match", "league", "minute0", "score0", "pressure", "band", "is_signal", "xg", "sot", "shots",
-                        "corners", "yc", "rc", "has_delta", "result", "goal_obs_min"])
+            w.writerow(CSV_HEADER)
         w.writerow([now_utc().strftime("%Y-%m-%d %H:%M"), s["match"], s["league"], s["minute0"], f"{s['home0']}-{s['away0']}",
                     s["pressure"], s["band"], int(s["is_signal"]), "" if f["xg"] is None else f"{f['xg']:.2f}",
-                    f["sot"], f["shots"], f["corners"], f["yc"], f["rc"], int(s["has_delta"]), result, s.get("goal_obs_min", "")])
+                    f["sot"], f["shots"], f["corners"], f["yc"], f["rc"], int(s["has_delta"]), result, s.get("goal_obs_min", ""),
+                    int(s.get("no_data", False)), s.get("pressure_side", ""), s.get("scorer_side", ""), reason])
 
 
-def finish(v, s, result):
+def finish(v, s, result, reason=""):
     v["pending"].pop(s["id"], None)
     st = v["stats"]
-    if result in ("won", "lost"):
+    if s.get("no_data") and result in ("won", "lost"):
+        st["nodata"] += 1  # veri yok: istatistiğe katma, CSV'ye işaretli yaz
+    elif result in ("won", "lost"):
         won = result == "won"
         add_stat(st["band"], s["band"], won)
         add_stat(st["minute"], str(s["minute0"] // 10), won)
@@ -301,7 +331,7 @@ def finish(v, s, result):
         st["void"] += 1
     else:
         st["unknown"] += 1
-    append_csv(s, result)
+    append_csv(s, result, reason)
     if s["is_signal"] and MODE == "live" and SEND_RESULTS != "off" and result in ("won", "lost", "void"):
         if result == "won":
             txt = f"✅✅ TUTTU ✅✅ Gol geldi\n⚽ {s['match']}\n⏱ {s['minute0']}' ➜ gol ~{s.get('goal_obs_min', '?')}' | Baskı {s['pressure']}"
@@ -318,7 +348,7 @@ def observe_pending(v, p):
             continue
         s["last_seen"] = now_utc().isoformat()
         if p["void"]:
-            finish(v, s, "void")
+            finish(v, s, "void", "void")
             continue
         if p["ht"]:
             continue
@@ -328,7 +358,11 @@ def observe_pending(v, p):
         deadline = s["minute0"] + WINDOW
         if p["total"] > s["total0"]:
             s["goal_obs_min"] = obs
-            finish(v, s, "won" if obs <= deadline + TOL else "unknown")
+            s["scorer_side"] = ("H" if p["home"] > s["home0"] else "") + ("A" if p["away"] > s["away0"] else "")
+            if obs <= deadline + TOL:
+                finish(v, s, "won")
+            else:
+                finish(v, s, "unknown", "late_obs_final" if p["final"] else "late_obs")
         elif obs >= deadline:
             finish(v, s, "lost")
 
@@ -343,7 +377,7 @@ def handle_missing(v, seen):
         except Exception:
             age = 0
         if age >= MISSING_MIN:
-            finish(v, s, "unknown")
+            finish(v, s, "unknown", "missing")
 
 
 def historical_line(v, band):
@@ -387,7 +421,8 @@ def process(state):
     if data is None:
         log("canlı veri alınamadı")
         return
-    seen, candidates, stats_calls, new_samples = set(), [], 0, 0
+    seen, candidates, stats_calls, new_samples, capped = set(), [], 0, 0, 0
+    t0 = time.time()
     for league, ev in iter_events(data):
         p = parse_football(league, ev)
         if not p:
@@ -400,27 +435,29 @@ def process(state):
         if m is None or not (SAMPLE_MIN <= m <= SAMPLE_MAX):
             continue
         bucket = m // 10
-        if v["last_bucket"].get(p["mid"]) == bucket or stats_calls >= MAX_STATS_PER_RUN:
+        if v["last_bucket"].get(p["mid"]) == bucket:
+            continue
+        if stats_calls >= MAX_STATS_PER_RUN or time.time() - t0 > STATS_BUDGET_SEC:
+            capped += 1  # bu turda atlandı; dilim bitmeden sonraki turda denenir
             continue
         st = fetch_stats(p["eid"])
         stats_calls += 1
         if not st:
             continue
-        if st["shots"] == 0 and st["corners"] == 0 and m >= 15:
-            v["last_bucket"][p["mid"]] = bucket  # istatistik verisi yok: örnek alma
-            continue
+        no_data = (st["shots"] == 0 and m >= 20) or (st["shots"] == 0 and st["corners"] == 0 and m >= 15)
         feat = {"minute": m, **st}
         prev = v["last_feat"].get(p["mid"])
         score, has_delta = pressure_score(feat, prev)
         s = {"id": f"{p['mid']}|{bucket}", "mid": p["mid"], "match": p["match"], "league": p["league"], "minute0": m,
              "total0": p["total"], "home0": p["home"], "away0": p["away"], "pressure": score, "band": band_of(score),
-             "has_delta": has_delta, "is_signal": False, "feat": feat, "created": now_utc().isoformat(),
+             "has_delta": has_delta, "is_signal": False, "feat": feat, "no_data": no_data, "pressure_side": pressure_side(feat),
+             "created": now_utc().isoformat(),
              "last_seen": now_utc().isoformat()}
         v["pending"][s["id"]] = s
         v["last_feat"][p["mid"]] = feat
         v["last_bucket"][p["mid"]] = bucket
         new_samples += 1
-        if score >= SIGNAL_MIN_SCORE and p["diff"] <= MAX_DIFF and signal_allowed(v, p["mid"], m):
+        if not no_data and score >= SIGNAL_MIN_SCORE and p["diff"] <= MAX_DIFF and signal_allowed(v, p["mid"], m):
             candidates.append((score, s, p))
 
     sent = 0
@@ -434,11 +471,13 @@ def process(state):
         meta["last_min"] = s["minute0"]
         sent += 1
     handle_missing(v, seen)
-    # eski kayıtları temizle
-    cutoff = time.time() - 12 * 3600
-    for k in [k for k, f in v["last_feat"].items() if k not in seen and v["last_bucket"].get(k) is None]:
-        v["last_feat"].pop(k, None)
-    log(f"örnek={new_samples} sinyal={sent} bekleyen={len(v['pending'])} stat_istek={stats_calls}")
+    now_ts = time.time()
+    for mid in seen:
+        v["seen_ts"][mid] = now_ts
+    for mid in [k for k, t in v["seen_ts"].items() if t < now_ts - 6 * 3600]:
+        for key in ("seen_ts", "last_feat", "last_bucket", "meta"):
+            v[key].pop(mid, None)
+    log(f"örnek={new_samples} sinyal={sent} bekleyen={len(v['pending'])} stat_istek={stats_calls} atlanan_limit={capped}")
 
 
 # ----------------------------------------------------------------------------
@@ -484,7 +523,7 @@ def summary(state):
             lines.append("➡️ Sinyal sıradan anlardan DÜŞÜK: skor formülü işe yaramıyor.")
     else:
         lines.append("Henüz sonuçlanmış sinyal yok.")
-    lines.append(f"\nİptal {st['void']} | Doğrulanamadı {st['unknown']} | Bekleyen {len(v['pending'])}")
+    lines.append(f"\nİptal {st['void']} | Doğrulanamadı {st['unknown']} | Veri yok (hariç) {st['nodata']} | Bekleyen {len(v['pending'])}")
     send_telegram("\n".join(lines))
 
 
