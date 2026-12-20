@@ -28,7 +28,33 @@
      "rc": 0
     },
     "created": "2026-12-20T10:15:32.975994+00:00",
-    "last_seen": "2026-12-20T10:20:34.365600+00:00"
+    "last_seen": "2026-12-20T10:21:24.443879+00:00"
+   },
+   "fb_1840015|6": {
+    "id": "fb_1840015|6",
+    "mid": "fb_1840015",
+    "match": "AmaZulu FC - Kruger United",
+    "league": "South Africa Premiership",
+    "minute0": 60,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 32,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 60,
+     "updated_at": "2026-12-20T10:21:24.443698+00:00",
+     "xg": null,
+     "sot": 1,
+     "shots": 9,
+     "corners": 8,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T10:21:24.443698+00:00",
+    "last_seen": "2026-12-20T10:21:24.443698+00:00"
    }
   },
   "last_feat": {
@@ -63,12 +89,12 @@
     "rc": 0
    },
    "fb_1840015": {
-    "minute": 54,
-    "updated_at": "2026-12-20T10:15:32.975994+00:00",
+    "minute": 60,
+    "updated_at": "2026-12-20T10:21:24.443698+00:00",
     "xg": null,
-    "sot": 0,
-    "shots": 8,
-    "corners": 7,
+    "sot": 1,
+    "shots": 9,
+    "corners": 8,
     "yc": 1,
     "rc": 0
    }
@@ -77,7 +103,7 @@
    "fb_1884877": 6,
    "fb_1884878": 6,
    "fb_1843517": 6,
-   "fb_1840015": 5
+   "fb_1840015": 6
   },
   "meta": {
    "fb_1884877": {
