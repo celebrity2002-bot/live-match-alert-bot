@@ -4,58 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1855406|4": {
-    "id": "fb_1855406|4",
-    "mid": "fb_1855406",
-    "match": "Desenzano - Cittadella",
-    "league": "Italy Serie C: Group A",
-    "minute0": 44,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 45,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 44,
-     "updated_at": "2026-12-20T12:15:36.956879+00:00",
-     "xg": null,
-     "sot": 4,
-     "shots": 14,
-     "corners": 4,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T12:15:36.956879+00:00",
-    "last_seen": "2026-12-20T12:45:35.327946+00:00"
-   },
-   "fb_1855408|3": {
-    "id": "fb_1855408|3",
-    "mid": "fb_1855408",
-    "match": "Dolomiti Bellunesi - Pergolettese",
-    "league": "Italy Serie C: Group A",
-    "minute0": 34,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 25,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 34,
-     "updated_at": "2026-12-20T12:15:36.956879+00:00",
-     "xg": null,
-     "sot": 1,
-     "shots": 4,
-     "corners": 5,
-     "yc": 1,
-     "rc": 0
-    },
-    "created": "2026-12-20T12:15:36.956879+00:00",
-    "last_seen": "2026-12-20T12:45:35.327961+00:00"
-   },
    "fb_1855408|4": {
     "id": "fb_1855408|4",
     "mid": "fb_1855408",
@@ -80,59 +28,7 @@
      "rc": 0
     },
     "created": "2026-12-20T12:25:28.050969+00:00",
-    "last_seen": "2026-12-20T12:45:35.327964+00:00"
-   },
-   "fb_1812170|5": {
-    "id": "fb_1812170|5",
-    "mid": "fb_1812170",
-    "match": "PSV W - Feyenoord W",
-    "league": "Netherlands Women's Eredivisie",
-    "minute0": 52,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 0,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 52,
-     "updated_at": "2026-12-20T12:30:44.152710+00:00",
-     "xg": null,
-     "sot": 0,
-     "shots": 0,
-     "corners": 0,
-     "yc": 3,
-     "rc": 1
-    },
-    "created": "2026-12-20T12:30:44.152710+00:00",
-    "last_seen": "2026-12-20T12:45:35.328108+00:00"
-   },
-   "fb_1790303|6": {
-    "id": "fb_1790303|6",
-    "mid": "fb_1790303",
-    "match": "NEC Nijmegen - ADO Den Haag",
-    "league": "Netherlands Eredivisie",
-    "minute0": 61,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 33,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 61,
-     "updated_at": "2026-12-20T12:35:25.854494+00:00",
-     "xg": null,
-     "sot": 4,
-     "shots": 12,
-     "corners": 7,
-     "yc": 2,
-     "rc": 1
-    },
-    "created": "2026-12-20T12:35:25.854494+00:00",
-    "last_seen": "2026-12-20T12:45:34.140378+00:00"
+    "last_seen": "2026-12-20T12:50:35.510164+00:00"
    },
    "fb_1850349|3": {
     "id": "fb_1850349|3",
@@ -158,7 +54,7 @@
      "rc": 0
     },
     "created": "2026-12-20T12:35:25.854494+00:00",
-    "last_seen": "2026-12-20T12:45:34.530230+00:00"
+    "last_seen": "2026-12-20T12:50:33.902649+00:00"
    },
    "fb_1792893|4": {
     "id": "fb_1792893|4",
@@ -184,7 +80,7 @@
      "rc": 0
     },
     "created": "2026-12-20T12:40:37.128393+00:00",
-    "last_seen": "2026-12-20T12:45:34.530201+00:00"
+    "last_seen": "2026-12-20T12:50:33.902634+00:00"
    },
    "fb_1850518|4": {
     "id": "fb_1850518|4",
@@ -210,7 +106,7 @@
      "rc": 0
     },
     "created": "2026-12-20T12:40:37.128393+00:00",
-    "last_seen": "2026-12-20T12:45:34.861642+00:00"
+    "last_seen": "2026-12-20T12:50:34.549626+00:00"
    },
    "fb_1809627|4": {
     "id": "fb_1809627|4",
@@ -236,7 +132,7 @@
      "rc": 0
     },
     "created": "2026-12-20T12:40:37.128393+00:00",
-    "last_seen": "2026-12-20T12:45:35.327751+00:00"
+    "last_seen": "2026-12-20T12:50:35.044250+00:00"
    },
    "fb_1900705|5": {
     "id": "fb_1900705|5",
@@ -262,33 +158,7 @@
      "rc": 0
     },
     "created": "2026-12-20T12:40:37.128393+00:00",
-    "last_seen": "2026-12-20T12:45:35.327916+00:00"
-   },
-   "fb_1855406|5": {
-    "id": "fb_1855406|5",
-    "mid": "fb_1855406",
-    "match": "Desenzano - Cittadella",
-    "league": "Italy Serie C: Group A",
-    "minute0": 51,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 42,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 51,
-     "updated_at": "2026-12-20T12:40:37.128393+00:00",
-     "xg": null,
-     "sot": 5,
-     "shots": 14,
-     "corners": 5,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T12:40:37.128393+00:00",
-    "last_seen": "2026-12-20T12:45:35.327949+00:00"
+    "last_seen": "2026-12-20T12:50:35.044269+00:00"
    },
    "fb_1847102|4": {
     "id": "fb_1847102|4",
@@ -314,7 +184,7 @@
      "rc": 0
     },
     "created": "2026-12-20T12:40:37.128393+00:00",
-    "last_seen": "2026-12-20T12:45:35.631662+00:00"
+    "last_seen": "2026-12-20T12:50:35.994145+00:00"
    },
    "fb_1785466|5": {
     "id": "fb_1785466|5",
@@ -340,7 +210,7 @@
      "rc": 0
     },
     "created": "2026-12-20T12:45:33.968382+00:00",
-    "last_seen": "2026-12-20T12:45:33.968382+00:00"
+    "last_seen": "2026-12-20T12:50:33.902420+00:00"
    },
    "fb_1798191|1": {
     "id": "fb_1798191|1",
@@ -366,7 +236,7 @@
      "rc": 0
     },
     "created": "2026-12-20T12:45:33.968382+00:00",
-    "last_seen": "2026-12-20T12:45:33.968382+00:00"
+    "last_seen": "2026-12-20T12:50:33.902617+00:00"
    },
    "fb_1850349|4": {
     "id": "fb_1850349|4",
@@ -392,7 +262,7 @@
      "rc": 0
     },
     "created": "2026-12-20T12:45:33.968382+00:00",
-    "last_seen": "2026-12-20T12:45:33.968382+00:00"
+    "last_seen": "2026-12-20T12:50:33.902652+00:00"
    },
    "fb_1813434|1": {
     "id": "fb_1813434|1",
@@ -418,7 +288,7 @@
      "rc": 0
     },
     "created": "2026-12-20T12:45:33.968382+00:00",
-    "last_seen": "2026-12-20T12:45:33.968382+00:00"
+    "last_seen": "2026-12-20T12:50:34.327922+00:00"
    },
    "fb_1812170|6": {
     "id": "fb_1812170|6",
@@ -444,7 +314,215 @@
      "rc": 1
     },
     "created": "2026-12-20T12:45:33.968382+00:00",
-    "last_seen": "2026-12-20T12:45:33.968382+00:00"
+    "last_seen": "2026-12-20T12:50:35.993998+00:00"
+   },
+   "fb_1850357|5": {
+    "id": "fb_1850357|5",
+    "mid": "fb_1850357",
+    "match": "Manchester City W - Everton W",
+    "league": "England FA Women’s Super League",
+    "minute0": 51,
+    "total0": 2,
+    "home0": 1,
+    "away0": 1,
+    "pressure": 34,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 51,
+     "updated_at": "2026-12-20T12:50:33.902248+00:00",
+     "xg": null,
+     "sot": 5,
+     "shots": 10,
+     "corners": 2,
+     "yc": 2,
+     "rc": 0
+    },
+    "created": "2026-12-20T12:50:33.902248+00:00",
+    "last_seen": "2026-12-20T12:50:33.902248+00:00"
+   },
+   "fb_1813433|2": {
+    "id": "fb_1813433|2",
+    "mid": "fb_1813433",
+    "match": "Darmstadt - Greuther Furth",
+    "league": "Germany 2. Bundesliga",
+    "minute0": 20,
+    "total0": 2,
+    "home0": 2,
+    "away0": 0,
+    "pressure": 68,
+    "band": "65-79",
+    "has_delta": true,
+    "is_signal": true,
+    "feat": {
+     "minute": 20,
+     "updated_at": "2026-12-20T12:50:33.902248+00:00",
+     "xg": null,
+     "sot": 4,
+     "shots": 5,
+     "corners": 2,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T12:50:33.902248+00:00",
+    "last_seen": "2026-12-20T12:50:33.902248+00:00"
+   },
+   "fb_1813429|2": {
+    "id": "fb_1813429|2",
+    "mid": "fb_1813429",
+    "match": "Hannover 96 - Kaiserslautern",
+    "league": "Germany 2. Bundesliga",
+    "minute0": 20,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 18,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 20,
+     "updated_at": "2026-12-20T12:50:33.902248+00:00",
+     "xg": null,
+     "sot": 1,
+     "shots": 2,
+     "corners": 0,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T12:50:33.902248+00:00",
+    "last_seen": "2026-12-20T12:50:33.902248+00:00"
+   },
+   "fb_1822640|2": {
+    "id": "fb_1822640|2",
+    "mid": "fb_1822640",
+    "match": "VfB Stuttgart II - 1. FC Saarbrucken",
+    "league": "Germany 3. Liga",
+    "minute0": 20,
+    "total0": 1,
+    "home0": 0,
+    "away0": 1,
+    "pressure": 0,
+    "band": "0-29",
+    "has_delta": false,
+    "is_signal": false,
+    "feat": {
+     "minute": 20,
+     "updated_at": "2026-12-20T12:50:33.902248+00:00",
+     "xg": null,
+     "sot": 0,
+     "shots": 0,
+     "corners": 0,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T12:50:33.902248+00:00",
+    "last_seen": "2026-12-20T12:50:33.902248+00:00"
+   },
+   "fb_1900705|6": {
+    "id": "fb_1900705|6",
+    "mid": "fb_1900705",
+    "match": "Sporting Club Delhi - Churchill Brothers",
+    "league": "India Super League",
+    "minute0": 61,
+    "total0": 1,
+    "home0": 0,
+    "away0": 1,
+    "pressure": 38,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 61,
+     "updated_at": "2026-12-20T12:50:33.902248+00:00",
+     "xg": null,
+     "sot": 5,
+     "shots": 15,
+     "corners": 3,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T12:50:33.902248+00:00",
+    "last_seen": "2026-12-20T12:50:33.902248+00:00"
+   },
+   "fb_1855406|6": {
+    "id": "fb_1855406|6",
+    "mid": "fb_1855406",
+    "match": "Desenzano - Cittadella",
+    "league": "Italy Serie C: Group A",
+    "minute0": 61,
+    "total0": 1,
+    "home0": 0,
+    "away0": 1,
+    "pressure": 42,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 61,
+     "updated_at": "2026-12-20T12:50:33.902248+00:00",
+     "xg": null,
+     "sot": 5,
+     "shots": 15,
+     "corners": 8,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T12:50:33.902248+00:00",
+    "last_seen": "2026-12-20T12:50:33.902248+00:00"
+   },
+   "fb_1855408|5": {
+    "id": "fb_1855408|5",
+    "mid": "fb_1855408",
+    "match": "Dolomiti Bellunesi - Pergolettese",
+    "league": "Italy Serie C: Group A",
+    "minute0": 52,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 16,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 52,
+     "updated_at": "2026-12-20T12:50:33.902248+00:00",
+     "xg": null,
+     "sot": 1,
+     "shots": 6,
+     "corners": 5,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T12:50:33.902248+00:00",
+    "last_seen": "2026-12-20T12:50:33.902248+00:00"
+   },
+   "fb_1856169|6": {
+    "id": "fb_1856169|6",
+    "mid": "fb_1856169",
+    "match": "Inter U23 - Casarano",
+    "league": "Italy Serie C: Group C",
+    "minute0": 60,
+    "total0": 3,
+    "home0": 3,
+    "away0": 0,
+    "pressure": 33,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 60,
+     "updated_at": "2026-12-20T12:50:33.902248+00:00",
+     "xg": null,
+     "sot": 3,
+     "shots": 11,
+     "corners": 3,
+     "yc": 4,
+     "rc": 0
+    },
+    "created": "2026-12-20T12:50:33.902248+00:00",
+    "last_seen": "2026-12-20T12:50:33.902248+00:00"
    }
   },
   "last_feat": {
@@ -569,12 +647,12 @@
     "rc": 1
    },
    "fb_1900705": {
-    "minute": 51,
-    "updated_at": "2026-12-20T12:40:37.128393+00:00",
+    "minute": 61,
+    "updated_at": "2026-12-20T12:50:33.902248+00:00",
     "xg": null,
-    "sot": 4,
-    "shots": 12,
-    "corners": 2,
+    "sot": 5,
+    "shots": 15,
+    "corners": 3,
     "yc": 1,
     "rc": 0
    },
@@ -589,31 +667,31 @@
     "rc": 0
    },
    "fb_1855406": {
-    "minute": 51,
-    "updated_at": "2026-12-20T12:40:37.128393+00:00",
+    "minute": 61,
+    "updated_at": "2026-12-20T12:50:33.902248+00:00",
     "xg": null,
     "sot": 5,
-    "shots": 14,
-    "corners": 5,
+    "shots": 15,
+    "corners": 8,
     "yc": 0,
     "rc": 0
    },
    "fb_1856169": {
-    "minute": 50,
-    "updated_at": "2026-12-20T12:40:37.128393+00:00",
+    "minute": 60,
+    "updated_at": "2026-12-20T12:50:33.902248+00:00",
     "xg": null,
-    "sot": 1,
-    "shots": 9,
-    "corners": 2,
-    "yc": 3,
+    "sot": 3,
+    "shots": 11,
+    "corners": 3,
+    "yc": 4,
     "rc": 0
    },
    "fb_1855408": {
-    "minute": 44,
-    "updated_at": "2026-12-20T12:25:28.050969+00:00",
+    "minute": 52,
+    "updated_at": "2026-12-20T12:50:33.902248+00:00",
     "xg": null,
     "sot": 1,
-    "shots": 5,
+    "shots": 6,
     "corners": 5,
     "yc": 1,
     "rc": 0
@@ -629,13 +707,13 @@
     "rc": 0
    },
    "fb_1850357": {
-    "minute": 41,
-    "updated_at": "2026-12-20T12:40:37.128393+00:00",
+    "minute": 51,
+    "updated_at": "2026-12-20T12:50:33.902248+00:00",
     "xg": null,
-    "sot": 4,
-    "shots": 9,
-    "corners": 1,
-    "yc": 1,
+    "sot": 5,
+    "shots": 10,
+    "corners": 2,
+    "yc": 2,
     "rc": 0
    },
    "fb_1809627": {
@@ -679,21 +757,21 @@
     "rc": 0
    },
    "fb_1813433": {
-    "minute": 10,
-    "updated_at": "2026-12-20T12:40:37.128393+00:00",
+    "minute": 20,
+    "updated_at": "2026-12-20T12:50:33.902248+00:00",
     "xg": null,
-    "sot": 1,
-    "shots": 1,
+    "sot": 4,
+    "shots": 5,
     "corners": 2,
     "yc": 0,
     "rc": 0
    },
    "fb_1813429": {
-    "minute": 11,
-    "updated_at": "2026-12-20T12:40:37.128393+00:00",
+    "minute": 20,
+    "updated_at": "2026-12-20T12:50:33.902248+00:00",
     "xg": null,
-    "sot": 0,
-    "shots": 1,
+    "sot": 1,
+    "shots": 2,
     "corners": 0,
     "yc": 0,
     "rc": 0
@@ -717,6 +795,16 @@
     "corners": 2,
     "yc": 1,
     "rc": 0
+   },
+   "fb_1822640": {
+    "minute": 20,
+    "updated_at": "2026-12-20T12:50:33.902248+00:00",
+    "xg": null,
+    "sot": 0,
+    "shots": 0,
+    "corners": 0,
+    "yc": 1,
+    "rc": 0
    }
   },
   "last_bucket": {
@@ -732,21 +820,22 @@
    "fb_1814547": 6,
    "fb_1790303": 6,
    "fb_1812170": 6,
-   "fb_1900705": 5,
+   "fb_1900705": 6,
    "fb_1785466": 5,
-   "fb_1855406": 5,
-   "fb_1856169": 5,
-   "fb_1855408": 4,
+   "fb_1855406": 6,
+   "fb_1856169": 6,
+   "fb_1855408": 5,
    "fb_1792893": 4,
-   "fb_1850357": 4,
+   "fb_1850357": 5,
    "fb_1809627": 4,
    "fb_1847102": 4,
    "fb_1850349": 4,
    "fb_1850518": 4,
-   "fb_1813433": 1,
-   "fb_1813429": 1,
+   "fb_1813433": 2,
+   "fb_1813429": 2,
    "fb_1798191": 1,
-   "fb_1813434": 1
+   "fb_1813434": 1,
+   "fb_1822640": 2
   },
   "meta": {
    "fb_1884877": {
@@ -773,6 +862,11 @@
     "count": 1,
     "last_min": 52,
     "last_seen": "2026-12-20T12:10:32.283836+00:00"
+   },
+   "fb_1813433": {
+    "count": 1,
+    "last_min": 20,
+    "last_seen": "2026-12-20T12:50:33.902248+00:00"
    }
   },
   "stats": {
@@ -782,15 +876,15 @@
      "g": 2
     },
     "30-49": {
-     "n": 40,
-     "g": 16
+     "n": 43,
+     "g": 19
     },
     "50-64": {
      "n": 11,
      "g": 4
     },
     "0-29": {
-     "n": 48,
+     "n": 50,
      "g": 20
     },
     "80+": {
@@ -808,20 +902,20 @@
      "g": 5
     },
     "3": {
-     "n": 21,
+     "n": 22,
      "g": 9
     },
     "4": {
-     "n": 17,
-     "g": 10
+     "n": 18,
+     "g": 11
     },
     "5": {
-     "n": 12,
-     "g": 5
+     "n": 14,
+     "g": 6
     },
     "6": {
-     "n": 10,
-     "g": 4
+     "n": 11,
+     "g": 5
     },
     "7": {
      "n": 1,
