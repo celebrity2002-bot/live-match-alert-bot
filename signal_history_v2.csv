@@ -290,3 +290,23 @@ date,match,league,minute0,score0,pressure,band,is_signal,xg,sot,shots,corners,yc
 2026-12-20 14:40,Dinamo Zagreb - Hajduk Split,Croatia HNL,23,0-0,22,0-29,0,,1,2,1,0,1,1,lost,
 2026-12-20 14:40,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,46,0-0,24,0-29,0,,1,3,7,0,0,1,won,53
 2026-12-20 14:40,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,47,0-0,4,0-29,0,,0,3,0,1,0,1,won,52
+2026-12-20 14:45,Nottingham Forest - Everton,England Premier League,31,0-0,43,30-49,0,0.81,2,5,4,0,0,1,won,46
+2026-12-20 14:45,Nottingham Forest - Everton,England Premier League,41,0-0,42,30-49,0,1.08,2,6,4,2,0,1,won,46
+2026-12-20 14:45,Sunderland - Crystal Palace,England Premier League,31,0-1,43,30-49,0,0.69,3,5,1,0,0,1,lost,
+2026-12-20 14:45,Rayo Vallecano - Malaga,Spain LaLiga,70,3-1,83,80+,0,1.92,10,20,11,4,0,1,won,85
+2026-12-20 14:45,Venezia - Monza,Italy Serie A,30,1-1,43,30-49,0,0.54,2,5,0,1,0,1,lost,
+2026-12-20 14:45,Cambuur - FC Groningen,Netherlands Eredivisie,44,0-0,27,0-29,0,,1,2,5,1,0,1,won,54
+2026-12-20 14:45,Feyenoord - FC Twente,Netherlands Eredivisie,44,1-0,34,30-49,0,,3,8,3,3,0,1,won,55
+2026-12-20 14:45,Feyenoord - FC Twente,Netherlands Eredivisie,50,1-0,23,0-29,0,,3,9,3,2,1,1,won,55
+2026-12-20 14:45,Liverpool W - Crystal Palace W,England FA Women’s Super League,31,1-0,94,80+,0,,8,12,4,0,0,1,lost,
+2026-12-20 14:45,West Ham United W - Birmingham City W,England FA Women’s Super League,31,0-0,29,0-29,0,,3,5,0,0,0,1,lost,
+2026-12-20 14:45,Catanzaro - S.S. Arezzo,Italy Serie B,25,0-1,37,30-49,0,,2,6,2,1,0,1,lost,
+2026-12-20 14:45,Newcastle United W - Watford W,England WSL 2,31,0-0,39,30-49,0,,1,5,7,0,0,1,won,42
+2026-12-20 14:45,Southampton W - Wolves W,England WSL 2,31,0-0,34,30-49,0,,2,3,4,0,0,1,won,46
+2026-12-20 14:45,Southampton W - Wolves W,England WSL 2,41,0-0,42,30-49,0,,4,6,4,0,0,1,won,46
+2026-12-20 14:45,Richards Bay - Siwelele F.C.,South Africa Premiership,45,1-0,45,30-49,0,,5,8,3,0,0,1,won,58
+2026-12-20 14:45,Richards Bay - Siwelele F.C.,South Africa Premiership,53,1-0,39,30-49,0,,6,10,3,0,0,1,won,58
+2026-12-20 14:45,Kisvarda FC - MTK Budapest,Hungary NB I,10,0-0,10,0-29,0,,0,1,1,0,0,0,unknown,29
+2026-12-20 14:45,Kisvarda FC - MTK Budapest,Hungary NB I,24,0-0,4,0-29,0,,0,1,1,1,0,1,won,29
+2026-12-20 14:45,Odisha FC - Kerala Blasters FC,India Super League,30,0-0,35,30-49,0,,2,4,3,0,0,1,lost,
+2026-12-20 14:45,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,53,1-0,57,50-64,0,,4,6,8,0,0,1,won,58
