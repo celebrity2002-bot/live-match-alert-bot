@@ -765,3 +765,6 @@ date,match,league,minute0,score0,pressure,band,is_signal,xg,sot,shots,corners,yc
 2026-12-20 20:30,Atalanta - Napoli,Italy Serie A,41,1-1,52,50-64,0,0.83,5,10,2,0,0,1,won,46
 2026-12-20 20:30,Lens - US Reipertswiller,France Coupe de France,19,1-0,35,30-49,0,,3,5,0,0,0,0,won,29
 2026-12-20 20:30,Lens - US Reipertswiller,France Coupe de France,24,1-0,33,30-49,0,,3,6,0,1,0,1,won,29
+2026-12-20 20:35,Deportivo A Coruna - Real Madrid,Spain LaLiga,20,0-1,89,80+,1,0.95,4,6,1,1,0,1,lost,
+2026-12-20 20:35,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,61,1-0,56,50-64,0,,4,13,12,1,0,1,lost,
+2026-12-20 20:35,Castellon - Granada,Spain LaLiga 2,19,0-0,27,0-29,0,,1,6,2,0,0,0,lost,
