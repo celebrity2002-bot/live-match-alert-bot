@@ -4,110 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1810801|4": {
-    "id": "fb_1810801|4",
-    "mid": "fb_1810801",
-    "match": "Getafe - Levante",
-    "league": "Spain LaLiga",
-    "minute0": 44,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 13,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 44,
-     "updated_at": "2026-12-20T18:15:34.124268+00:00",
-     "xg": 0.3,
-     "sot": 0,
-     "shots": 5,
-     "corners": 1,
-     "yc": 2,
-     "rc": 0
-    },
-    "created": "2026-12-20T18:15:34.124268+00:00",
-    "last_seen": "2026-12-20T18:45:57.552697+00:00"
-   },
-   "fb_1798188|4": {
-    "id": "fb_1798188|4",
-    "mid": "fb_1798188",
-    "match": "Union St.Gilloise - Club Brugge",
-    "league": "Belgium Belgian Pro League",
-    "minute0": 41,
-    "total0": 3,
-    "home0": 2,
-    "away0": 1,
-    "pressure": 46,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 41,
-     "updated_at": "2026-12-20T18:15:34.124268+00:00",
-     "xg": null,
-     "sot": 4,
-     "shots": 9,
-     "corners": 3,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T18:15:34.124268+00:00",
-    "last_seen": "2026-12-20T18:45:57.747928+00:00"
-   },
-   "fb_1811218|4": {
-    "id": "fb_1811218|4",
-    "mid": "fb_1811218",
-    "match": "FC Andorra - Cadiz",
-    "league": "Spain LaLiga 2",
-    "minute0": 43,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 44,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 43,
-     "updated_at": "2026-12-20T18:15:34.124268+00:00",
-     "xg": null,
-     "sot": 3,
-     "shots": 7,
-     "corners": 6,
-     "yc": 2,
-     "rc": 0
-    },
-    "created": "2026-12-20T18:15:34.124268+00:00",
-    "last_seen": "2026-12-20T18:45:58.138001+00:00"
-   },
-   "fb_1836646|4": {
-    "id": "fb_1836646|4",
-    "mid": "fb_1836646",
-    "match": "Aris - AEK Athens",
-    "league": "Greece Super League",
-    "minute0": 44,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 29,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 44,
-     "updated_at": "2026-12-20T18:15:34.124268+00:00",
-     "xg": null,
-     "sot": 3,
-     "shots": 7,
-     "corners": 4,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T18:15:34.124268+00:00",
-    "last_seen": "2026-12-20T18:45:58.138171+00:00"
-   },
    "fb_1816491|3": {
     "id": "fb_1816491|3",
     "mid": "fb_1816491",
@@ -132,59 +28,7 @@
      "rc": 0
     },
     "created": "2026-12-20T18:35:25.661867+00:00",
-    "last_seen": "2026-12-20T18:45:57.552737+00:00"
-   },
-   "fb_1813750|6": {
-    "id": "fb_1813750|6",
-    "mid": "fb_1813750",
-    "match": "Merida - CD Extremadura 1924",
-    "league": "Spain Primera Division RFEF: Group 1",
-    "minute0": 61,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 29,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 61,
-     "updated_at": "2026-12-20T18:35:25.661867+00:00",
-     "xg": null,
-     "sot": 3,
-     "shots": 9,
-     "corners": 4,
-     "yc": 4,
-     "rc": 0
-    },
-    "created": "2026-12-20T18:35:25.661867+00:00",
-    "last_seen": "2026-12-20T18:45:59.109221+00:00"
-   },
-   "fb_1810798|5": {
-    "id": "fb_1810798|5",
-    "mid": "fb_1810798",
-    "match": "Deportivo Alaves - Elche",
-    "league": "Spain LaLiga",
-    "minute0": 53,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 37,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 53,
-     "updated_at": "2026-12-20T18:40:32.311180+00:00",
-     "xg": 1.11,
-     "sot": 4,
-     "shots": 9,
-     "corners": 3,
-     "yc": 1,
-     "rc": 0
-    },
-    "created": "2026-12-20T18:40:32.311180+00:00",
-    "last_seen": "2026-12-20T18:45:57.552678+00:00"
+    "last_seen": "2026-12-20T18:50:34.080527+00:00"
    },
    "fb_1810801|5": {
     "id": "fb_1810801|5",
@@ -210,7 +54,7 @@
      "rc": 0
     },
     "created": "2026-12-20T18:40:32.311180+00:00",
-    "last_seen": "2026-12-20T18:45:57.552700+00:00"
+    "last_seen": "2026-12-20T18:50:33.677440+00:00"
    },
    "fb_1812788|1": {
     "id": "fb_1812788|1",
@@ -236,7 +80,7 @@
      "rc": 0
     },
     "created": "2026-12-20T18:40:32.311180+00:00",
-    "last_seen": "2026-12-20T18:45:57.552713+00:00"
+    "last_seen": "2026-12-20T18:50:33.888173+00:00"
    },
    "fb_1811218|5": {
     "id": "fb_1811218|5",
@@ -262,7 +106,7 @@
      "rc": 0
     },
     "created": "2026-12-20T18:40:32.311180+00:00",
-    "last_seen": "2026-12-20T18:45:58.138011+00:00"
+    "last_seen": "2026-12-20T18:50:34.080748+00:00"
    },
    "fb_1811225|5": {
     "id": "fb_1811225|5",
@@ -288,33 +132,7 @@
      "rc": 0
     },
     "created": "2026-12-20T18:40:32.311180+00:00",
-    "last_seen": "2026-12-20T18:45:58.138156+00:00"
-   },
-   "fb_1834811|5": {
-    "id": "fb_1834811|5",
-    "mid": "fb_1834811",
-    "match": "Mainz 05 - Bayer Leverkusen W",
-    "league": "Germany Frauen-Bundesliga",
-    "minute0": 53,
-    "total0": 1,
-    "home0": 0,
-    "away0": 1,
-    "pressure": 69,
-    "band": "65-79",
-    "has_delta": true,
-    "is_signal": true,
-    "feat": {
-     "minute": 53,
-     "updated_at": "2026-12-20T18:40:32.311180+00:00",
-     "xg": null,
-     "sot": 8,
-     "shots": 15,
-     "corners": 7,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T18:40:32.311180+00:00",
-    "last_seen": "2026-12-20T18:45:58.519444+00:00"
+    "last_seen": "2026-12-20T18:50:34.261288+00:00"
    },
    "fb_1822633|1": {
     "id": "fb_1822633|1",
@@ -340,7 +158,7 @@
      "rc": 0
     },
     "created": "2026-12-20T18:40:32.311180+00:00",
-    "last_seen": "2026-12-20T18:45:58.734434+00:00"
+    "last_seen": "2026-12-20T18:50:35.067900+00:00"
    },
    "fb_1813757|6": {
     "id": "fb_1813757|6",
@@ -366,7 +184,7 @@
      "rc": 0
     },
     "created": "2026-12-20T18:40:32.311180+00:00",
-    "last_seen": "2026-12-20T18:45:59.109251+00:00"
+    "last_seen": "2026-12-20T18:50:35.479433+00:00"
    },
    "fb_1816491|4": {
     "id": "fb_1816491|4",
@@ -392,7 +210,7 @@
      "rc": 0
     },
     "created": "2026-12-20T18:45:57.552314+00:00",
-    "last_seen": "2026-12-20T18:45:57.552314+00:00"
+    "last_seen": "2026-12-20T18:50:34.080534+00:00"
    },
    "fb_1798188|5": {
     "id": "fb_1798188|5",
@@ -418,7 +236,7 @@
      "rc": 0
     },
     "created": "2026-12-20T18:45:57.552314+00:00",
-    "last_seen": "2026-12-20T18:45:57.552314+00:00"
+    "last_seen": "2026-12-20T18:50:34.080672+00:00"
    },
    "fb_1798195|3": {
     "id": "fb_1798195|3",
@@ -444,7 +262,7 @@
      "rc": 0
     },
     "created": "2026-12-20T18:45:57.552314+00:00",
-    "last_seen": "2026-12-20T18:45:57.552314+00:00"
+    "last_seen": "2026-12-20T18:50:34.080687+00:00"
    },
    "fb_1836646|5": {
     "id": "fb_1836646|5",
@@ -470,7 +288,7 @@
      "rc": 0
     },
     "created": "2026-12-20T18:45:57.552314+00:00",
-    "last_seen": "2026-12-20T18:45:57.552314+00:00"
+    "last_seen": "2026-12-20T18:50:34.482770+00:00"
    },
    "fb_1807352|4": {
     "id": "fb_1807352|4",
@@ -496,7 +314,7 @@
      "rc": 0
     },
     "created": "2026-12-20T18:45:57.552314+00:00",
-    "last_seen": "2026-12-20T18:45:57.552314+00:00"
+    "last_seen": "2026-12-20T18:50:34.651349+00:00"
    },
    "fb_1813757|7": {
     "id": "fb_1813757|7",
@@ -522,7 +340,241 @@
      "rc": 0
     },
     "created": "2026-12-20T18:45:57.552314+00:00",
-    "last_seen": "2026-12-20T18:45:57.552314+00:00"
+    "last_seen": "2026-12-20T18:50:35.479436+00:00"
+   },
+   "fb_1810798|6": {
+    "id": "fb_1810798|6",
+    "mid": "fb_1810798",
+    "match": "Deportivo Alaves - Elche",
+    "league": "Spain LaLiga",
+    "minute0": 63,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 58,
+    "band": "50-64",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 63,
+     "updated_at": "2026-12-20T18:50:33.492649+00:00",
+     "xg": 2.05,
+     "sot": 5,
+     "shots": 11,
+     "corners": 4,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T18:50:33.492649+00:00",
+    "last_seen": "2026-12-20T18:50:33.492649+00:00"
+   },
+   "fb_1810801|6": {
+    "id": "fb_1810801|6",
+    "mid": "fb_1810801",
+    "match": "Getafe - Levante",
+    "league": "Spain LaLiga",
+    "minute0": 60,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 22,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 60,
+     "updated_at": "2026-12-20T18:50:33.492649+00:00",
+     "xg": 0.39999999999999997,
+     "sot": 1,
+     "shots": 7,
+     "corners": 2,
+     "yc": 4,
+     "rc": 0
+    },
+    "created": "2026-12-20T18:50:33.492649+00:00",
+    "last_seen": "2026-12-20T18:50:33.492649+00:00"
+   },
+   "fb_1812788|2": {
+    "id": "fb_1812788|2",
+    "mid": "fb_1812788",
+    "match": "Schalke 04 - Borussia M'gladbach",
+    "league": "Germany Bundesliga",
+    "minute0": 20,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 54,
+    "band": "50-64",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 20,
+     "updated_at": "2026-12-20T18:50:33.492649+00:00",
+     "xg": 0.19,
+     "sot": 2,
+     "shots": 3,
+     "corners": 5,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T18:50:33.492649+00:00",
+    "last_seen": "2026-12-20T18:50:33.492649+00:00"
+   },
+   "fb_1811218|6": {
+    "id": "fb_1811218|6",
+    "mid": "fb_1811218",
+    "match": "FC Andorra - Cadiz",
+    "league": "Spain LaLiga 2",
+    "minute0": 62,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 30,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 62,
+     "updated_at": "2026-12-20T18:50:33.492649+00:00",
+     "xg": null,
+     "sot": 3,
+     "shots": 12,
+     "corners": 7,
+     "yc": 3,
+     "rc": 0
+    },
+    "created": "2026-12-20T18:50:33.492649+00:00",
+    "last_seen": "2026-12-20T18:50:33.492649+00:00"
+   },
+   "fb_1811225|6": {
+    "id": "fb_1811225|6",
+    "mid": "fb_1811225",
+    "match": "Sporting Gijon - Leganes",
+    "league": "Spain LaLiga 2",
+    "minute0": 62,
+    "total0": 2,
+    "home0": 2,
+    "away0": 0,
+    "pressure": 46,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 62,
+     "updated_at": "2026-12-20T18:50:33.492649+00:00",
+     "xg": null,
+     "sot": 4,
+     "shots": 9,
+     "corners": 5,
+     "yc": 2,
+     "rc": 0
+    },
+    "created": "2026-12-20T18:50:33.492649+00:00",
+    "last_seen": "2026-12-20T18:50:33.492649+00:00"
+   },
+   "fb_1836646|6": {
+    "id": "fb_1836646|6",
+    "mid": "fb_1836646",
+    "match": "Aris - AEK Athens",
+    "league": "Greece Super League",
+    "minute0": 60,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 20,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 60,
+     "updated_at": "2026-12-20T18:50:33.492649+00:00",
+     "xg": null,
+     "sot": 4,
+     "shots": 8,
+     "corners": 4,
+     "yc": 2,
+     "rc": 0
+    },
+    "created": "2026-12-20T18:50:33.492649+00:00",
+    "last_seen": "2026-12-20T18:50:33.492649+00:00"
+   },
+   "fb_1834811|6": {
+    "id": "fb_1834811|6",
+    "mid": "fb_1834811",
+    "match": "Mainz 05 - Bayer Leverkusen W",
+    "league": "Germany Frauen-Bundesliga",
+    "minute0": 63,
+    "total0": 2,
+    "home0": 1,
+    "away0": 1,
+    "pressure": 58,
+    "band": "50-64",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 63,
+     "updated_at": "2026-12-20T18:50:33.492649+00:00",
+     "xg": null,
+     "sot": 10,
+     "shots": 18,
+     "corners": 7,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T18:50:33.492649+00:00",
+    "last_seen": "2026-12-20T18:50:33.492649+00:00"
+   },
+   "fb_1822633|2": {
+    "id": "fb_1822633|2",
+    "mid": "fb_1822633",
+    "match": "Fortuna Dusseldorf - RW Essen",
+    "league": "Germany 3. Liga",
+    "minute0": 21,
+    "total0": 1,
+    "home0": 0,
+    "away0": 1,
+    "pressure": 3,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 21,
+     "updated_at": "2026-12-20T18:50:33.492649+00:00",
+     "xg": null,
+     "sot": 0,
+     "shots": 0,
+     "corners": 1,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T18:50:33.492649+00:00",
+    "last_seen": "2026-12-20T18:50:33.492649+00:00"
+   },
+   "fb_1800694|3": {
+    "id": "fb_1800694|3",
+    "mid": "fb_1800694",
+    "match": "Hapoel Beer Sheva - Hapoel Ramat Gan",
+    "league": "Israel Premier League",
+    "minute0": 32,
+    "total0": 2,
+    "home0": 1,
+    "away0": 1,
+    "pressure": 52,
+    "band": "50-64",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 32,
+     "updated_at": "2026-12-20T18:50:33.492649+00:00",
+     "xg": null,
+     "sot": 5,
+     "shots": 5,
+     "corners": 4,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T18:50:33.492649+00:00",
+    "last_seen": "2026-12-20T18:50:33.492649+00:00"
    }
   },
   "last_feat": {
@@ -1617,33 +1669,33 @@
     "rc": 0
    },
    "fb_1810798": {
-    "minute": 53,
-    "updated_at": "2026-12-20T18:40:32.311180+00:00",
-    "xg": 1.11,
-    "sot": 4,
-    "shots": 9,
-    "corners": 3,
+    "minute": 63,
+    "updated_at": "2026-12-20T18:50:33.492649+00:00",
+    "xg": 2.05,
+    "sot": 5,
+    "shots": 11,
+    "corners": 4,
     "yc": 1,
     "rc": 0
    },
    "fb_1811225": {
-    "minute": 53,
-    "updated_at": "2026-12-20T18:40:32.311180+00:00",
+    "minute": 62,
+    "updated_at": "2026-12-20T18:50:33.492649+00:00",
     "xg": null,
-    "sot": 2,
-    "shots": 5,
-    "corners": 3,
+    "sot": 4,
+    "shots": 9,
+    "corners": 5,
     "yc": 2,
     "rc": 0
    },
    "fb_1810801": {
-    "minute": 50,
-    "updated_at": "2026-12-20T18:40:32.311180+00:00",
-    "xg": 0.3,
-    "sot": 0,
-    "shots": 5,
-    "corners": 1,
-    "yc": 3,
+    "minute": 60,
+    "updated_at": "2026-12-20T18:50:33.492649+00:00",
+    "xg": 0.39999999999999997,
+    "sot": 1,
+    "shots": 7,
+    "corners": 2,
+    "yc": 4,
     "rc": 0
    },
    "fb_1798188": {
@@ -1657,18 +1709,18 @@
     "rc": 0
    },
    "fb_1811218": {
-    "minute": 51,
-    "updated_at": "2026-12-20T18:40:32.311180+00:00",
+    "minute": 62,
+    "updated_at": "2026-12-20T18:50:33.492649+00:00",
     "xg": null,
     "sot": 3,
-    "shots": 8,
+    "shots": 12,
     "corners": 7,
     "yc": 3,
     "rc": 0
    },
    "fb_1836646": {
-    "minute": 55,
-    "updated_at": "2026-12-20T18:45:57.552314+00:00",
+    "minute": 60,
+    "updated_at": "2026-12-20T18:50:33.492649+00:00",
     "xg": null,
     "sot": 4,
     "shots": 8,
@@ -1677,13 +1729,13 @@
     "rc": 0
    },
    "fb_1834811": {
-    "minute": 53,
-    "updated_at": "2026-12-20T18:40:32.311180+00:00",
+    "minute": 63,
+    "updated_at": "2026-12-20T18:50:33.492649+00:00",
     "xg": null,
-    "sot": 8,
-    "shots": 15,
+    "sot": 10,
+    "shots": 18,
     "corners": 7,
-    "yc": 0,
+    "yc": 1,
     "rc": 0
    },
    "fb_1816491": {
@@ -1717,28 +1769,28 @@
     "rc": 0
    },
    "fb_1800694": {
-    "minute": 22,
-    "updated_at": "2026-12-20T18:40:32.311180+00:00",
+    "minute": 32,
+    "updated_at": "2026-12-20T18:50:33.492649+00:00",
     "xg": null,
-    "sot": 3,
-    "shots": 3,
+    "sot": 5,
+    "shots": 5,
     "corners": 4,
     "yc": 1,
     "rc": 0
    },
    "fb_1812788": {
-    "minute": 10,
-    "updated_at": "2026-12-20T18:40:32.311180+00:00",
-    "xg": 0.02,
-    "sot": 1,
-    "shots": 1,
-    "corners": 2,
-    "yc": 0,
+    "minute": 20,
+    "updated_at": "2026-12-20T18:50:33.492649+00:00",
+    "xg": 0.19,
+    "sot": 2,
+    "shots": 3,
+    "corners": 5,
+    "yc": 1,
     "rc": 0
    },
    "fb_1822633": {
-    "minute": 11,
-    "updated_at": "2026-12-20T18:40:32.311180+00:00",
+    "minute": 21,
+    "updated_at": "2026-12-20T18:50:33.492649+00:00",
     "xg": null,
     "sot": 0,
     "shots": 0,
@@ -1857,19 +1909,19 @@
    "fb_1814552": 6,
    "fb_1813757": 7,
    "fb_1813750": 6,
-   "fb_1810798": 5,
-   "fb_1811225": 5,
-   "fb_1810801": 5,
+   "fb_1810798": 6,
+   "fb_1811225": 6,
+   "fb_1810801": 6,
    "fb_1798188": 5,
-   "fb_1811218": 5,
-   "fb_1836646": 5,
-   "fb_1834811": 5,
+   "fb_1811218": 6,
+   "fb_1836646": 6,
+   "fb_1834811": 6,
    "fb_1816491": 4,
    "fb_1807352": 4,
    "fb_1798195": 3,
-   "fb_1800694": 2,
-   "fb_1812788": 1,
-   "fb_1822633": 1
+   "fb_1800694": 3,
+   "fb_1812788": 2,
+   "fb_1822633": 2
   },
   "meta": {
    "fb_1821085": {
@@ -1996,19 +2048,19 @@
   "stats": {
    "band": {
     "65-79": {
-     "n": 29,
-     "g": 13
+     "n": 30,
+     "g": 14
     },
     "30-49": {
-     "n": 257,
-     "g": 117
+     "n": 260,
+     "g": 118
     },
     "50-64": {
      "n": 91,
      "g": 41
     },
     "0-29": {
-     "n": 282,
+     "n": 285,
      "g": 100
     },
     "80+": {
@@ -2030,15 +2082,15 @@
      "g": 40
     },
     "4": {
-     "n": 113,
+     "n": 117,
      "g": 60
     },
     "5": {
-     "n": 106,
-     "g": 50
+     "n": 108,
+     "g": 52
     },
     "6": {
-     "n": 101,
+     "n": 102,
      "g": 42
     },
     "7": {
@@ -2047,8 +2099,8 @@
     }
    },
    "signal": {
-    "n": 30,
-    "g": 11
+    "n": 31,
+    "g": 12
    },
    "signal_min": {
     "1": {
@@ -2056,8 +2108,8 @@
      "g": 2
     },
     "5": {
-     "n": 7,
-     "g": 3
+     "n": 8,
+     "g": 4
     },
     "2": {
      "n": 6,
