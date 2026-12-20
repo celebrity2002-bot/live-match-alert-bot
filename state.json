@@ -28,7 +28,33 @@
      "rc": 0
     },
     "created": "2026-12-20T09:15:35.966540+00:00",
-    "last_seen": "2026-12-20T09:15:35.966540+00:00"
+    "last_seen": "2026-12-20T09:20:36.205226+00:00"
+   },
+   "fb_1843517|6": {
+    "id": "fb_1843517|6",
+    "mid": "fb_1843517",
+    "match": "Adelaide United - Newcastle Jets",
+    "league": "Australia A-League",
+    "minute0": 63,
+    "total0": 1,
+    "home0": 0,
+    "away0": 1,
+    "pressure": 38,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 63,
+     "updated_at": "2026-12-20T09:20:36.048091+00:00",
+     "xg": null,
+     "sot": 4,
+     "shots": 10,
+     "corners": 12,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T09:20:36.048091+00:00",
+    "last_seen": "2026-12-20T09:20:36.048091+00:00"
    }
   },
   "last_feat": {
@@ -53,13 +79,13 @@
     "rc": 0
    },
    "fb_1843517": {
-    "minute": 53,
-    "updated_at": "2026-12-20T09:10:36.244207+00:00",
+    "minute": 63,
+    "updated_at": "2026-12-20T09:20:36.048091+00:00",
     "xg": null,
-    "sot": 3,
-    "shots": 9,
-    "corners": 11,
-    "yc": 0,
+    "sot": 4,
+    "shots": 10,
+    "corners": 12,
+    "yc": 1,
     "rc": 0
    },
    "fb_1840015": {
@@ -76,7 +102,7 @@
   "last_bucket": {
    "fb_1884877": 6,
    "fb_1884878": 6,
-   "fb_1843517": 5,
+   "fb_1843517": 6,
    "fb_1840015": 1
   },
   "meta": {
