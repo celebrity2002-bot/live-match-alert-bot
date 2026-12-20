@@ -4,32 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1912728|4": {
-    "id": "fb_1912728|4",
-    "mid": "fb_1912728",
-    "match": "Wiliete Benguela - FC Nouadhibou",
-    "league": "Africa CAF Champions League: Group A",
-    "minute0": 41,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 26,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 41,
-     "updated_at": "2026-12-20T16:40:43.713815+00:00",
-     "xg": null,
-     "sot": 1,
-     "shots": 7,
-     "corners": 3,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T16:40:43.713815+00:00",
-    "last_seen": "2026-12-20T17:10:35.112747+00:00"
-   },
    "fb_1912776|4": {
     "id": "fb_1912776|4",
     "mid": "fb_1912776",
@@ -54,7 +28,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
+    "last_seen": "2026-12-20T17:15:35.726285+00:00"
    },
    "fb_1825393|4": {
     "id": "fb_1825393|4",
@@ -80,59 +54,33 @@
      "rc": 0
     },
     "created": "2026-12-20T16:45:33.519884+00:00",
-    "last_seen": "2026-12-20T17:10:39.725805+00:00"
+    "last_seen": "2026-12-20T17:15:39.010028+00:00"
    },
    "fb_1912776|5": {
     "id": "fb_1912776|5",
     "mid": "fb_1912776",
     "match": "Al Ahly - Raja Casablanca",
     "league": "Africa Confederation Cup: Group A",
-    "minute0": 50,
+    "minute0": 51,
     "total0": 0,
     "home0": 0,
     "away0": 0,
-    "pressure": 56,
-    "band": "50-64",
+    "pressure": 25,
+    "band": "0-29",
     "has_delta": true,
     "is_signal": false,
     "feat": {
-     "minute": 50,
-     "updated_at": "2026-12-20T16:50:37.603480+00:00",
+     "minute": 51,
+     "updated_at": "2026-12-20T17:15:34.672854+00:00",
      "xg": null,
      "sot": 4,
      "shots": 6,
      "corners": 6,
-     "yc": 3,
+     "yc": 4,
      "rc": 0
     },
-    "created": "2026-12-20T16:50:37.603480+00:00",
-    "last_seen": "2026-12-20T17:10:35.570661+00:00"
-   },
-   "fb_1812787|3": {
-    "id": "fb_1812787|3",
-    "mid": "fb_1812787",
-    "match": "Union Berlin - Hoffenheim",
-    "league": "Germany Bundesliga",
-    "minute0": 31,
-    "total0": 2,
-    "home0": 0,
-    "away0": 2,
-    "pressure": 64,
-    "band": "50-64",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 31,
-     "updated_at": "2026-12-20T17:00:59.030174+00:00",
-     "xg": 1.45,
-     "sot": 4,
-     "shots": 7,
-     "corners": 0,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T17:00:59.030174+00:00",
-    "last_seen": "2026-12-20T17:10:32.988437+00:00"
+    "created": "2026-12-20T17:15:34.672854+00:00",
+    "last_seen": "2026-12-20T17:15:34.672854+00:00"
    },
    "fb_1924285|3": {
     "id": "fb_1924285|3",
@@ -158,7 +106,7 @@
      "rc": 1
     },
     "created": "2026-12-20T17:00:59.030174+00:00",
-    "last_seen": "2026-12-20T17:10:33.938800+00:00"
+    "last_seen": "2026-12-20T17:15:34.673326+00:00"
    },
    "fb_1845194|4": {
     "id": "fb_1845194|4",
@@ -184,33 +132,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:00:59.030174+00:00",
-    "last_seen": "2026-12-20T17:10:34.891864+00:00"
-   },
-   "fb_1836637|3": {
-    "id": "fb_1836637|3",
-    "mid": "fb_1836637",
-    "match": "OFI Crete - Kalamata",
-    "league": "Greece Super League",
-    "minute0": 31,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 23,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 31,
-     "updated_at": "2026-12-20T17:00:59.030174+00:00",
-     "xg": null,
-     "sot": 1,
-     "shots": 5,
-     "corners": 4,
-     "yc": 1,
-     "rc": 0
-    },
-    "created": "2026-12-20T17:00:59.030174+00:00",
-    "last_seen": "2026-12-20T17:10:34.892091+00:00"
+    "last_seen": "2026-12-20T17:15:35.726047+00:00"
    },
    "fb_1822637|7": {
     "id": "fb_1822637|7",
@@ -236,85 +158,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:00:59.030174+00:00",
-    "last_seen": "2026-12-20T17:10:35.846984+00:00"
-   },
-   "fb_1809615|3": {
-    "id": "fb_1809615|3",
-    "mid": "fb_1809615",
-    "match": "Puskas FC Academy - Zalaegerszeg",
-    "league": "Hungary NB I",
-    "minute0": 30,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 37,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 30,
-     "updated_at": "2026-12-20T17:00:59.030174+00:00",
-     "xg": null,
-     "sot": 2,
-     "shots": 4,
-     "corners": 4,
-     "yc": 1,
-     "rc": 0
-    },
-    "created": "2026-12-20T17:00:59.030174+00:00",
-    "last_seen": "2026-12-20T17:10:35.847000+00:00"
-   },
-   "fb_1855410|3": {
-    "id": "fb_1855410|3",
-    "mid": "fb_1855410",
-    "match": "Treviso - Carpi",
-    "league": "Italy Serie C: Group A",
-    "minute0": 31,
-    "total0": 1,
-    "home0": 0,
-    "away0": 1,
-    "pressure": 47,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 31,
-     "updated_at": "2026-12-20T17:00:59.030174+00:00",
-     "xg": null,
-     "sot": 4,
-     "shots": 7,
-     "corners": 4,
-     "yc": 1,
-     "rc": 0
-    },
-    "created": "2026-12-20T17:00:59.030174+00:00",
-    "last_seen": "2026-12-20T17:10:36.453744+00:00"
-   },
-   "fb_1855787|3": {
-    "id": "fb_1855787|3",
-    "mid": "fb_1855787",
-    "match": "Guidonia Montecelio - Ravenna",
-    "league": "Italy Serie C: Group B",
-    "minute0": 31,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 21,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 31,
-     "updated_at": "2026-12-20T17:00:59.030174+00:00",
-     "xg": null,
-     "sot": 2,
-     "shots": 4,
-     "corners": 0,
-     "yc": 2,
-     "rc": 0
-    },
-    "created": "2026-12-20T17:00:59.030174+00:00",
-    "last_seen": "2026-12-20T17:10:36.653530+00:00"
+    "last_seen": "2026-12-20T17:15:36.341285+00:00"
    },
    "fb_1924267|3": {
     "id": "fb_1924267|3",
@@ -340,7 +184,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:05:27.759444+00:00",
-    "last_seen": "2026-12-20T17:10:34.198466+00:00"
+    "last_seen": "2026-12-20T17:15:35.267256+00:00"
    },
    "fb_1790296|6": {
     "id": "fb_1790296|6",
@@ -366,7 +210,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:05:27.759444+00:00",
-    "last_seen": "2026-12-20T17:10:34.198529+00:00"
+    "last_seen": "2026-12-20T17:15:35.475739+00:00"
    },
    "fb_1793720|4": {
     "id": "fb_1793720|4",
@@ -392,33 +236,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
-   },
-   "fb_1812787|4": {
-    "id": "fb_1812787|4",
-    "mid": "fb_1812787",
-    "match": "Union Berlin - Hoffenheim",
-    "league": "Germany Bundesliga",
-    "minute0": 41,
-    "total0": 2,
-    "home0": 0,
-    "away0": 2,
-    "pressure": 52,
-    "band": "50-64",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 41,
-     "updated_at": "2026-12-20T17:10:32.725556+00:00",
-     "xg": 1.45,
-     "sot": 4,
-     "shots": 7,
-     "corners": 1,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
+    "last_seen": "2026-12-20T17:15:34.673009+00:00"
    },
    "fb_1785469|1": {
     "id": "fb_1785469|1",
@@ -444,33 +262,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
-   },
-   "fb_1924273|4": {
-    "id": "fb_1924273|4",
-    "mid": "fb_1924273",
-    "match": "Bressuire - Genets Anglet",
-    "league": "France Coupe de France",
-    "minute0": 40,
-    "total0": 1,
-    "home0": 0,
-    "away0": 1,
-    "pressure": 30,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 40,
-     "updated_at": "2026-12-20T17:10:32.725556+00:00",
-     "xg": null,
-     "sot": 2,
-     "shots": 6,
-     "corners": 3,
-     "yc": 0,
-     "rc": 0
-    },
-    "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
+    "last_seen": "2026-12-20T17:15:34.673233+00:00"
    },
    "fb_1821099|5": {
     "id": "fb_1821099|5",
@@ -496,7 +288,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
+    "last_seen": "2026-12-20T17:15:35.726001+00:00"
    },
    "fb_1836637|4": {
     "id": "fb_1836637|4",
@@ -522,7 +314,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
+    "last_seen": "2026-12-20T17:15:35.726173+00:00"
    },
    "fb_1912728|5": {
     "id": "fb_1912728|5",
@@ -548,7 +340,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
+    "last_seen": "2026-12-20T17:15:35.726251+00:00"
    },
    "fb_1912753|5": {
     "id": "fb_1912753|5",
@@ -574,7 +366,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
+    "last_seen": "2026-12-20T17:15:35.726272+00:00"
    },
    "fb_1809615|4": {
     "id": "fb_1809615|4",
@@ -600,7 +392,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
+    "last_seen": "2026-12-20T17:15:36.341378+00:00"
    },
    "fb_1855413|4": {
     "id": "fb_1855413|4",
@@ -626,7 +418,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
+    "last_seen": "2026-12-20T17:15:36.341401+00:00"
    },
    "fb_1855410|4": {
     "id": "fb_1855410|4",
@@ -652,7 +444,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
+    "last_seen": "2026-12-20T17:15:36.341468+00:00"
    },
    "fb_1855787|4": {
     "id": "fb_1855787|4",
@@ -678,7 +470,7 @@
      "rc": 0
     },
     "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
+    "last_seen": "2026-12-20T17:15:36.341543+00:00"
    },
    "fb_1856170|4": {
     "id": "fb_1856170|4",
@@ -704,7 +496,163 @@
      "rc": 0
     },
     "created": "2026-12-20T17:10:32.725556+00:00",
-    "last_seen": "2026-12-20T17:10:32.725556+00:00"
+    "last_seen": "2026-12-20T17:15:36.341563+00:00"
+   },
+   "fb_1924285|4": {
+    "id": "fb_1924285|4",
+    "mid": "fb_1924285",
+    "match": "FC Fleury 91 - Concarneau",
+    "league": "France Coupe de France",
+    "minute0": 44,
+    "total0": 1,
+    "home0": 0,
+    "away0": 1,
+    "pressure": 24,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 44,
+     "updated_at": "2026-12-20T17:15:34.672854+00:00",
+     "xg": null,
+     "sot": 3,
+     "shots": 5,
+     "corners": 3,
+     "yc": 0,
+     "rc": 1
+    },
+    "created": "2026-12-20T17:15:34.672854+00:00",
+    "last_seen": "2026-12-20T17:15:34.672854+00:00"
+   },
+   "fb_1924269|4": {
+    "id": "fb_1924269|4",
+    "mid": "fb_1924269",
+    "match": "Riviera - AS Monaco",
+    "league": "France Coupe de France",
+    "minute0": 44,
+    "total0": 4,
+    "home0": 0,
+    "away0": 4,
+    "pressure": 72,
+    "band": "65-79",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 44,
+     "updated_at": "2026-12-20T17:15:34.672854+00:00",
+     "xg": null,
+     "sot": 9,
+     "shots": 10,
+     "corners": 7,
+     "yc": 2,
+     "rc": 0
+    },
+    "created": "2026-12-20T17:15:34.672854+00:00",
+    "last_seen": "2026-12-20T17:15:34.672854+00:00"
+   },
+   "fb_1924267|4": {
+    "id": "fb_1924267|4",
+    "mid": "fb_1924267",
+    "match": "US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01",
+    "league": "France Coupe de France",
+    "minute0": 44,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 22,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 44,
+     "updated_at": "2026-12-20T17:15:34.672854+00:00",
+     "xg": null,
+     "sot": 1,
+     "shots": 7,
+     "corners": 6,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T17:15:34.672854+00:00",
+    "last_seen": "2026-12-20T17:15:34.672854+00:00"
+   },
+   "fb_1912806|5": {
+    "id": "fb_1912806|5",
+    "mid": "fb_1912806",
+    "match": "AS Real Bamako - Black Bulls Maputo",
+    "league": "Africa Confederation Cup: Group D",
+    "minute0": 54,
+    "total0": 2,
+    "home0": 0,
+    "away0": 2,
+    "pressure": 46,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 54,
+     "updated_at": "2026-12-20T17:15:34.672854+00:00",
+     "xg": null,
+     "sot": 4,
+     "shots": 13,
+     "corners": 3,
+     "yc": 1,
+     "rc": 0
+    },
+    "created": "2026-12-20T17:15:34.672854+00:00",
+    "last_seen": "2026-12-20T17:15:34.672854+00:00"
+   },
+   "fb_1848434|1": {
+    "id": "fb_1848434|1",
+    "mid": "fb_1848434",
+    "match": "AEL Limassol - APOEL Nicosia",
+    "league": "Cyprus 1st Division",
+    "minute0": 13,
+    "total0": 2,
+    "home0": 2,
+    "away0": 0,
+    "pressure": 51,
+    "band": "50-64",
+    "has_delta": false,
+    "is_signal": false,
+    "feat": {
+     "minute": 13,
+     "updated_at": "2026-12-20T17:15:34.672854+00:00",
+     "xg": null,
+     "sot": 3,
+     "shots": 3,
+     "corners": 1,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T17:15:34.672854+00:00",
+    "last_seen": "2026-12-20T17:15:34.672854+00:00"
+   },
+   "fb_1814552|1": {
+    "id": "fb_1814552|1",
+    "mid": "fb_1814552",
+    "match": "CE Europa - Gimnastic",
+    "league": "Spain Primera Division RFEF: Group 2",
+    "minute0": 13,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 22,
+    "band": "0-29",
+    "has_delta": false,
+    "is_signal": false,
+    "feat": {
+     "minute": 13,
+     "updated_at": "2026-12-20T17:15:34.672854+00:00",
+     "xg": null,
+     "sot": 0,
+     "shots": 0,
+     "corners": 4,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T17:15:34.672854+00:00",
+    "last_seen": "2026-12-20T17:15:34.672854+00:00"
    }
   },
   "last_feat": {
@@ -1579,23 +1527,23 @@
     "rc": 0
    },
    "fb_1912776": {
-    "minute": 46,
-    "updated_at": "2026-12-20T17:10:32.725556+00:00",
+    "minute": 51,
+    "updated_at": "2026-12-20T17:15:34.672854+00:00",
     "xg": null,
     "sot": 4,
     "shots": 6,
     "corners": 6,
-    "yc": 3,
+    "yc": 4,
     "rc": 0
    },
    "fb_1912806": {
-    "minute": 41,
-    "updated_at": "2026-12-20T16:40:43.713815+00:00",
+    "minute": 54,
+    "updated_at": "2026-12-20T17:15:34.672854+00:00",
     "xg": null,
-    "sot": 1,
-    "shots": 6,
-    "corners": 2,
-    "yc": 0,
+    "sot": 4,
+    "shots": 13,
+    "corners": 3,
+    "yc": 1,
     "rc": 0
    },
    "fb_1821099": {
@@ -1719,31 +1667,31 @@
     "rc": 0
    },
    "fb_1924285": {
-    "minute": 30,
-    "updated_at": "2026-12-20T17:00:59.030174+00:00",
+    "minute": 44,
+    "updated_at": "2026-12-20T17:15:34.672854+00:00",
     "xg": null,
-    "sot": 2,
-    "shots": 4,
+    "sot": 3,
+    "shots": 5,
     "corners": 3,
     "yc": 0,
     "rc": 1
    },
    "fb_1924269": {
-    "minute": 30,
-    "updated_at": "2026-12-20T17:00:59.030174+00:00",
+    "minute": 44,
+    "updated_at": "2026-12-20T17:15:34.672854+00:00",
     "xg": null,
-    "sot": 6,
-    "shots": 7,
-    "corners": 4,
-    "yc": 0,
+    "sot": 9,
+    "shots": 10,
+    "corners": 7,
+    "yc": 2,
     "rc": 0
    },
    "fb_1924267": {
-    "minute": 33,
-    "updated_at": "2026-12-20T17:05:27.759444+00:00",
+    "minute": 44,
+    "updated_at": "2026-12-20T17:15:34.672854+00:00",
     "xg": null,
     "sot": 1,
-    "shots": 5,
+    "shots": 7,
     "corners": 6,
     "yc": 0,
     "rc": 0
@@ -1755,6 +1703,26 @@
     "sot": 0,
     "shots": 1,
     "corners": 0,
+    "yc": 0,
+    "rc": 0
+   },
+   "fb_1848434": {
+    "minute": 13,
+    "updated_at": "2026-12-20T17:15:34.672854+00:00",
+    "xg": null,
+    "sot": 3,
+    "shots": 3,
+    "corners": 1,
+    "yc": 0,
+    "rc": 0
+   },
+   "fb_1814552": {
+    "minute": 13,
+    "updated_at": "2026-12-20T17:15:34.672854+00:00",
+    "xg": null,
+    "sot": 0,
+    "shots": 0,
+    "corners": 4,
     "yc": 0,
     "rc": 0
    }
@@ -1847,8 +1815,8 @@
    "fb_1790296": 6,
    "fb_1912728": 5,
    "fb_1912753": 5,
-   "fb_1912776": 4,
-   "fb_1912806": 4,
+   "fb_1912776": 5,
+   "fb_1912806": 5,
    "fb_1821099": 5,
    "fb_1845194": 4,
    "fb_1825393": 4,
@@ -1861,10 +1829,12 @@
    "fb_1855410": 4,
    "fb_1855787": 4,
    "fb_1856170": 4,
-   "fb_1924285": 3,
-   "fb_1924269": 3,
-   "fb_1924267": 3,
-   "fb_1785469": 1
+   "fb_1924285": 4,
+   "fb_1924269": 4,
+   "fb_1924267": 4,
+   "fb_1785469": 1,
+   "fb_1848434": 1,
+   "fb_1814552": 1
   },
   "meta": {
    "fb_1821085": {
@@ -1970,15 +1940,15 @@
      "g": 11
     },
     "30-49": {
-     "n": 207,
-     "g": 97
+     "n": 210,
+     "g": 98
     },
     "50-64": {
-     "n": 72,
-     "g": 30
+     "n": 74,
+     "g": 32
     },
     "0-29": {
-     "n": 233,
+     "n": 236,
      "g": 88
     },
     "80+": {
@@ -1996,12 +1966,12 @@
      "g": 27
     },
     "3": {
-     "n": 96,
-     "g": 38
+     "n": 101,
+     "g": 39
     },
     "4": {
-     "n": 90,
-     "g": 51
+     "n": 93,
+     "g": 53
     },
     "5": {
      "n": 82,
