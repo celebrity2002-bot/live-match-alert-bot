@@ -28,23 +28,49 @@
      "rc": 0
     },
     "created": "2026-12-20T02:30:45.304847+00:00",
-    "last_seen": "2026-12-20T02:35:27.017003+00:00"
+    "last_seen": "2026-12-20T02:40:49.864498+00:00"
+   },
+   "fb_1884877|3": {
+    "id": "fb_1884877|3",
+    "mid": "fb_1884877",
+    "match": "Wellington Phoenix W - Brisbane Roar FC W",
+    "league": "Australia A-League Women",
+    "minute0": 35,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 49,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 35,
+     "updated_at": "2026-12-20T02:40:49.864350+00:00",
+     "xg": null,
+     "sot": 6,
+     "shots": 10,
+     "corners": 3,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T02:40:49.864350+00:00",
+    "last_seen": "2026-12-20T02:40:49.864350+00:00"
    }
   },
   "last_feat": {
    "fb_1884877": {
-    "minute": 25,
-    "updated_at": "2026-12-20T02:30:45.304847+00:00",
+    "minute": 35,
+    "updated_at": "2026-12-20T02:40:49.864350+00:00",
     "xg": null,
     "sot": 6,
-    "shots": 9,
-    "corners": 2,
+    "shots": 10,
+    "corners": 3,
     "yc": 0,
     "rc": 0
    }
   },
   "last_bucket": {
-   "fb_1884877": 2
+   "fb_1884877": 3
   },
   "meta": {
    "fb_1884877": {
