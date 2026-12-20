@@ -58,7 +58,6 @@ MAX_SIGNALS_PER_MATCH = env_num("MAX_SIGNALS_PER_MATCH", 3, int)
 MAX_SIGNALS_PER_RUN = env_num("MAX_SIGNALS_PER_RUN", 3, int)
 MAX_STATS_PER_RUN = env_num("MAX_STATS_PER_RUN", 30, int)
 MISSING_MIN = env_num("MISSING_MIN", 25, int)
-META_TTL_HOURS = env_num("META_TTL_HOURS", 12, float)
 SEND_RESULTS = (os.getenv("SEND_RESULTS", "on") or "on").strip().lower()
 
 default_football_keywords = (
@@ -66,9 +65,9 @@ default_football_keywords = (
     "champions league,europa league,conference league,eredivisie,liga portugal,"
     "super league greece,pro league"
 )
-ALLOWED = {x.strip().lower() for x in os.getenv("ALLOWED_FOOTBALL_KEYWORDS", default_football_keywords).split(",") if x.strip()}
+ALLOWED = {x.strip().lower() for x in (os.getenv("ALLOWED_FOOTBALL_KEYWORDS") or default_football_keywords).split(",") if x.strip()}
 default_blocked = "ghana,nigeria,kenya,tanzania,uganda,zambia,ethiopia,rwanda,reserve,reserves,u19,u21,u23,youth,women,fem"
-BLOCKED = {x.strip().lower() for x in os.getenv("BLOCKED_FOOTBALL_KEYWORDS", default_blocked).split(",") if x.strip()}
+BLOCKED = {x.strip().lower() for x in (os.getenv("BLOCKED_FOOTBALL_KEYWORDS") or default_blocked).split(",") if x.strip()}
 
 LIVE_URL = "https://prod-public-api.livescore.com/v1/api/app/live/soccer/1?MD=1"
 STATS_URL = "https://prod-public-api.livescore.com/v1/api/app/statistics/soccer/{eid}"
@@ -347,37 +346,6 @@ def handle_missing(v, seen):
             finish(v, s, "unknown")
 
 
-def cleanup_stale_entries(v, seen, now):
-    active_mids = seen | {s["mid"] for s in v["pending"].values()}
-    ttl_sec = max(META_TTL_HOURS, 1.0) * 3600.0
-
-    for mid in list(v["meta"].keys()):
-        if mid in active_mids:
-            continue
-        ts = v["meta"][mid].get("last_seen")
-        expired = True
-        if ts:
-            try:
-                expired = (now - datetime.fromisoformat(ts)).total_seconds() >= ttl_sec
-            except Exception:
-                expired = True
-        if expired:
-            v["meta"].pop(mid, None)
-
-    for mid in list(v["last_feat"].keys()):
-        if mid not in active_mids:
-            feat_ts = v["last_feat"][mid].get("updated_at")
-            expired = True
-            if feat_ts:
-                try:
-                    expired = (now - datetime.fromisoformat(feat_ts)).total_seconds() >= ttl_sec
-                except Exception:
-                    expired = True
-            if expired:
-                v["last_feat"].pop(mid, None)
-                v["last_bucket"].pop(mid, None)
-
-
 def historical_line(v, band):
     e = v["stats"]["band"].get(band)
     if e and e["n"] >= 30:
@@ -419,7 +387,6 @@ def process(state):
     if data is None:
         log("canlı veri alınamadı")
         return
-    now = now_utc()
     seen, candidates, stats_calls, new_samples = set(), [], 0, 0
     for league, ev in iter_events(data):
         p = parse_football(league, ev)
@@ -439,13 +406,16 @@ def process(state):
         stats_calls += 1
         if not st:
             continue
-        feat = {"minute": m, "updated_at": now.isoformat(), **st}
+        if st["shots"] == 0 and st["corners"] == 0 and m >= 15:
+            v["last_bucket"][p["mid"]] = bucket  # istatistik verisi yok: örnek alma
+            continue
+        feat = {"minute": m, **st}
         prev = v["last_feat"].get(p["mid"])
         score, has_delta = pressure_score(feat, prev)
         s = {"id": f"{p['mid']}|{bucket}", "mid": p["mid"], "match": p["match"], "league": p["league"], "minute0": m,
              "total0": p["total"], "home0": p["home"], "away0": p["away"], "pressure": score, "band": band_of(score),
-             "has_delta": has_delta, "is_signal": False, "feat": feat, "created": now.isoformat(),
-             "last_seen": now.isoformat()}
+             "has_delta": has_delta, "is_signal": False, "feat": feat, "created": now_utc().isoformat(),
+             "last_seen": now_utc().isoformat()}
         v["pending"][s["id"]] = s
         v["last_feat"][p["mid"]] = feat
         v["last_bucket"][p["mid"]] = bucket
@@ -462,10 +432,12 @@ def process(state):
         meta = v["meta"].setdefault(s["mid"], {"count": 0, "last_min": None})
         meta["count"] += 1
         meta["last_min"] = s["minute0"]
-        meta["last_seen"] = now.isoformat()
         sent += 1
     handle_missing(v, seen)
-    cleanup_stale_entries(v, seen, now)
+    # eski kayıtları temizle
+    cutoff = time.time() - 12 * 3600
+    for k in [k for k, f in v["last_feat"].items() if k not in seen and v["last_bucket"].get(k) is None]:
+        v["last_feat"].pop(k, None)
     log(f"örnek={new_samples} sinyal={sent} bekleyen={len(v['pending'])} stat_istek={stats_calls}")
 
 
