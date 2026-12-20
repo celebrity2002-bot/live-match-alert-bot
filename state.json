@@ -3,7 +3,34 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {},
+  "pending": {
+   "fb_1843517|1": {
+    "id": "fb_1843517|1",
+    "mid": "fb_1843517",
+    "match": "Adelaide United - Newcastle Jets",
+    "league": "Australia A-League",
+    "minute0": 11,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 9,
+    "band": "0-29",
+    "has_delta": false,
+    "is_signal": false,
+    "feat": {
+     "minute": 11,
+     "updated_at": "2026-12-20T08:10:33.258356+00:00",
+     "xg": null,
+     "sot": 0,
+     "shots": 1,
+     "corners": 1,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T08:10:33.258356+00:00",
+    "last_seen": "2026-12-20T08:10:33.258356+00:00"
+   }
+  },
   "last_feat": {
    "fb_1884877": {
     "minute": 62,
@@ -24,11 +51,22 @@
     "corners": 3,
     "yc": 1,
     "rc": 0
+   },
+   "fb_1843517": {
+    "minute": 11,
+    "updated_at": "2026-12-20T08:10:33.258356+00:00",
+    "xg": null,
+    "sot": 0,
+    "shots": 1,
+    "corners": 1,
+    "yc": 0,
+    "rc": 0
    }
   },
   "last_bucket": {
    "fb_1884877": 6,
-   "fb_1884878": 6
+   "fb_1884878": 6,
+   "fb_1843517": 1
   },
   "meta": {
    "fb_1884877": {
