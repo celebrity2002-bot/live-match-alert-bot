@@ -28,7 +28,33 @@
      "rc": 0
     },
     "created": "2026-12-20T06:30:45.281910+00:00",
-    "last_seen": "2026-12-20T06:35:45.220975+00:00"
+    "last_seen": "2026-12-20T06:40:34.430652+00:00"
+   },
+   "fb_1884878|4": {
+    "id": "fb_1884878|4",
+    "mid": "fb_1884878",
+    "match": "Sydney FC W - Central Coast Mariners W",
+    "league": "Australia A-League Women",
+    "minute0": 40,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 17,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 40,
+     "updated_at": "2026-12-20T06:40:34.430474+00:00",
+     "xg": null,
+     "sot": 1,
+     "shots": 5,
+     "corners": 2,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T06:40:34.430474+00:00",
+    "last_seen": "2026-12-20T06:40:34.430474+00:00"
    }
   },
   "last_feat": {
@@ -43,19 +69,19 @@
     "rc": 0
    },
    "fb_1884878": {
-    "minute": 30,
-    "updated_at": "2026-12-20T06:30:45.281910+00:00",
+    "minute": 40,
+    "updated_at": "2026-12-20T06:40:34.430474+00:00",
     "xg": null,
     "sot": 1,
-    "shots": 4,
-    "corners": 1,
+    "shots": 5,
+    "corners": 2,
     "yc": 0,
     "rc": 0
    }
   },
   "last_bucket": {
    "fb_1884877": 6,
-   "fb_1884878": 3
+   "fb_1884878": 4
   },
   "meta": {
    "fb_1884877": {
