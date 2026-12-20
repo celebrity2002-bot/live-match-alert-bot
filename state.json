@@ -3,34 +3,7 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {
-   "fb_1884878|6": {
-    "id": "fb_1884878|6",
-    "mid": "fb_1884878",
-    "match": "Sydney FC W - Central Coast Mariners W",
-    "league": "Australia A-League Women",
-    "minute0": 66,
-    "total0": 1,
-    "home0": 0,
-    "away0": 1,
-    "pressure": 32,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 66,
-     "updated_at": "2026-12-20T07:25:25.449821+00:00",
-     "xg": null,
-     "sot": 6,
-     "shots": 11,
-     "corners": 3,
-     "yc": 1,
-     "rc": 0
-    },
-    "created": "2026-12-20T07:25:25.449821+00:00",
-    "last_seen": "2026-12-20T07:40:34.921124+00:00"
-   }
-  },
+  "pending": {},
   "last_feat": {
    "fb_1884877": {
     "minute": 62,
@@ -71,7 +44,7 @@
      "g": 2
     },
     "30-49": {
-     "n": 3,
+     "n": 4,
      "g": 1
     },
     "50-64": {
@@ -105,7 +78,7 @@
      "g": 0
     },
     "6": {
-     "n": 1,
+     "n": 2,
      "g": 1
     }
    },
