@@ -3,21 +3,48 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {},
+  "pending": {
+   "fb_1884877|2": {
+    "id": "fb_1884877|2",
+    "mid": "fb_1884877",
+    "match": "Wellington Phoenix W - Brisbane Roar FC W",
+    "league": "Australia A-League Women",
+    "minute0": 25,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 75,
+    "band": "65-79",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 25,
+     "updated_at": "2026-12-20T02:30:45.304847+00:00",
+     "xg": null,
+     "sot": 6,
+     "shots": 9,
+     "corners": 2,
+     "yc": 0,
+     "rc": 0
+    },
+    "created": "2026-12-20T02:30:45.304847+00:00",
+    "last_seen": "2026-12-20T02:30:45.304847+00:00"
+   }
+  },
   "last_feat": {
    "fb_1884877": {
-    "minute": 10,
-    "updated_at": "2026-12-20T02:20:33.368215+00:00",
+    "minute": 25,
+    "updated_at": "2026-12-20T02:30:45.304847+00:00",
     "xg": null,
-    "sot": 3,
-    "shots": 5,
-    "corners": 0,
+    "sot": 6,
+    "shots": 9,
+    "corners": 2,
     "yc": 0,
     "rc": 0
    }
   },
   "last_bucket": {
-   "fb_1884877": 1
+   "fb_1884877": 2
   },
   "meta": {
    "fb_1884877": {
