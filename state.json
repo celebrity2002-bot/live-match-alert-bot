@@ -3,34 +3,7 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {
-   "fb_1816510|6": {
-    "id": "fb_1816510|6",
-    "mid": "fb_1816510",
-    "match": "Santa Clara - Vitoria de Guimaraes",
-    "league": "Portugal Primeira Liga",
-    "minute0": 64,
-    "total0": 1,
-    "home0": 0,
-    "away0": 1,
-    "pressure": 50,
-    "band": "50-64",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 64,
-     "updated_at": "2026-12-20T21:50:30.295410+00:00",
-     "xg": null,
-     "sot": 5,
-     "shots": 13,
-     "corners": 9,
-     "yc": 2,
-     "rc": 0
-    },
-    "created": "2026-12-20T21:50:30.295410+00:00",
-    "last_seen": "2026-12-20T22:00:51.959349+00:00"
-   }
-  },
+  "pending": {},
   "last_feat": {
    "fb_1840015": {
     "minute": 60,
@@ -1596,7 +1569,7 @@
      "g": 134
     },
     "50-64": {
-     "n": 107,
+     "n": 108,
      "g": 49
     },
     "0-29": {
@@ -1630,7 +1603,7 @@
      "g": 60
     },
     "6": {
-     "n": 122,
+     "n": 123,
      "g": 51
     },
     "7": {
