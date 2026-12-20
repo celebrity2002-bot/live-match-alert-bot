@@ -52,3 +52,6 @@ date,match,league,minute0,score0,pressure,band,is_signal,xg,sot,shots,corners,yc
 2026-12-20 11:55,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,24,1-0,24,0-29,0,,1,3,1,1,0,1,lost,
 2026-12-20 11:55,Sporting Club Delhi - Churchill Brothers,India Super League,10,0-0,3,0-29,0,,0,1,0,1,0,0,won,25
 2026-12-20 11:55,Sporting Club Delhi - Churchill Brothers,India Super League,20,0-0,21,0-29,0,,1,3,0,1,0,1,won,25
+2026-12-20 12:00,Fiorentina - Bologna,Italy Serie A,14,1-0,20,0-29,0,0.09,2,2,0,0,0,0,lost,
+2026-12-20 12:00,Desenzano - Cittadella,Italy Serie C: Group A,14,0-0,38,30-49,0,,2,4,1,0,0,0,lost,
+2026-12-20 12:00,Inter U23 - Casarano,Italy Serie C: Group C,14,0-0,5,0-29,0,,0,2,0,0,0,0,lost,
