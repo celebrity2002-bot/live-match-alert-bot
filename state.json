@@ -4,31 +4,31 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1840015|6": {
-    "id": "fb_1840015|6",
-    "mid": "fb_1840015",
-    "match": "AmaZulu FC - Kruger United",
-    "league": "South Africa Premiership",
-    "minute0": 60,
-    "total0": 1,
-    "home0": 1,
+   "fb_1825394|1": {
+    "id": "fb_1825394|1",
+    "mid": "fb_1825394",
+    "match": "Istanbulspor - Sivasspor",
+    "league": "Turkiye 1st Lig",
+    "minute0": 10,
+    "total0": 0,
+    "home0": 0,
     "away0": 0,
-    "pressure": 32,
-    "band": "30-49",
-    "has_delta": true,
+    "pressure": 7,
+    "band": "0-29",
+    "has_delta": false,
     "is_signal": false,
     "feat": {
-     "minute": 60,
-     "updated_at": "2026-12-20T10:21:24.443698+00:00",
+     "minute": 10,
+     "updated_at": "2026-12-20T10:40:32.622365+00:00",
      "xg": null,
-     "sot": 1,
-     "shots": 9,
-     "corners": 8,
-     "yc": 1,
+     "sot": 0,
+     "shots": 0,
+     "corners": 1,
+     "yc": 0,
      "rc": 0
     },
-    "created": "2026-12-20T10:21:24.443698+00:00",
-    "last_seen": "2026-12-20T10:35:27.145546+00:00"
+    "created": "2026-12-20T10:40:32.622365+00:00",
+    "last_seen": "2026-12-20T10:40:32.622365+00:00"
    }
   },
   "last_feat": {
@@ -71,13 +71,24 @@
     "corners": 8,
     "yc": 1,
     "rc": 0
+   },
+   "fb_1825394": {
+    "minute": 10,
+    "updated_at": "2026-12-20T10:40:32.622365+00:00",
+    "xg": null,
+    "sot": 0,
+    "shots": 0,
+    "corners": 1,
+    "yc": 0,
+    "rc": 0
    }
   },
   "last_bucket": {
    "fb_1884877": 6,
    "fb_1884878": 6,
    "fb_1843517": 6,
-   "fb_1840015": 6
+   "fb_1840015": 6,
+   "fb_1825394": 1
   },
   "meta": {
    "fb_1884877": {
@@ -93,7 +104,7 @@
      "g": 2
     },
     "30-49": {
-     "n": 8,
+     "n": 9,
      "g": 3
     },
     "50-64": {
@@ -127,7 +138,7 @@
      "g": 1
     },
     "6": {
-     "n": 3,
+     "n": 4,
      "g": 1
     }
    },
