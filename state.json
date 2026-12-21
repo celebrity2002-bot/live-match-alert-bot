@@ -3,7 +3,74 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {},
+  "pending": {
+   "fb_1821087|1": {
+    "id": "fb_1821087|1",
+    "mid": "fb_1821087",
+    "match": "Trabzonspor - Kocaelispor",
+    "league": "Turkiye Süper Lig",
+    "minute0": 10,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 3,
+    "band": "0-29",
+    "has_delta": false,
+    "is_signal": false,
+    "feat": {
+     "minute": 10,
+     "xg": null,
+     "sot": 0,
+     "shots": 1,
+     "sot1": 0,
+     "sot2": 0,
+     "shots1": 0,
+     "shots2": 1,
+     "c1": 0,
+     "c2": 0,
+     "corners": 0,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-21T17:10:36.360410+00:00",
+    "last_seen": "2026-12-21T17:10:36.360430+00:00"
+   },
+   "fb_1834813|1": {
+    "id": "fb_1834813|1",
+    "mid": "fb_1834813",
+    "match": "Wolfsburg W - Union Berlin W",
+    "league": "Germany Frauen-Bundesliga",
+    "minute0": 11,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 6,
+    "band": "0-29",
+    "has_delta": false,
+    "is_signal": false,
+    "feat": {
+     "minute": 11,
+     "xg": null,
+     "sot": 0,
+     "shots": 2,
+     "sot1": 0,
+     "sot2": 0,
+     "shots1": 2,
+     "shots2": 0,
+     "c1": 0,
+     "c2": 0,
+     "corners": 0,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-21T17:10:36.531011+00:00",
+    "last_seen": "2026-12-21T17:10:36.531029+00:00"
+   }
+  },
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1274,6 +1341,36 @@
     "corners": 9,
     "yc": 2,
     "rc": 0
+   },
+   "fb_1821087": {
+    "minute": 10,
+    "xg": null,
+    "sot": 0,
+    "shots": 1,
+    "sot1": 0,
+    "sot2": 0,
+    "shots1": 0,
+    "shots2": 1,
+    "c1": 0,
+    "c2": 0,
+    "corners": 0,
+    "yc": 0,
+    "rc": 0
+   },
+   "fb_1834813": {
+    "minute": 11,
+    "xg": null,
+    "sot": 0,
+    "shots": 2,
+    "sot1": 0,
+    "sot2": 0,
+    "shots1": 2,
+    "shots2": 0,
+    "c1": 0,
+    "c2": 0,
+    "corners": 0,
+    "yc": 0,
+    "rc": 0
    }
   },
   "last_bucket": {
@@ -1403,7 +1500,9 @@
    "fb_1810799": 6,
    "fb_1924286": 2,
    "fb_1811222": 6,
-   "fb_1816510": 6
+   "fb_1816510": 6,
+   "fb_1821087": 1,
+   "fb_1834813": 1
   },
   "meta": {
    "fb_1821085": {
@@ -1637,8 +1736,8 @@
   "seen_ts": {
    "fb_1852946": 1797855644.468513,
    "fb_1852948": 1797868532.0579846,
-   "fb_1821087": 1797872732.6901069,
-   "fb_1834813": 1797872732.6901069
+   "fb_1821087": 1797873036.5310876,
+   "fb_1834813": 1797873036.5310876
   }
  }
 }
