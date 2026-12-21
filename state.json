@@ -4,39 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1870922|3": {
-    "id": "fb_1870922|3",
-    "mid": "fb_1870922",
-    "match": "Leicester City U21 - Chelsea U21",
-    "league": "England Premier League 2",
-    "minute0": 33,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 33,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 33,
-     "xg": null,
-     "sot": 3,
-     "shots": 8,
-     "sot1": 3,
-     "sot2": 0,
-     "shots1": 5,
-     "shots2": 3,
-     "c1": 1,
-     "c2": 1,
-     "corners": 2,
-     "yc": 1,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-21T19:35:28.827452+00:00",
-    "last_seen": "2026-12-21T20:10:33.096868+00:00"
-   },
    "fb_1870895|4": {
     "id": "fb_1870895|4",
     "mid": "fb_1870895",
@@ -68,73 +35,7 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-21T19:40:32.563363+00:00",
-    "last_seen": "2026-12-21T20:10:32.936409+00:00"
-   },
-   "fb_1870907|4": {
-    "id": "fb_1870907|4",
-    "mid": "fb_1870907",
-    "match": "Tottenham Hotspur U21 - Brighton U21",
-    "league": "England Premier League 2",
-    "minute0": 41,
-    "total0": 2,
-    "home0": 0,
-    "away0": 2,
-    "pressure": 70,
-    "band": "65-79",
-    "has_delta": true,
-    "is_signal": true,
-    "feat": {
-     "minute": 41,
-     "xg": null,
-     "sot": 7,
-     "shots": 11,
-     "sot1": 3,
-     "sot2": 4,
-     "shots1": 4,
-     "shots2": 7,
-     "c1": 3,
-     "c2": 3,
-     "corners": 6,
-     "yc": 1,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-21T19:40:32.875372+00:00",
-    "last_seen": "2026-12-21T20:10:33.096885+00:00"
-   },
-   "fb_1870903|4": {
-    "id": "fb_1870903|4",
-    "mid": "fb_1870903",
-    "match": "Wolves U21 - Derby County U21",
-    "league": "England Premier League 2",
-    "minute0": 41,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 32,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 41,
-     "xg": null,
-     "sot": 2,
-     "shots": 6,
-     "sot1": 0,
-     "sot2": 2,
-     "shots1": 3,
-     "shots2": 3,
-     "c1": 1,
-     "c2": 3,
-     "corners": 4,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "A",
-    "created": "2026-12-21T19:40:33.017257+00:00",
-    "last_seen": "2026-12-21T20:10:33.304741+00:00"
+    "last_seen": "2026-12-21T20:15:33.862890+00:00"
    },
    "fb_1870922|4": {
     "id": "fb_1870922|4",
@@ -167,7 +68,7 @@
     "no_data": false,
     "pressure_side": "H",
     "created": "2026-12-21T19:45:51.927169+00:00",
-    "last_seen": "2026-12-21T20:10:33.096871+00:00"
+    "last_seen": "2026-12-21T20:15:34.032636+00:00"
    },
    "fb_1793722|1": {
     "id": "fb_1793722|1",
@@ -200,7 +101,7 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-21T20:10:32.936326+00:00",
-    "last_seen": "2026-12-21T20:10:32.936346+00:00"
+    "last_seen": "2026-12-21T20:15:33.862838+00:00"
    },
    "fb_1870895|5": {
     "id": "fb_1870895|5",
@@ -233,7 +134,7 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-21T20:10:33.096810+00:00",
-    "last_seen": "2026-12-21T20:10:33.096823+00:00"
+    "last_seen": "2026-12-21T20:15:33.862893+00:00"
    },
    "fb_1870907|5": {
     "id": "fb_1870907|5",
@@ -266,7 +167,7 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-21T20:10:33.304694+00:00",
-    "last_seen": "2026-12-21T20:10:33.304708+00:00"
+    "last_seen": "2026-12-21T20:15:34.219231+00:00"
    },
    "fb_1870903|5": {
     "id": "fb_1870903|5",
@@ -299,7 +200,73 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-21T20:10:33.452224+00:00",
-    "last_seen": "2026-12-21T20:10:33.452238+00:00"
+    "last_seen": "2026-12-21T20:15:34.220542+00:00"
+   },
+   "fb_1870908|5": {
+    "id": "fb_1870908|5",
+    "mid": "fb_1870908",
+    "match": "Everton U21 - West Bromwich Albion U21",
+    "league": "England Premier League 2",
+    "minute0": 55,
+    "total0": 7,
+    "home0": 5,
+    "away0": 2,
+    "pressure": 63,
+    "band": "50-64",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 55,
+     "xg": null,
+     "sot": 12,
+     "shots": 15,
+     "sot1": 6,
+     "sot2": 6,
+     "shots1": 9,
+     "shots2": 6,
+     "c1": 1,
+     "c2": 0,
+     "corners": 1,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-21T20:15:34.030784+00:00",
+    "last_seen": "2026-12-21T20:15:34.030798+00:00"
+   },
+   "fb_1870922|5": {
+    "id": "fb_1870922|5",
+    "mid": "fb_1870922",
+    "match": "Leicester City U21 - Chelsea U21",
+    "league": "England Premier League 2",
+    "minute0": 53,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 37,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 53,
+     "xg": null,
+     "sot": 4,
+     "shots": 10,
+     "sot1": 4,
+     "sot2": 0,
+     "shots1": 7,
+     "shots2": 3,
+     "c1": 2,
+     "c2": 2,
+     "corners": 4,
+     "yc": 2,
+     "rc": 1
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-21T20:15:34.217752+00:00",
+    "last_seen": "2026-12-21T20:15:34.217765+00:00"
    }
   },
   "last_feat": {
@@ -1664,33 +1631,33 @@
     "rc": 0
    },
    "fb_1870908": {
-    "minute": 41,
+    "minute": 55,
     "xg": null,
-    "sot": 8,
-    "shots": 11,
-    "sot1": 5,
-    "sot2": 3,
-    "shots1": 8,
-    "shots2": 3,
+    "sot": 12,
+    "shots": 15,
+    "sot1": 6,
+    "sot2": 6,
+    "shots1": 9,
+    "shots2": 6,
     "c1": 1,
     "c2": 0,
     "corners": 1,
-    "yc": 0,
+    "yc": 1,
     "rc": 0
    },
    "fb_1870922": {
-    "minute": 44,
+    "minute": 53,
     "xg": null,
-    "sot": 3,
-    "shots": 9,
-    "sot1": 3,
+    "sot": 4,
+    "shots": 10,
+    "sot1": 4,
     "sot2": 0,
-    "shots1": 6,
+    "shots1": 7,
     "shots2": 3,
-    "c1": 1,
-    "c2": 1,
-    "corners": 2,
-    "yc": 0,
+    "c1": 2,
+    "c2": 2,
+    "corners": 4,
+    "yc": 2,
     "rc": 1
    },
    "fb_1793722": {
@@ -1843,8 +1810,8 @@
    "fb_1870895": 5,
    "fb_1870907": 5,
    "fb_1870903": 5,
-   "fb_1870908": 4,
-   "fb_1870922": 4,
+   "fb_1870908": 5,
+   "fb_1870922": 5,
    "fb_1793722": 1
   },
   "meta": {
@@ -2000,11 +1967,11 @@
   "stats": {
    "band": {
     "65-79": {
-     "n": 38,
+     "n": 39,
      "g": 18
     },
     "30-49": {
-     "n": 308,
+     "n": 310,
      "g": 138
     },
     "50-64": {
@@ -2030,11 +1997,11 @@
      "g": 41
     },
     "3": {
-     "n": 135,
+     "n": 136,
      "g": 46
     },
     "4": {
-     "n": 133,
+     "n": 135,
      "g": 68
     },
     "5": {
@@ -2051,7 +2018,7 @@
     }
    },
    "signal": {
-    "n": 39,
+    "n": 40,
     "g": 15
    },
    "signal_min": {
@@ -2068,7 +2035,7 @@
      "g": 1
     },
     "4": {
-     "n": 7,
+     "n": 8,
      "g": 2
     },
     "6": {
@@ -2088,13 +2055,13 @@
    "fb_1852948": 1797868532.0579846,
    "fb_1821087": 1797879034.1293728,
    "fb_1834813": 1797879034.1293728,
-   "fb_1800696": 1797883833.4523137,
-   "fb_1870895": 1797883833.4523137,
-   "fb_1870907": 1797883833.4523137,
-   "fb_1870908": 1797883833.4523137,
-   "fb_1870903": 1797883833.4523137,
-   "fb_1870922": 1797883833.4523137,
-   "fb_1793722": 1797883833.4523137
+   "fb_1800696": 1797884134.2205832,
+   "fb_1870895": 1797884134.2205832,
+   "fb_1870907": 1797884134.2205832,
+   "fb_1870908": 1797884134.2205832,
+   "fb_1870903": 1797884134.2205832,
+   "fb_1870922": 1797884134.2205832,
+   "fb_1793722": 1797884134.2205832
   }
  }
 }
