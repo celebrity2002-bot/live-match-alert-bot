@@ -1,792 +1,795 @@
-date,match,league,minute0,score0,pressure,band,is_signal,xg,sot,shots,corners,yc,rc,has_delta,result,goal_obs_min
-2026-12-20 02:25,Wellington Phoenix W - Brisbane Roar FC W,Australia A-League Women,10,0-0,66,65-79,1,,3,5,0,0,0,0,won,19
-2026-12-20 02:50,Wellington Phoenix W - Brisbane Roar FC W,Australia A-League Women,25,1-0,75,65-79,0,,6,9,2,0,0,1,lost,
-2026-12-20 03:15,Wellington Phoenix W - Brisbane Roar FC W,Australia A-League Women,35,1-0,49,30-49,0,,6,10,3,0,0,1,won,52
-2026-12-20 03:15,Wellington Phoenix W - Brisbane Roar FC W,Australia A-League Women,44,1-0,54,50-64,0,,7,12,4,0,0,1,won,52
-2026-12-20 03:30,Wellington Phoenix W - Brisbane Roar FC W,Australia A-League Women,52,2-0,76,65-79,1,,9,18,5,0,0,1,lost,
-2026-12-20 03:35,Wellington Phoenix W - Brisbane Roar FC W,Australia A-League Women,62,2-0,66,65-79,0,,10,21,8,1,0,1,won,72
-2026-12-20 06:25,Sydney FC W - Central Coast Mariners W,Australia A-League Women,10,0-0,3,0-29,0,,0,1,0,0,0,0,lost,
-2026-12-20 06:35,Sydney FC W - Central Coast Mariners W,Australia A-League Women,20,0-0,31,30-49,0,,1,4,1,0,0,1,lost,
-2026-12-20 06:45,Sydney FC W - Central Coast Mariners W,Australia A-League Women,30,0-0,12,0-29,0,,1,4,1,0,0,1,lost,
-2026-12-20 07:10,Sydney FC W - Central Coast Mariners W,Australia A-League Women,40,0-0,17,0-29,0,,1,5,2,0,0,1,won,52
-2026-12-20 07:30,Sydney FC W - Central Coast Mariners W,Australia A-League Women,52,0-1,44,30-49,0,,5,9,2,0,0,1,lost,
-2026-12-20 07:45,Sydney FC W - Central Coast Mariners W,Australia A-League Women,66,0-1,32,30-49,0,,6,11,3,1,0,1,lost,
-2026-12-20 08:25,Adelaide United - Newcastle Jets,Australia A-League,11,0-0,9,0-29,0,,0,1,1,0,0,0,lost,
-2026-12-20 08:35,Adelaide United - Newcastle Jets,Australia A-League,21,0-0,33,30-49,0,,1,2,3,0,0,1,lost,
-2026-12-20 08:45,Adelaide United - Newcastle Jets,Australia A-League,31,0-0,50,50-64,0,,3,4,5,0,0,1,lost,
-2026-12-20 09:15,Adelaide United - Newcastle Jets,Australia A-League,41,0-0,47,30-49,0,,3,7,8,0,0,1,won,58
-2026-12-20 09:15,Adelaide United - Newcastle Jets,Australia A-League,53,0-0,41,30-49,0,,3,9,11,0,0,1,won,58
-2026-12-20 09:25,AmaZulu FC - Kruger United,South Africa Premiership,14,0-0,10,0-29,0,,0,2,1,0,0,0,won,24
-2026-12-20 09:35,Adelaide United - Newcastle Jets,Australia A-League,63,0-1,38,30-49,0,,4,10,12,1,0,1,lost,
-2026-12-20 09:40,AmaZulu FC - Kruger United,South Africa Premiership,24,1-0,22,0-29,0,,0,5,2,0,0,1,lost,
-2026-12-20 10:10,AmaZulu FC - Kruger United,South Africa Premiership,34,1-0,22,0-29,0,,0,6,4,0,0,1,lost,
-2026-12-20 10:20,AmaZulu FC - Kruger United,South Africa Premiership,44,1-0,18,0-29,0,,0,7,5,0,0,1,lost,
-2026-12-20 10:30,AmaZulu FC - Kruger United,South Africa Premiership,54,1-0,22,0-29,0,,0,8,7,1,0,1,lost,
-2026-12-20 10:40,AmaZulu FC - Kruger United,South Africa Premiership,60,1-0,32,30-49,0,,1,9,8,1,0,1,lost,
-2026-12-20 10:55,Gençlerbirliği - Corum FK,Turkiye Süper Lig,14,0-0,19,0-29,0,,1,3,0,0,0,0,won,24
-2026-12-20 11:01,Istanbulspor - Sivasspor,Turkiye 1st Lig,10,0-0,7,0-29,0,,0,0,1,0,0,0,lost,
-2026-12-20 11:05,Istanbulspor - Sivasspor,Turkiye 1st Lig,20,0-0,4,0-29,0,,0,0,1,1,0,1,lost,
-2026-12-20 11:10,Gençlerbirliği - Corum FK,Turkiye Süper Lig,24,1-1,80,80+,1,,5,7,2,1,0,1,lost,
-2026-12-20 11:15,Istanbulspor - Sivasspor,Turkiye 1st Lig,30,0-0,38,30-49,0,,1,5,3,1,0,1,lost,
-2026-12-20 11:25,CD Teruel - Cartagena,Spain Primera Division RFEF: Group 2,12,0-1,22,0-29,0,,1,1,1,0,0,0,won,22
-2026-12-20 11:25,Buriram United - Lamphun Warrior,Thailand Thai League,11,0-0,45,30-49,0,,2,3,1,0,0,0,lost,
-2026-12-20 11:25,Chonburi - Ayutthaya United FC,Thailand Thai League,11,0-0,3,0-29,0,,0,1,0,0,0,0,lost,
-2026-12-20 11:31,Racing de Ferrol - Zamora,Spain Primera Division RFEF: Group 1,13,0-0,18,0-29,0,,1,2,0,0,0,0,lost,
-2026-12-20 11:35,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,14,0-0,5,0-29,0,,0,0,1,0,0,0,won,19
-2026-12-20 11:35,Buriram United - Lamphun Warrior,Thailand Thai League,21,0-0,46,30-49,0,,3,6,1,0,0,1,lost,
-2026-12-20 11:35,Chonburi - Ayutthaya United FC,Thailand Thai League,21,0-0,46,30-49,0,,2,5,1,0,0,1,lost,
-2026-12-20 11:40,Gençlerbirliği - Corum FK,Turkiye Süper Lig,34,1-1,47,30-49,0,,6,8,2,3,0,1,lost,
-2026-12-20 11:40,Racing de Ferrol - Zamora,Spain Primera Division RFEF: Group 1,23,0-0,13,0-29,0,,1,3,0,1,0,1,lost,
-2026-12-20 11:40,CD Teruel - Cartagena,Spain Primera Division RFEF: Group 2,22,0-2,52,50-64,0,,3,4,2,0,0,1,lost,
-2026-12-20 11:40,Istanbulspor - Sivasspor,Turkiye 1st Lig,40,0-0,40,30-49,0,,3,7,4,3,0,1,won,51
-2026-12-20 11:45,Gençlerbirliği - Corum FK,Turkiye Süper Lig,44,1-1,42,30-49,0,,6,10,3,4,0,1,won,55
-2026-12-20 11:45,Gençlerbirliği - Corum FK,Turkiye Süper Lig,50,1-1,35,30-49,0,,6,11,3,5,0,1,won,55
-2026-12-20 11:45,PSV W - Feyenoord W,Netherlands Women's Eredivisie,14,0-0,0,0-29,0,,0,0,0,1,0,0,won,29
-2026-12-20 11:45,PSV W - Feyenoord W,Netherlands Women's Eredivisie,24,0-0,0,0-29,0,,0,0,0,1,0,1,won,29
-2026-12-20 11:45,Racing de Ferrol - Zamora,Spain Primera Division RFEF: Group 1,34,0-0,33,30-49,0,,3,6,0,2,0,1,won,43
-2026-12-20 11:45,Buriram United - Lamphun Warrior,Thailand Thai League,31,0-0,59,50-64,0,,4,9,4,0,0,1,lost,
-2026-12-20 11:45,Chonburi - Ayutthaya United FC,Thailand Thai League,31,0-0,54,50-64,0,,4,7,3,0,0,1,won,46
-2026-12-20 11:45,Chonburi - Ayutthaya United FC,Thailand Thai League,41,0-0,27,0-29,0,,4,7,3,1,0,1,won,46
-2026-12-20 11:45,Istanbulspor - Sivasspor,Turkiye 1st Lig,51,1-0,53,50-64,0,,5,10,7,3,0,1,won,56
-2026-12-20 11:50,CD Teruel - Cartagena,Spain Primera Division RFEF: Group 2,32,0-1,32,30-49,0,,3,5,3,1,0,1,lost,
-2026-12-20 11:55,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,24,1-0,24,0-29,0,,1,3,1,1,0,1,lost,
-2026-12-20 11:55,Sporting Club Delhi - Churchill Brothers,India Super League,10,0-0,3,0-29,0,,0,1,0,1,0,0,won,25
-2026-12-20 11:55,Sporting Club Delhi - Churchill Brothers,India Super League,20,0-0,21,0-29,0,,1,3,0,1,0,1,won,25
-2026-12-20 12:00,Fiorentina - Bologna,Italy Serie A,14,1-0,20,0-29,0,0.09,2,2,0,0,0,0,lost,
-2026-12-20 12:00,Desenzano - Cittadella,Italy Serie C: Group A,14,0-0,38,30-49,0,,2,4,1,0,0,0,lost,
-2026-12-20 12:00,Inter U23 - Casarano,Italy Serie C: Group C,14,0-0,5,0-29,0,,0,2,0,0,0,0,lost,
-2026-12-20 12:05,Inter U23 - Casarano,Italy Serie C: Group C,24,0-0,15,0-29,0,,0,4,1,0,0,1,won,34
-2026-12-20 12:05,Istanbulspor - Sivasspor,Turkiye 1st Lig,61,2-0,48,30-49,0,,7,13,7,5,0,1,lost,
-2026-12-20 12:10,Fiorentina - Bologna,Italy Serie A,24,1-0,70,65-79,1,0.52,6,6,0,1,0,1,lost,
-2026-12-20 12:10,Gençlerbirliği - Corum FK,Turkiye Süper Lig,60,2-1,62,50-64,0,,8,15,6,5,0,1,lost,
-2026-12-20 12:10,Desenzano - Cittadella,Italy Serie C: Group A,24,0-0,29,0-29,0,,2,6,1,0,0,1,lost,
-2026-12-20 12:10,Dolomiti Bellunesi - Pergolettese,Italy Serie C: Group A,14,0-0,20,0-29,0,,0,2,3,1,0,0,lost,
-2026-12-20 12:10,Buriram United - Lamphun Warrior,Thailand Thai League,41,0-0,46,30-49,0,,5,10,5,0,0,1,won,52
-2026-12-20 12:15,Gençlerbirliği - Corum FK,Turkiye Süper Lig,70,2-1,46,30-49,0,,8,19,7,6,0,1,lost,
-2026-12-20 12:15,Sporting Club Delhi - Churchill Brothers,India Super League,30,0-1,37,30-49,0,,3,6,0,1,0,1,lost,
-2026-12-20 12:20,Durham W - Ipswich Town W,England WSL 2,15,0-1,28,0-29,0,,0,4,4,0,0,0,won,20
-2026-12-20 12:20,Dolomiti Bellunesi - Pergolettese,Italy Serie C: Group A,24,0-0,29,0-29,0,,1,4,3,1,0,1,lost,
-2026-12-20 12:20,CD Teruel - Cartagena,Spain Primera Division RFEF: Group 2,42,0-1,66,65-79,1,,5,12,5,1,0,1,lost,
-2026-12-20 12:20,Buriram United - Lamphun Warrior,Thailand Thai League,52,1-0,86,80+,1,,10,16,7,0,0,1,won,62
-2026-12-20 12:25,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,34,1-0,18,0-29,0,,1,4,2,2,0,1,lost,
-2026-12-20 12:25,Budapest Honved - Gyori ETO,Hungary NB I,10,0-0,30,30-49,0,,1,2,1,0,0,0,lost,
-2026-12-20 12:25,Racing de Ferrol - Zamora,Spain Primera Division RFEF: Group 1,43,1-0,32,30-49,0,,4,7,1,4,0,1,lost,
-2026-12-20 12:25,Chonburi - Ayutthaya United FC,Thailand Thai League,48,1-0,28,0-29,0,,5,10,3,1,0,0,lost,
-2026-12-20 12:25,Ratchaburi FC - Pattani FC,Thailand Thai League,11,0-0,24,0-29,0,,1,3,0,0,0,0,lost,
-2026-12-20 12:30,Aberdeen - Celtic,Scotland Premiership,10,0-0,20,0-29,0,,1,1,0,0,0,0,unknown,31
-2026-12-20 12:30,Aberdeen - Celtic,Scotland Premiership,24,0-0,41,30-49,0,,2,2,4,0,0,1,won,31
-2026-12-20 12:30,Charlton Athletic W - Arsenal W,England FA Women’s Super League,14,0-0,32,30-49,0,,1,2,3,0,0,0,lost,
-2026-12-20 12:30,Manchester City W - Everton W,England FA Women’s Super League,11,1-0,36,30-49,0,,2,2,0,0,0,0,lost,
-2026-12-20 12:30,PSV W - Feyenoord W,Netherlands Women's Eredivisie,34,1-0,0,0-29,0,,0,0,0,1,0,1,lost,
-2026-12-20 12:30,Racing de Ferrol - Zamora,Spain Primera Division RFEF: Group 1,52,1-0,58,50-64,0,,6,9,5,4,0,1,lost,
-2026-12-20 12:30,CD Teruel - Cartagena,Spain Primera Division RFEF: Group 2,54,0-1,68,65-79,0,,6,16,11,2,0,1,lost,
-2026-12-20 12:30,Chonburi - Ayutthaya United FC,Thailand Thai League,53,1-0,26,0-29,0,,5,10,3,1,0,1,lost,
-2026-12-20 12:35,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,44,1-0,50,50-64,0,,3,8,5,2,1,1,lost,
-2026-12-20 12:35,Aberdeen - Celtic,Scotland Premiership,31,0-1,37,30-49,0,,3,3,4,0,0,1,won,35
-2026-12-20 12:35,Manchester City W - Everton W,England FA Women’s Super League,21,1-0,22,0-29,0,,2,3,0,1,0,1,lost,
-2026-12-20 12:35,Budapest Honved - Gyori ETO,Hungary NB I,20,0-0,25,0-29,0,,1,3,2,0,0,1,won,35
-2026-12-20 12:35,Budapest Honved - Gyori ETO,Hungary NB I,30,0-0,26,0-29,0,,2,4,2,0,0,1,won,35
-2026-12-20 12:35,CD Teruel - Cartagena,Spain Primera Division RFEF: Group 2,64,0-1,45,30-49,0,,6,18,12,2,0,1,won,74
-2026-12-20 12:35,Buriram United - Lamphun Warrior,Thailand Thai League,62,2-0,55,50-64,0,,11,18,7,1,0,1,won,77
-2026-12-20 12:35,Chonburi - Ayutthaya United FC,Thailand Thai League,63,1-0,24,0-29,0,,5,11,3,2,1,1,won,73
-2026-12-20 12:35,Ratchaburi FC - Pattani FC,Thailand Thai League,21,0-0,16,0-29,0,,1,4,0,0,0,1,lost,
-2026-12-20 12:40,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,51,1-0,40,30-49,0,,3,10,7,2,1,1,lost,
-2026-12-20 12:40,Charlton Athletic W - Arsenal W,England FA Women’s Super League,24,0-0,28,0-29,0,,1,3,4,0,0,1,lost,
-2026-12-20 12:40,Durham W - Ipswich Town W,England WSL 2,20,0-2,43,30-49,0,,1,5,4,0,0,1,lost,
-2026-12-20 12:40,Desenzano - Cittadella,Italy Serie C: Group A,34,0-0,51,50-64,0,,3,11,3,0,0,1,lost,
-2026-12-20 12:40,Inter U23 - Casarano,Italy Serie C: Group C,34,1-0,18,0-29,0,,1,5,1,1,0,1,won,50
-2026-12-20 12:40,Inter U23 - Casarano,Italy Serie C: Group C,44,1-0,12,0-29,0,,1,6,1,2,0,1,won,50
-2026-12-20 12:40,Racing de Ferrol - Zamora,Spain Primera Division RFEF: Group 1,62,1-0,36,30-49,0,,6,11,6,4,1,1,lost,
-2026-12-20 12:40,Ratchaburi FC - Pattani FC,Thailand Thai League,31,0-0,30,30-49,0,,2,6,1,0,0,1,won,41
-2026-12-20 12:45,Fiorentina - Bologna,Italy Serie A,34,1-0,44,30-49,0,0.72,6,6,1,1,0,1,won,52
-2026-12-20 12:45,Fiorentina - Bologna,Italy Serie A,44,1-0,40,30-49,0,0.78,6,7,2,4,0,1,won,52
-2026-12-20 12:45,Manchester City W - Everton W,England FA Women’s Super League,31,1-0,20,0-29,0,,2,5,0,1,0,1,won,45
-2026-12-20 12:45,Manchester City W - Everton W,England FA Women’s Super League,41,1-0,44,30-49,0,,4,9,1,1,0,1,won,45
-2026-12-20 12:45,Darmstadt - Greuther Furth,Germany 2. Bundesliga,10,1-0,34,30-49,0,,1,1,2,0,0,0,won,15
-2026-12-20 12:45,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,11,0-0,3,0-29,0,,0,1,0,0,0,0,won,15
-2026-12-20 12:45,Durham W - Ipswich Town W,England WSL 2,30,0-2,42,30-49,0,,2,7,5,0,0,1,lost,
-2026-12-20 12:45,Sporting Club Delhi - Churchill Brothers,India Super League,40,0-1,25,0-29,0,,3,7,1,1,0,1,lost,
-2026-12-20 12:45,Inter U23 - Casarano,Italy Serie C: Group C,50,2-0,27,0-29,0,,1,9,2,3,0,1,won,55
-2026-12-20 12:45,PSV W - Feyenoord W,Netherlands Women's Eredivisie,44,1-0,0,0-29,0,,0,0,0,2,1,1,lost,
-2026-12-20 12:50,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,61,1-0,33,30-49,0,,4,12,7,2,1,1,won,76
-2026-12-20 12:50,Desenzano - Cittadella,Italy Serie C: Group A,44,0-0,45,30-49,0,,4,14,4,0,0,1,won,61
-2026-12-20 12:50,Desenzano - Cittadella,Italy Serie C: Group A,51,0-0,42,30-49,0,,5,14,5,0,0,1,won,61
-2026-12-20 12:50,Dolomiti Bellunesi - Pergolettese,Italy Serie C: Group A,34,0-0,25,0-29,0,,1,4,5,1,0,1,lost,
-2026-12-20 12:50,PSV W - Feyenoord W,Netherlands Women's Eredivisie,52,1-0,0,0-29,0,,0,0,0,3,1,1,lost,
-2026-12-20 12:55,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,12,0-0,28,0-29,0,,1,1,2,1,0,0,won,22
-2026-12-20 12:55,Sporting Club Delhi - Churchill Brothers,India Super League,51,0-1,39,30-49,0,,4,12,2,1,0,1,lost,
-2026-12-20 13:01,Fiorentina - Bologna,Italy Serie A,52,1-1,68,65-79,1,1.04,9,10,3,5,0,1,won,68
-2026-12-20 13:01,Fiorentina - Bologna,Italy Serie A,62,1-1,54,50-64,0,1.24,10,11,5,5,1,1,won,68
-2026-12-20 13:01,Standard Liege - Anderlecht,Belgium Belgian Pro League,12,0-0,28,0-29,0,,1,1,2,0,0,0,lost,
-2026-12-20 13:01,Dolomiti Bellunesi - Pergolettese,Italy Serie C: Group A,44,0-0,18,0-29,0,,1,5,5,1,0,1,lost,
-2026-12-20 13:01,PSV W - Feyenoord W,Netherlands Women's Eredivisie,66,1-0,0,0-29,0,,0,0,0,3,1,1,lost,
-2026-12-20 13:05,Standard Liege - Anderlecht,Belgium Belgian Pro League,22,0-0,40,30-49,0,,2,3,3,1,0,1,won,32
-2026-12-20 13:05,Charlton Athletic W - Arsenal W,England FA Women’s Super League,34,0-0,36,30-49,0,,2,5,5,0,0,1,won,47
-2026-12-20 13:05,Charlton Athletic W - Arsenal W,England FA Women’s Super League,44,0-0,40,30-49,0,,3,8,6,0,0,1,won,47
-2026-12-20 13:05,Darmstadt - Greuther Furth,Germany 2. Bundesliga,20,2-0,68,65-79,1,,4,5,2,0,0,1,lost,
-2026-12-20 13:05,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,20,1-0,18,0-29,0,,1,2,0,0,0,1,won,35
-2026-12-20 13:05,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,31,1-0,7,0-29,0,,1,2,0,0,0,1,won,35
-2026-12-20 13:05,VfB Stuttgart II - 1. FC Saarbrucken,Germany 3. Liga,20,0-1,0,0-29,0,,0,0,0,1,0,0,lost,
-2026-12-20 13:05,Sporting Club Delhi - Churchill Brothers,India Super League,61,0-1,38,30-49,0,,5,15,3,1,0,1,won,76
-2026-12-20 13:05,Desenzano - Cittadella,Italy Serie C: Group A,61,0-1,42,30-49,0,,5,15,8,0,0,1,lost,
-2026-12-20 13:05,Dolomiti Bellunesi - Pergolettese,Italy Serie C: Group A,52,0-0,16,0-29,0,,1,6,5,1,0,1,lost,
-2026-12-20 13:10,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,22,0-1,62,50-64,0,,3,4,4,1,0,1,lost,
-2026-12-20 13:10,Durham W - Ipswich Town W,England WSL 2,40,0-2,42,30-49,0,,3,9,6,0,0,1,won,52
-2026-12-20 13:10,Inter U23 - Casarano,Italy Serie C: Group C,60,3-0,33,30-49,0,,3,11,3,4,0,1,lost,
-2026-12-20 13:15,Aberdeen - Celtic,Scotland Premiership,40,0-2,42,30-49,0,,4,5,5,0,0,1,lost,
-2026-12-20 13:15,Darmstadt - Greuther Furth,Germany 2. Bundesliga,31,2-0,62,50-64,0,,5,9,4,1,0,1,lost,
-2026-12-20 13:15,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,33,0-1,40,30-49,0,,3,5,6,2,0,1,won,43
-2026-12-20 13:15,VfB Stuttgart II - 1. FC Saarbrucken,Germany 3. Liga,31,0-1,0,0-29,0,,0,0,0,2,0,1,lost,
-2026-12-20 13:15,Budapest Honved - Gyori ETO,Hungary NB I,40,0-1,36,30-49,0,,3,7,3,0,0,1,lost,
-2026-12-20 13:15,Dolomiti Bellunesi - Pergolettese,Italy Serie C: Group A,62,0-0,39,30-49,0,,3,10,6,1,0,1,lost,
-2026-12-20 13:15,Inter U23 - Casarano,Italy Serie C: Group C,70,3-0,26,0-29,0,,3,12,5,5,0,1,won,85
-2026-12-20 13:15,Ratchaburi FC - Pattani FC,Thailand Thai League,41,1-0,24,0-29,0,,2,6,3,0,0,1,lost,
-2026-12-20 13:20,Standard Liege - Anderlecht,Belgium Belgian Pro League,32,0-1,38,30-49,0,,3,6,3,2,0,1,lost,
-2026-12-20 13:20,Manchester City W - Everton W,England FA Women’s Super League,51,1-1,34,30-49,0,,5,10,2,2,0,1,won,60
-2026-12-20 13:25,Rayo Vallecano - Malaga,Spain LaLiga,14,0-1,30,30-49,0,0.24,1,4,1,0,0,0,won,24
-2026-12-20 13:25,Colchester United - Fleetwood Town,England League 2,11,0-0,22,0-29,0,0.16,0,1,1,0,0,0,lost,
-2026-12-20 13:25,Samsunspor - Gaziantep FK,Turkiye Süper Lig,10,0-0,0,0-29,0,,0,0,0,0,0,0,lost,
-2026-12-20 13:25,Charlton Athletic W - Arsenal W,England FA Women’s Super League,52,0-2,51,50-64,0,,5,10,7,0,0,1,won,67
-2026-12-20 13:25,Charlton Athletic W - Arsenal W,England FA Women’s Super League,62,0-2,50,50-64,0,,7,14,7,1,0,1,won,67
-2026-12-20 13:25,Manchester City W - Everton W,England FA Women’s Super League,60,2-1,73,65-79,1,,9,15,4,2,0,1,won,65
-2026-12-20 13:25,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,41,1-1,19,0-29,0,,2,4,0,1,0,1,lost,
-2026-12-20 13:25,Durham W - Ipswich Town W,England WSL 2,52,0-3,46,30-49,0,,5,13,6,0,0,1,lost,
-2026-12-20 13:25,FC Vaduz - Lugano,Switzerland Super League,11,0-0,0,0-29,0,,0,0,0,0,0,0,won,26
-2026-12-20 13:25,FC Vaduz - Lugano,Switzerland Super League,21,0-0,13,0-29,0,,0,0,2,0,1,1,won,26
-2026-12-20 13:25,AEK Larnaca - Nea Salamis,Cyprus 1st Division,10,1-0,54,50-64,0,,2,2,2,0,0,0,lost,
-2026-12-20 13:25,Budapest Honved - Gyori ETO,Hungary NB I,52,0-1,46,30-49,0,,5,12,4,1,0,1,lost,
-2026-12-20 13:25,Ratchaburi FC - Pattani FC,Thailand Thai League,54,1-0,30,30-49,0,,3,9,4,1,0,1,lost,
-2026-12-20 13:25,Igdir FK - Van Spor Kulubu,Turkiye 1st Lig,10,0-0,27,0-29,0,,1,1,1,0,0,0,lost,
-2026-12-20 13:31,Samsunspor - Gaziantep FK,Turkiye Süper Lig,20,0-0,20,0-29,0,,0,2,2,1,0,1,won,31
-2026-12-20 13:31,Aberdeen - Celtic,Scotland Premiership,58,0-2,54,50-64,0,,8,11,6,0,0,1,lost,
-2026-12-20 13:31,Albacete - Mallorca,Spain LaLiga 2,14,0-0,22,0-29,0,,1,2,1,0,0,0,won,29
-2026-12-20 13:31,Albacete - Mallorca,Spain LaLiga 2,24,0-0,25,0-29,0,,1,2,3,2,0,1,won,29
-2026-12-20 13:31,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,51,1-1,23,0-29,0,,3,5,1,1,0,1,won,61
-2026-12-20 13:31,Durham W - Ipswich Town W,England WSL 2,62,0-3,50,50-64,0,,7,15,7,0,0,1,won,72
-2026-12-20 13:31,RB Leipzig W - Hoffenheim W,Germany Frauen-Bundesliga,15,1-0,18,0-29,0,,1,1,1,0,0,0,lost,
-2026-12-20 13:35,Colchester United - Fleetwood Town,England League 2,21,0-0,18,0-29,0,0.24,0,2,1,1,0,1,lost,
-2026-12-20 13:35,Aberdeen - Celtic,Scotland Premiership,63,0-2,59,50-64,0,,8,12,9,0,0,1,lost,
-2026-12-20 13:35,AEK Larnaca - Nea Salamis,Cyprus 1st Division,20,1-0,37,30-49,0,,2,3,3,0,0,1,lost,
-2026-12-20 13:35,VfB Stuttgart II - 1. FC Saarbrucken,Germany 3. Liga,40,0-1,0,0-29,0,,0,0,0,2,0,1,won,48
-2026-12-20 13:35,Budapest Honved - Gyori ETO,Hungary NB I,62,0-1,31,30-49,0,,5,13,5,1,1,1,lost,
-2026-12-20 13:35,Ratchaburi FC - Pattani FC,Thailand Thai League,64,1-0,30,30-49,0,,3,11,6,2,0,1,won,79
-2026-12-20 13:35,Igdir FK - Van Spor Kulubu,Turkiye 1st Lig,20,0-0,14,0-29,0,,1,1,1,0,0,1,lost,
-2026-12-20 13:40,Rayo Vallecano - Malaga,Spain LaLiga,24,1-1,38,30-49,0,0.31,2,6,2,0,0,1,lost,
-2026-12-20 13:40,RB Leipzig W - Hoffenheim W,Germany Frauen-Bundesliga,24,1-0,15,0-29,0,,1,2,1,0,0,1,lost,
-2026-12-20 13:40,AEK Larnaca - Nea Salamis,Cyprus 1st Division,31,1-0,39,30-49,0,,2,4,6,0,0,1,won,41
-2026-12-20 13:45,Colchester United - Fleetwood Town,England League 2,31,0-0,31,30-49,0,0.39,0,4,3,1,0,1,lost,
-2026-12-20 13:45,Manchester City W - Everton W,England FA Women’s Super League,70,3-1,41,30-49,0,,10,16,4,3,0,1,lost,
-2026-12-20 13:45,Darmstadt - Greuther Furth,Germany 2. Bundesliga,40,2-0,41,30-49,0,,5,11,4,2,0,1,lost,
-2026-12-20 13:45,FC Vaduz - Lugano,Switzerland Super League,31,1-0,17,0-29,0,,1,1,2,1,1,1,lost,
-2026-12-20 13:45,AEK Larnaca - Nea Salamis,Cyprus 1st Division,41,2-0,54,50-64,0,,5,7,6,0,0,1,won,45
-2026-12-20 13:45,Igdir FK - Van Spor Kulubu,Turkiye 1st Lig,30,0-0,25,0-29,0,,2,3,1,1,0,1,lost,
-2026-12-20 13:50,Standard Liege - Anderlecht,Belgium Belgian Pro League,42,0-1,21,0-29,0,,3,5,3,3,0,1,lost,
-2026-12-20 13:50,Albacete - Mallorca,Spain LaLiga 2,34,0-1,40,30-49,0,,3,5,3,2,0,1,lost,
-2026-12-20 13:55,Darmstadt - Greuther Furth,Germany 2. Bundesliga,51,2-0,35,30-49,0,,5,12,5,2,0,1,lost,
-2026-12-20 13:55,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,43,1-1,54,50-64,0,,5,8,7,2,0,1,won,60
-2026-12-20 13:55,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,50,1-1,56,50-64,0,,5,10,10,2,0,1,won,60
-2026-12-20 13:55,Richards Bay - Siwelele F.C.,South Africa Premiership,10,0-0,40,30-49,0,,2,2,0,0,0,0,lost,
-2026-12-20 13:55,TS Galaxy - Milford FC,South Africa Premiership,11,0-0,0,0-29,0,,0,0,0,0,0,0,lost,
-2026-12-20 13:55,VfB Stuttgart II - 1. FC Saarbrucken,Germany 3. Liga,54,0-2,0,0-29,0,,0,0,0,2,0,1,lost,
-2026-12-20 13:55,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,11,0-0,0,0-29,0,,0,0,0,0,0,0,lost,
-2026-12-20 13:55,Giana Erminio - FC Arzignano Valchiampo,Italy Serie C: Group A,10,1-0,20,0-29,0,,1,1,0,0,0,0,lost,
-2026-12-20 13:55,Union Brescia - Lumezzane,Italy Serie C: Group A,10,0-0,41,30-49,0,,1,3,2,0,0,0,lost,
-2026-12-20 13:55,Perugia - Atalanta U23,Italy Serie C: Group B,10,0-0,18,0-29,0,,0,1,2,0,0,0,lost,
-2026-12-20 13:55,Catania - Foggia,Italy Serie C: Group C,10,1-0,20,0-29,0,,1,1,0,0,0,0,lost,
-2026-12-20 14:00,Lyon - Nancy,France Coupe de France,11,0-0,7,0-29,0,,0,0,1,0,0,0,won,16
-2026-12-20 14:00,Paris FC - Sochaux,France Coupe de France,10,0-0,20,0-29,0,,1,1,0,0,0,0,won,12
-2026-12-20 14:00,Cambuur - FC Groningen,Netherlands Eredivisie,14,0-0,10,0-29,0,,0,0,2,0,0,0,lost,
-2026-12-20 14:00,Feyenoord - FC Twente,Netherlands Eredivisie,14,1-0,22,0-29,0,,1,2,1,0,0,0,lost,
-2026-12-20 14:00,Standard Liege - Anderlecht,Belgium Belgian Pro League,53,0-1,23,0-29,0,,3,6,4,4,0,1,lost,
-2026-12-20 14:00,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,60,2-1,43,30-49,0,,6,12,10,4,0,1,won,66
-2026-12-20 14:00,TS Galaxy - Milford FC,South Africa Premiership,21,0-0,15,0-29,0,,1,1,0,0,0,1,won,31
-2026-12-20 14:00,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,10,0-0,3,0-29,0,,0,1,0,1,0,0,lost,
-2026-12-20 14:05,Darmstadt - Greuther Furth,Germany 2. Bundesliga,61,2-0,39,30-49,0,,6,13,6,3,0,1,lost,
-2026-12-20 14:05,RB Leipzig W - Hoffenheim W,Germany Frauen-Bundesliga,30,1-0,43,30-49,0,,3,4,1,0,0,1,lost,
-2026-12-20 14:05,VfB Stuttgart II - 1. FC Saarbrucken,Germany 3. Liga,63,0-2,0,0-29,0,,0,0,0,2,0,1,lost,
-2026-12-20 14:05,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,21,0-0,38,30-49,0,,1,2,3,0,0,1,lost,
-2026-12-20 14:05,Giana Erminio - FC Arzignano Valchiampo,Italy Serie C: Group A,20,1-0,53,50-64,0,,3,6,0,0,0,1,lost,
-2026-12-20 14:05,Igdir FK - Van Spor Kulubu,Turkiye 1st Lig,40,0-0,13,0-29,0,,2,3,1,1,1,1,won,46
-2026-12-20 14:15,Rayo Vallecano - Malaga,Spain LaLiga,30,1-1,49,30-49,0,0.40,3,8,3,2,0,1,unknown,55
-2026-12-20 14:15,Rayo Vallecano - Malaga,Spain LaLiga,40,1-1,41,30-49,0,0.63,3,9,5,4,0,1,won,55
-2026-12-20 14:15,Lyon - Nancy,France Coupe de France,20,0-1,20,0-29,0,,1,1,1,0,0,1,won,31
-2026-12-20 14:15,Sable FC - Rennes,France Coupe de France,16,0-0,13,0-29,0,,0,2,2,0,0,0,won,30
-2026-12-20 14:15,Sable FC - Rennes,France Coupe de France,20,0-0,10,0-29,0,,0,2,2,0,0,1,won,30
-2026-12-20 14:15,US Castaneenne - Marseille,France Coupe de France,11,0-0,0,0-29,0,,0,0,0,0,0,0,unknown,31
-2026-12-20 14:15,US Castaneenne - Marseille,France Coupe de France,20,0-0,7,0-29,0,,0,0,1,0,0,1,won,31
-2026-12-20 14:15,Valenciennes - Lille,France Coupe de France,11,0-1,18,0-29,0,,1,1,0,0,0,0,lost,
-2026-12-20 14:15,Cambuur - FC Groningen,Netherlands Eredivisie,24,0-0,6,0-29,0,,0,0,2,0,0,1,lost,
-2026-12-20 14:15,Feyenoord - FC Twente,Netherlands Eredivisie,24,1-0,13,0-29,0,,1,2,1,0,0,1,lost,
-2026-12-20 14:15,Colchester United - Fleetwood Town,England League 2,41,0-0,30,30-49,0,0.62,0,6,4,2,0,1,lost,
-2026-12-20 14:15,Samsunspor - Gaziantep FK,Turkiye Süper Lig,31,1-0,38,30-49,0,,2,5,3,1,0,1,unknown,56
-2026-12-20 14:15,Samsunspor - Gaziantep FK,Turkiye Süper Lig,41,1-0,28,0-29,0,,3,6,3,1,0,1,won,56
-2026-12-20 14:15,Standard Liege - Anderlecht,Belgium Belgian Pro League,63,0-1,29,0-29,0,,3,8,6,4,0,1,unknown,83
-2026-12-20 14:15,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,46,2-1,24,0-29,0,,5,7,1,1,0,0,lost,
-2026-12-20 14:15,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,51,2-1,22,0-29,0,,5,7,1,1,0,1,lost,
-2026-12-20 14:15,Richards Bay - Siwelele F.C.,South Africa Premiership,20,0-0,42,30-49,0,,3,3,1,0,0,1,unknown,45
-2026-12-20 14:15,Richards Bay - Siwelele F.C.,South Africa Premiership,30,0-0,22,0-29,0,,3,3,1,0,0,1,won,45
-2026-12-20 14:15,TS Galaxy - Milford FC,South Africa Premiership,31,0-1,52,50-64,0,,4,5,1,0,0,1,lost,
-2026-12-20 14:15,RB Leipzig W - Hoffenheim W,Germany Frauen-Bundesliga,40,1-0,44,30-49,0,,5,6,2,0,0,1,lost,
-2026-12-20 14:15,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,31,0-0,20,0-29,0,,1,2,4,0,0,1,lost,
-2026-12-20 14:15,Giana Erminio - FC Arzignano Valchiampo,Italy Serie C: Group A,30,1-0,53,50-64,0,,4,9,2,0,0,1,lost,
-2026-12-20 14:15,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,24,0-0,1,0-29,0,,0,1,0,1,0,1,lost,
-2026-12-20 14:15,Union Brescia - Lumezzane,Italy Serie C: Group A,20,0-0,57,50-64,0,,2,6,4,0,0,1,lost,
-2026-12-20 14:15,Union Brescia - Lumezzane,Italy Serie C: Group A,30,0-0,48,30-49,0,,3,8,5,0,0,1,lost,
-2026-12-20 14:15,Perugia - Atalanta U23,Italy Serie C: Group B,20,0-0,23,0-29,0,,0,3,3,0,0,1,lost,
-2026-12-20 14:15,Perugia - Atalanta U23,Italy Serie C: Group B,30,0-0,37,30-49,0,,1,5,5,0,0,1,lost,
-2026-12-20 14:15,Catania - Foggia,Italy Serie C: Group C,20,1-0,59,50-64,0,,3,4,2,2,0,1,lost,
-2026-12-20 14:15,Catania - Foggia,Italy Serie C: Group C,30,1-0,56,50-64,0,,5,6,3,2,0,1,lost,
-2026-12-20 14:20,Nottingham Forest - Everton,England Premier League,16,0-0,38,30-49,0,0.21,1,2,4,0,0,0,won,21
-2026-12-20 14:20,Sunderland - Crystal Palace,England Premier League,16,0-0,20,0-29,0,0.15,1,2,1,0,0,0,won,21
-2026-12-20 14:20,Sable FC - Rennes,France Coupe de France,30,0-2,32,30-49,0,,2,4,2,1,0,1,won,34
-2026-12-20 14:20,Valenciennes - Lille,France Coupe de France,20,0-1,28,0-29,0,,1,2,2,0,0,1,lost,
-2026-12-20 14:20,Colchester United - Fleetwood Town,England League 2,50,0-0,28,0-29,0,0.64,1,7,4,2,0,1,lost,
-2026-12-20 14:20,Albacete - Mallorca,Spain LaLiga 2,44,0-1,65,65-79,1,,4,10,8,2,0,1,lost,
-2026-12-20 14:20,Catanzaro - S.S. Arezzo,Italy Serie B,14,0-0,26,0-29,0,,1,4,1,1,0,0,won,19
-2026-12-20 14:20,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,70,3-1,43,30-49,0,,7,13,11,4,0,1,lost,
-2026-12-20 14:20,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,60,2-1,31,30-49,0,,5,8,3,2,0,1,lost,
-2026-12-20 14:20,FC Vaduz - Lugano,Switzerland Super League,41,1-0,50,50-64,0,,3,5,5,2,1,1,lost,
-2026-12-20 14:25,Venezia - Monza,Italy Serie A,15,0-0,0,0-29,0,,0,0,0,0,0,0,won,25
-2026-12-20 14:25,Venezia - Monza,Italy Serie A,20,0-0,0,0-29,0,,0,0,0,0,0,1,won,25
-2026-12-20 14:25,Paris FC - Sochaux,France Coupe de France,20,1-0,29,0-29,0,,2,3,0,0,0,1,lost,
-2026-12-20 14:30,Brighton - Ipswich Town,England Premier League,15,0-0,66,65-79,1,0.70,1,4,2,1,0,0,lost,
-2026-12-20 14:30,Rayo Vallecano - Malaga,Spain LaLiga,55,3-1,80,80+,1,1.70,7,15,8,4,0,1,lost,
-2026-12-20 14:30,Torino - Cagliari,Italy Serie A,14,0-0,4,0-29,0,0.05,0,3,0,1,0,0,lost,
-2026-12-20 14:30,Lyon - Nancy,France Coupe de France,31,1-1,40,30-49,0,,3,4,2,0,0,1,lost,
-2026-12-20 14:30,US Castaneenne - Marseille,France Coupe de France,31,0-2,27,0-29,0,,1,2,3,0,0,1,lost,
-2026-12-20 14:30,Valenciennes - Lille,France Coupe de France,31,0-1,18,0-29,0,,1,4,2,0,0,1,lost,
-2026-12-20 14:30,Colchester United - Fleetwood Town,England League 2,60,0-0,38,30-49,0,0.88,2,10,5,2,0,1,lost,
-2026-12-20 14:30,Samsunspor - Gaziantep FK,Turkiye Süper Lig,56,2-0,43,30-49,0,,5,9,6,2,0,1,lost,
-2026-12-20 14:30,Liverpool W - Crystal Palace W,England FA Women’s Super League,16,1-0,67,65-79,1,,4,6,3,0,0,0,lost,
-2026-12-20 14:30,West Ham United W - Birmingham City W,England FA Women’s Super League,16,0-0,27,0-29,0,,2,3,0,0,0,0,lost,
-2026-12-20 14:30,Albacete - Mallorca,Spain LaLiga 2,54,0-1,38,30-49,0,,4,12,9,4,0,1,lost,
-2026-12-20 14:30,Newcastle United W - Watford W,England WSL 2,11,0-0,16,0-29,0,,0,1,2,0,0,0,lost,
-2026-12-20 14:30,Southampton W - Wolves W,England WSL 2,16,0-0,26,0-29,0,,1,1,3,0,0,0,lost,
-2026-12-20 14:30,FC Vaduz - Lugano,Switzerland Super League,51,1-0,37,30-49,0,,3,8,7,2,1,1,won,69
-2026-12-20 14:30,FC Vaduz - Lugano,Switzerland Super League,64,1-0,42,30-49,0,,4,11,10,2,1,1,won,69
-2026-12-20 14:30,Dinamo Zagreb - Hajduk Split,Croatia HNL,13,0-0,2,0-29,0,,0,1,0,0,1,0,lost,
-2026-12-20 14:30,RB Leipzig W - Hoffenheim W,Germany Frauen-Bundesliga,57,1-0,27,0-29,0,,5,8,3,0,0,1,lost,
-2026-12-20 14:30,AEK Larnaca - Nea Salamis,Cyprus 1st Division,58,3-0,46,30-49,0,,6,12,8,1,0,1,lost,
-2026-12-20 14:30,Odisha FC - Kerala Blasters FC,India Super League,15,0-0,20,0-29,0,,1,2,1,0,0,0,lost,
-2026-12-20 14:35,Brighton - Ipswich Town,England Premier League,20,0-0,100,80+,0,1.33,2,6,2,1,0,1,lost,
-2026-12-20 14:35,Nottingham Forest - Everton,England Premier League,21,1-0,90,80+,1,0.77,3,4,4,0,0,1,lost,
-2026-12-20 14:35,Sunderland - Crystal Palace,England Premier League,21,0-1,53,50-64,0,0.57,2,3,1,0,0,1,lost,
-2026-12-20 14:35,Rayo Vallecano - Malaga,Spain LaLiga,60,3-1,55,50-64,0,1.74,7,16,8,4,0,1,lost,
-2026-12-20 14:35,Torino - Cagliari,Italy Serie A,24,0-0,21,0-29,0,0.15,0,4,2,1,0,1,won,34
-2026-12-20 14:35,Liverpool W - Crystal Palace W,England FA Women’s Super League,21,1-0,57,50-64,0,,4,7,3,0,0,1,lost,
-2026-12-20 14:35,West Ham United W - Birmingham City W,England FA Women’s Super League,21,0-0,20,0-29,0,,2,3,0,0,0,1,lost,
-2026-12-20 14:35,Albacete - Mallorca,Spain LaLiga 2,60,0-1,38,30-49,0,,4,13,10,4,0,1,lost,
-2026-12-20 14:35,Southampton W - Wolves W,England WSL 2,21,0-0,20,0-29,0,,1,1,3,0,0,1,lost,
-2026-12-20 14:35,RB Leipzig W - Hoffenheim W,Germany Frauen-Bundesliga,62,1-0,43,30-49,0,,6,9,4,1,0,1,lost,
-2026-12-20 14:35,AEK Larnaca - Nea Salamis,Cyprus 1st Division,63,3-0,31,30-49,0,,6,12,8,2,0,1,lost,
-2026-12-20 14:35,Odisha FC - Kerala Blasters FC,India Super League,20,0-0,21,0-29,0,,1,3,1,0,0,1,lost,
-2026-12-20 14:35,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,30,0-0,1,0-29,0,,0,1,0,1,0,1,lost,
-2026-12-20 14:35,Igdir FK - Van Spor Kulubu,Turkiye 1st Lig,60,1-0,37,30-49,0,,6,9,1,3,2,1,lost,
-2026-12-20 14:40,Brighton - Ipswich Town,England Premier League,31,0-0,100,80+,0,1.73,4,10,4,1,0,1,won,40
-2026-12-20 14:40,Cambuur - FC Groningen,Netherlands Eredivisie,34,0-0,9,0-29,0,,0,0,3,1,0,1,lost,
-2026-12-20 14:40,Feyenoord - FC Twente,Netherlands Eredivisie,30,1-0,34,30-49,0,,2,3,2,1,0,1,lost,
-2026-12-20 14:40,Samsunspor - Gaziantep FK,Turkiye Süper Lig,61,1-0,30,30-49,0,,5,10,6,2,0,1,lost,
-2026-12-20 14:40,Newcastle United W - Watford W,England WSL 2,22,0-0,39,30-49,0,,0,3,6,0,0,1,lost,
-2026-12-20 14:40,Dinamo Zagreb - Hajduk Split,Croatia HNL,23,0-0,22,0-29,0,,1,2,1,0,1,1,lost,
-2026-12-20 14:40,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,46,0-0,24,0-29,0,,1,3,7,0,0,1,won,53
-2026-12-20 14:40,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,47,0-0,4,0-29,0,,0,3,0,1,0,1,won,52
-2026-12-20 14:45,Nottingham Forest - Everton,England Premier League,31,0-0,43,30-49,0,0.81,2,5,4,0,0,1,won,46
-2026-12-20 14:45,Nottingham Forest - Everton,England Premier League,41,0-0,42,30-49,0,1.08,2,6,4,2,0,1,won,46
-2026-12-20 14:45,Sunderland - Crystal Palace,England Premier League,31,0-1,43,30-49,0,0.69,3,5,1,0,0,1,lost,
-2026-12-20 14:45,Rayo Vallecano - Malaga,Spain LaLiga,70,3-1,83,80+,0,1.92,10,20,11,4,0,1,won,85
-2026-12-20 14:45,Venezia - Monza,Italy Serie A,30,1-1,43,30-49,0,0.54,2,5,0,1,0,1,lost,
-2026-12-20 14:45,Cambuur - FC Groningen,Netherlands Eredivisie,44,0-0,27,0-29,0,,1,2,5,1,0,1,won,54
-2026-12-20 14:45,Feyenoord - FC Twente,Netherlands Eredivisie,44,1-0,34,30-49,0,,3,8,3,3,0,1,won,55
-2026-12-20 14:45,Feyenoord - FC Twente,Netherlands Eredivisie,50,1-0,23,0-29,0,,3,9,3,2,1,1,won,55
-2026-12-20 14:45,Liverpool W - Crystal Palace W,England FA Women’s Super League,31,1-0,94,80+,0,,8,12,4,0,0,1,lost,
-2026-12-20 14:45,West Ham United W - Birmingham City W,England FA Women’s Super League,31,0-0,29,0-29,0,,3,5,0,0,0,1,lost,
-2026-12-20 14:45,Catanzaro - S.S. Arezzo,Italy Serie B,25,0-1,37,30-49,0,,2,6,2,1,0,1,lost,
-2026-12-20 14:45,Newcastle United W - Watford W,England WSL 2,31,0-0,39,30-49,0,,1,5,7,0,0,1,won,42
-2026-12-20 14:45,Southampton W - Wolves W,England WSL 2,31,0-0,34,30-49,0,,2,3,4,0,0,1,won,46
-2026-12-20 14:45,Southampton W - Wolves W,England WSL 2,41,0-0,42,30-49,0,,4,6,4,0,0,1,won,46
-2026-12-20 14:45,Richards Bay - Siwelele F.C.,South Africa Premiership,45,1-0,45,30-49,0,,5,8,3,0,0,1,won,58
-2026-12-20 14:45,Richards Bay - Siwelele F.C.,South Africa Premiership,53,1-0,39,30-49,0,,6,10,3,0,0,1,won,58
-2026-12-20 14:45,Kisvarda FC - MTK Budapest,Hungary NB I,10,0-0,10,0-29,0,,0,1,1,0,0,0,unknown,29
-2026-12-20 14:45,Kisvarda FC - MTK Budapest,Hungary NB I,24,0-0,4,0-29,0,,0,1,1,1,0,1,won,29
-2026-12-20 14:45,Odisha FC - Kerala Blasters FC,India Super League,30,0-0,35,30-49,0,,2,4,3,0,0,1,lost,
-2026-12-20 14:45,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,53,1-0,57,50-64,0,,4,6,8,0,0,1,won,58
-2026-12-20 14:50,Freiburg - VfB Stuttgart,Germany Bundesliga,11,0-0,18,0-29,0,0.03,1,1,1,0,0,0,won,21
-2026-12-20 14:50,Sable FC - Rennes,France Coupe de France,40,0-3,45,30-49,0,,4,9,2,2,0,1,won,48
-2026-12-20 14:50,US Castaneenne - Marseille,France Coupe de France,41,0-2,25,0-29,0,,2,4,3,0,0,1,won,49
-2026-12-20 14:50,Cambuur - FC Groningen,Netherlands Eredivisie,54,1-0,26,0-29,0,,2,5,5,1,0,1,won,60
-2026-12-20 14:50,Rangers - Hearts,Scotland Premiership,13,0-0,14,0-29,0,,0,1,2,0,0,0,won,18
-2026-12-20 14:50,Manchester United W - Tottenham Hotspur W,England FA Women’s Super League,11,0-0,27,0-29,0,,1,2,1,0,0,0,won,21
-2026-12-20 14:50,Albacete - Mallorca,Spain LaLiga 2,70,0-1,40,30-49,0,,5,16,10,4,0,1,unknown,90
-2026-12-20 14:50,Newcastle United W - Watford W,England WSL 2,42,1-0,47,30-49,0,,3,8,8,1,0,1,won,47
-2026-12-20 14:50,Dinamo Zagreb - Hajduk Split,Croatia HNL,33,0-0,18,0-29,0,,1,5,1,1,1,1,won,48
-2026-12-20 14:50,Dinamo Zagreb - Hajduk Split,Croatia HNL,43,0-0,9,0-29,0,,1,5,1,2,1,1,won,48
-2026-12-20 14:50,Giana Erminio - FC Arzignano Valchiampo,Italy Serie C: Group A,48,1-0,54,50-64,0,,6,15,5,1,0,1,lost,
-2026-12-20 14:50,Union Brescia - Lumezzane,Italy Serie C: Group A,47,0-0,51,50-64,0,,5,13,7,1,0,1,lost,
-2026-12-20 14:50,Catania - Foggia,Italy Serie C: Group C,47,1-0,35,30-49,0,,5,9,4,2,0,1,lost,
-2026-12-20 14:55,Lyon - Nancy,France Coupe de France,41,1-1,28,0-29,0,,3,4,4,0,0,1,won,50
-2026-12-20 14:55,Paris FC - Sochaux,France Coupe de France,34,1-0,13,0-29,0,,2,3,0,0,0,1,lost,
-2026-12-20 14:55,Valenciennes - Lille,France Coupe de France,41,0-1,43,30-49,0,,3,8,3,0,0,1,won,53
-2026-12-20 14:55,TS Galaxy - Milford FC,South Africa Premiership,49,0-1,24,0-29,0,,4,9,3,0,0,0,lost,
-2026-12-20 14:55,Giana Erminio - FC Arzignano Valchiampo,Italy Serie C: Group A,53,1-0,47,30-49,0,,6,16,6,1,0,1,lost,
-2026-12-20 14:55,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,52,1-0,25,0-29,0,,1,4,1,1,0,1,lost,
-2026-12-20 14:55,Union Brescia - Lumezzane,Italy Serie C: Group A,52,0-0,38,30-49,0,,5,14,7,2,0,1,won,67
-2026-12-20 14:55,Union Brescia - Lumezzane,Italy Serie C: Group A,62,0-0,51,50-64,0,,6,17,9,2,0,1,won,67
-2026-12-20 14:55,Perugia - Atalanta U23,Italy Serie C: Group B,50,0-0,51,50-64,0,,3,12,10,1,0,1,lost,
-2026-12-20 14:55,Catania - Foggia,Italy Serie C: Group C,52,1-0,42,30-49,0,,5,9,6,2,0,1,won,67
-2026-12-20 14:55,Catania - Foggia,Italy Serie C: Group C,62,1-0,42,30-49,0,,5,14,7,3,0,1,won,67
-2026-12-20 15:00,Paris FC - Sochaux,France Coupe de France,41,1-0,20,0-29,0,,2,4,1,0,0,1,won,57
-2026-12-20 15:00,Paris FC - Sochaux,France Coupe de France,52,1-0,19,0-29,0,,2,6,2,0,0,1,won,57
-2026-12-20 15:00,US Castaneenne - Marseille,France Coupe de France,54,0-4,45,30-49,0,,5,7,5,0,0,1,won,59
-2026-12-20 15:00,Feyenoord - FC Twente,Netherlands Eredivisie,60,1-1,35,30-49,0,,5,11,3,2,1,1,won,70
-2026-12-20 15:00,Sheffield United W - Sunderland W,England WSL 2,10,0-0,25,0-29,0,,0,1,3,0,0,0,won,16
-2026-12-20 15:00,TS Galaxy - Milford FC,South Africa Premiership,54,0-1,34,30-49,0,,4,10,4,0,0,1,lost,
-2026-12-20 15:00,Giana Erminio - FC Arzignano Valchiampo,Italy Serie C: Group A,63,1-0,33,30-49,0,,6,17,6,2,0,1,won,73
-2026-12-20 15:00,Perugia - Atalanta U23,Italy Serie C: Group B,60,0-0,56,50-64,0,,5,15,12,2,0,1,won,70
-2026-12-20 15:05,Sunderland - Crystal Palace,England Premier League,41,0-1,27,0-29,0,0.69,3,5,1,1,0,1,won,46
-2026-12-20 15:05,Freiburg - VfB Stuttgart,Germany Bundesliga,21,1-0,49,30-49,0,0.47,2,2,2,0,0,1,lost,
-2026-12-20 15:05,Sable FC - Rennes,France Coupe de France,53,0-4,40,30-49,0,,6,12,2,3,0,1,won,63
-2026-12-20 15:05,Valenciennes - Lille,France Coupe de France,53,0-2,31,30-49,0,,4,9,4,0,0,1,won,63
-2026-12-20 15:05,Feyenoord - FC Twente,Netherlands Eredivisie,70,1-2,44,30-49,0,,7,14,4,2,1,1,won,75
-2026-12-20 15:05,West Ham United W - Birmingham City W,England FA Women’s Super League,41,0-0,34,30-49,0,,4,7,1,1,0,1,won,48
-2026-12-20 15:05,Manchester United W - Tottenham Hotspur W,England FA Women’s Super League,21,0-1,40,30-49,0,,2,4,2,0,0,1,lost,
-2026-12-20 15:05,Richards Bay - Siwelele F.C.,South Africa Premiership,63,2-0,33,30-49,0,,7,11,3,0,0,1,lost,
-2026-12-20 15:05,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,63,2-0,55,50-64,0,,7,11,8,0,0,1,lost,
-2026-12-20 15:05,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,62,1-0,26,0-29,0,,2,6,3,1,0,1,lost,
-2026-12-20 15:10,Torino - Cagliari,Italy Serie A,34,1-0,73,65-79,1,1.29,3,8,2,2,0,1,lost,
-2026-12-20 15:10,Lyon - Nancy,France Coupe de France,50,3-1,39,30-49,0,,4,7,5,4,0,1,lost,
-2026-12-20 15:10,Paris FC - Sochaux,France Coupe de France,62,1-1,36,30-49,0,,4,9,3,0,0,1,won,67
-2026-12-20 15:10,Cambuur - FC Groningen,Netherlands Eredivisie,60,1-1,52,50-64,0,,3,6,9,2,0,1,lost,
-2026-12-20 15:10,Rangers - Hearts,Scotland Premiership,23,2-0,26,0-29,0,,1,3,2,0,0,1,lost,
-2026-12-20 15:10,Catanzaro - S.S. Arezzo,Italy Serie B,34,0-1,61,50-64,0,,4,8,5,1,0,1,lost,
-2026-12-20 15:10,TS Galaxy - Milford FC,South Africa Premiership,64,0-1,37,30-49,0,,5,14,4,1,0,1,lost,
-2026-12-20 15:15,Brighton - Ipswich Town,England Premier League,40,1-0,85,80+,1,1.96,5,12,5,1,0,1,lost,
-2026-12-20 15:15,Sunderland - Crystal Palace,England Premier League,51,0-2,41,30-49,0,0.79,5,8,1,2,0,1,won,56
-2026-12-20 15:15,Freiburg - VfB Stuttgart,Germany Bundesliga,31,1-0,57,50-64,0,0.87,3,4,3,0,0,1,lost,
-2026-12-20 15:15,Venezia - Monza,Italy Serie A,40,1-1,23,0-29,0,0.67,2,5,0,2,0,1,lost,
-2026-12-20 15:15,Sable FC - Rennes,France Coupe de France,63,0-5,70,65-79,0,,10,18,3,3,0,1,won,73
-2026-12-20 15:15,Cambuur - FC Groningen,Netherlands Eredivisie,70,1-1,32,30-49,0,,4,7,10,2,0,1,won,85
-2026-12-20 15:15,Liverpool W - Crystal Palace W,England FA Women’s Super League,41,1-0,59,50-64,0,,8,14,5,0,0,1,won,59
-2026-12-20 15:15,Liverpool W - Crystal Palace W,England FA Women’s Super League,54,1-0,48,30-49,0,,8,16,6,2,0,1,won,59
-2026-12-20 15:15,Manchester United W - Tottenham Hotspur W,England FA Women’s Super League,31,0-1,44,30-49,0,,2,5,6,0,0,1,lost,
-2026-12-20 15:15,Catanzaro - S.S. Arezzo,Italy Serie B,42,0-1,43,30-49,0,,4,10,6,1,0,1,lost,
-2026-12-20 15:15,Hamburger SV - Bayern Munich W,Germany Frauen-Bundesliga,10,0-1,40,30-49,0,,2,2,0,0,0,0,won,16
-2026-12-20 15:15,Odisha FC - Kerala Blasters FC,India Super League,40,0-0,20,0-29,0,,2,5,3,0,0,1,lost,
-2026-12-20 15:15,Perugia - Atalanta U23,Italy Serie C: Group B,70,0-1,53,50-64,0,,7,17,13,2,0,1,lost,
-2026-12-20 15:20,Brighton - Ipswich Town,England Premier League,51,1-0,72,65-79,0,2.08,5,14,7,1,0,1,won,62
-2026-12-20 15:20,Torino - Cagliari,Italy Serie A,44,1-0,54,50-64,0,1.31,4,9,3,2,0,1,lost,
-2026-12-20 15:20,US Castaneenne - Marseille,France Coupe de France,64,0-5,49,30-49,0,,8,10,5,0,0,1,lost,
-2026-12-20 15:20,Valenciennes - Lille,France Coupe de France,63,1-2,43,30-49,0,,5,14,5,1,0,1,lost,
-2026-12-20 15:20,Southampton W - Wolves W,England WSL 2,53,1-0,49,30-49,0,,6,9,6,0,0,1,won,63
-2026-12-20 15:20,Sheffield United W - Sunderland W,England WSL 2,25,0-1,44,30-49,0,,2,3,5,1,0,1,won,33
-2026-12-20 15:20,Sheffield United W - Sunderland W,England WSL 2,31,0-1,37,30-49,0,,2,4,6,1,0,1,won,33
-2026-12-20 15:20,Dinamo Zagreb - Hajduk Split,Croatia HNL,53,1-0,36,30-49,0,,2,8,4,2,1,1,won,58
-2026-12-20 15:20,Arenas Getxo - Unionistas de Salamanca,Spain Primera Division RFEF: Group 1,11,1-0,21,0-29,0,,1,2,0,0,0,0,won,21
-2026-12-20 15:25,Nottingham Forest - Everton,England Premier League,52,1-0,58,50-64,0,2.28,3,10,4,2,0,1,won,62
-2026-12-20 15:25,Nottingham Forest - Everton,England Premier League,47,1-0,59,50-64,0,2.06,3,10,4,2,0,0,won,62
-2026-12-20 15:25,Torino - Cagliari,Italy Serie A,50,1-0,89,80+,0,1.98,5,11,6,2,0,1,lost,
-2026-12-20 15:25,Venezia - Monza,Italy Serie A,52,1-1,26,0-29,0,0.88,2,5,1,3,0,1,won,67
-2026-12-20 15:25,Venezia - Monza,Italy Serie A,62,1-1,26,0-29,0,0.90,2,6,2,3,0,1,won,67
-2026-12-20 15:25,Lyon - Nancy,France Coupe de France,65,2-1,31,30-49,0,,4,10,7,5,0,1,lost,
-2026-12-20 15:25,Paris FC - Sochaux,France Coupe de France,70,1-3,45,30-49,0,,6,12,4,0,0,1,won,81
-2026-12-20 15:25,St.Truiden - Kortrijk,Belgium Belgian Pro League,14,0-0,32,30-49,0,,1,2,3,1,0,0,won,24
-2026-12-20 15:25,West Ham United W - Birmingham City W,England FA Women’s Super League,53,0-1,38,30-49,0,,6,10,1,2,0,1,lost,
-2026-12-20 15:25,Catanzaro - S.S. Arezzo,Italy Serie B,52,0-1,27,0-29,0,,4,10,6,1,0,1,won,68
-2026-12-20 15:25,Catanzaro - S.S. Arezzo,Italy Serie B,62,0-1,25,0-29,0,,4,11,6,2,0,1,won,68
-2026-12-20 15:25,Leicester City W - Burnley W,England WSL 2,10,0-0,41,30-49,0,,1,3,2,0,0,0,lost,
-2026-12-20 15:25,Olympiacos - Panetolikos,Greece Super League,10,0-0,25,0-29,0,,0,1,3,0,0,0,won,25
-2026-12-20 15:25,Olympiacos - Panetolikos,Greece Super League,20,0-0,46,30-49,0,,0,3,7,0,0,1,won,25
-2026-12-20 15:25,Kisvarda FC - MTK Budapest,Hungary NB I,35,0-1,19,0-29,0,,1,2,2,1,0,1,lost,
-2026-12-20 15:25,Odisha FC - Kerala Blasters FC,India Super League,53,0-0,42,30-49,0,,4,9,5,0,0,1,lost,
-2026-12-20 15:25,Antequera CF - CDA Aguilas FC,Spain Primera Division RFEF: Group 2,10,0-0,27,0-29,0,,1,1,1,0,0,0,lost,
-2026-12-20 15:30,Brighton - Ipswich Town,England Premier League,62,2-0,100,80+,1,3.11,9,18,8,1,0,1,won,72
-2026-12-20 15:30,Lyon - Nancy,France Coupe de France,70,2-1,41,30-49,0,,5,12,7,5,0,1,lost,
-2026-12-20 15:30,St.Truiden - Kortrijk,Belgium Belgian Pro League,24,1-0,33,30-49,0,,2,3,3,1,0,1,won,29
-2026-12-20 15:30,Newcastle United W - Watford W,England WSL 2,54,2-0,76,65-79,1,,7,11,13,1,0,1,lost,
-2026-12-20 15:30,Sheffield United W - Sunderland W,England WSL 2,40,0-2,39,30-49,0,,3,5,7,1,0,1,won,46
-2026-12-20 15:30,UTA Arad - Universitatea Cluj,Romania Liga 1,14,0-0,32,30-49,0,,1,2,3,0,0,0,won,29
-2026-12-20 15:30,UTA Arad - Universitatea Cluj,Romania Liga 1,24,0-0,25,0-29,0,,1,4,3,0,0,1,won,29
-2026-12-20 15:30,Omonia Nicosia - Aris Limassol,Cyprus 1st Division,12,1-0,16,0-29,0,,1,1,0,0,0,0,won,27
-2026-12-20 15:30,Omonia Nicosia - Aris Limassol,Cyprus 1st Division,21,1-0,55,50-64,0,,3,3,2,0,0,1,won,27
-2026-12-20 15:35,Liverpool W - Crystal Palace W,England FA Women’s Super League,64,1-1,77,65-79,1,,12,22,6,2,0,1,lost,
-2026-12-20 15:35,West Ham United W - Birmingham City W,England FA Women’s Super League,63,0-1,27,0-29,0,,6,12,1,3,0,1,lost,
-2026-12-20 15:35,Southampton W - Wolves W,England WSL 2,63,2-0,50,50-64,0,,7,12,8,2,0,1,lost,
-2026-12-20 15:35,Leicester City W - Burnley W,England WSL 2,20,0-0,36,30-49,0,,2,4,2,0,0,1,lost,
-2026-12-20 15:35,Hamburger SV - Bayern Munich W,Germany Frauen-Bundesliga,20,0-2,53,50-64,0,,3,4,2,0,0,1,lost,
-2026-12-20 15:35,Kisvarda FC - MTK Budapest,Hungary NB I,45,0-1,18,0-29,0,,1,2,4,2,0,1,lost,
-2026-12-20 15:35,Odisha FC - Kerala Blasters FC,India Super League,63,0-0,43,30-49,0,,6,11,6,1,0,1,lost,
-2026-12-20 15:35,SD Huesca - Real Madrid Castilla,Spain Primera Division RFEF: Group 2,30,0-1,23,0-29,0,,3,4,1,0,0,0,won,34
-2026-12-20 15:40,Nottingham Forest - Everton,England Premier League,62,2-0,71,65-79,1,2.46,5,12,5,2,0,1,won,77
-2026-12-20 15:40,Sunderland - Crystal Palace,England Premier League,61,1-2,60,50-64,0,1.22,7,11,4,2,0,1,lost,
-2026-12-20 15:40,Celta Vigo - Atletico Madrid,Spain LaLiga,10,0-0,55,50-64,0,0.28,2,4,1,0,0,0,lost,
-2026-12-20 15:40,Freiburg - VfB Stuttgart,Germany Bundesliga,41,1-0,50,50-64,0,1.11,3,6,4,1,0,1,won,51
-2026-12-20 15:40,Torino - Cagliari,Italy Serie A,61,1-0,81,80+,1,2.12,7,15,9,2,0,1,lost,
-2026-12-20 15:40,Rangers - Hearts,Scotland Premiership,33,2-0,18,0-29,0,,1,3,3,0,0,1,lost,
-2026-12-20 15:40,Newcastle United W - Watford W,England WSL 2,64,2-0,67,65-79,0,,8,15,16,1,0,1,lost,
-2026-12-20 15:40,Leicester City W - Burnley W,England WSL 2,31,0-0,25,0-29,0,,2,4,3,0,0,1,won,40
-2026-12-20 15:40,Dinamo Zagreb - Hajduk Split,Croatia HNL,63,1-1,23,0-29,0,,3,9,4,2,1,1,lost,
-2026-12-20 15:40,Kisvarda FC - MTK Budapest,Hungary NB I,51,0-1,22,0-29,0,,1,5,4,2,0,1,lost,
-2026-12-20 15:40,Antequera CF - CDA Aguilas FC,Spain Primera Division RFEF: Group 2,31,0-0,31,30-49,0,,2,3,4,3,0,1,won,40
-2026-12-20 15:43,Manchester United W - Tottenham Hotspur W,England FA Women’s Super League,41,0-1,33,30-49,0,,2,7,7,1,0,1,lost,
-2026-12-20 15:43,Omonia Nicosia - Aris Limassol,Cyprus 1st Division,31,2-0,55,50-64,0,,5,7,2,0,0,1,won,40
-2026-12-20 15:43,Kisvarda FC - MTK Budapest,Hungary NB I,61,0-1,10,0-29,0,,1,5,4,3,0,1,won,70
-2026-12-20 15:45,Rangers - Hearts,Scotland Premiership,43,2-0,21,0-29,0,,1,5,4,0,0,1,won,56
-2026-12-20 15:45,Rangers - Hearts,Scotland Premiership,51,2-0,20,0-29,0,,1,6,5,2,0,1,won,56
-2026-12-20 15:45,Tenerife - Real Oviedo,Spain LaLiga 2,15,0-0,9,0-29,0,,0,2,1,0,0,0,lost,
-2026-12-20 15:45,Olympiacos - Panetolikos,Greece Super League,31,1-0,39,30-49,0,,1,5,8,0,0,1,lost,
-2026-12-20 15:45,SC Verl - TSV Havelse,Germany 3. Liga,13,1-1,33,30-49,0,,2,3,0,0,0,0,won,15
-2026-12-20 15:45,Arenas Getxo - Unionistas de Salamanca,Spain Primera Division RFEF: Group 1,30,2-0,38,30-49,0,,3,7,1,0,0,1,lost,
-2026-12-20 15:45,Sporting Hasselt - KSC Lokeren,Belgium Challenger Pro League,30,0-0,24,0-29,0,,1,6,5,0,0,0,lost,
-2026-12-20 15:50,Celta Vigo - Atletico Madrid,Spain LaLiga,20,0-0,55,50-64,0,0.35,3,5,3,0,0,1,lost,
-2026-12-20 15:50,Panathinaikos - Iraklis,Greece Super League,12,0-0,15,0-29,0,,0,1,2,0,0,0,won,19
-2026-12-20 15:50,UTA Arad - Universitatea Cluj,Romania Liga 1,34,0-1,42,30-49,0,,3,7,3,1,0,1,won,49
-2026-12-20 15:50,UTA Arad - Universitatea Cluj,Romania Liga 1,43,0-1,28,0-29,0,,3,9,3,1,0,1,won,49
-2026-12-20 15:55,Freiburg - VfB Stuttgart,Germany Bundesliga,51,1-1,96,80+,1,2.41,6,10,6,1,0,1,lost,
-2026-12-20 15:55,Nacional - Moreirense,Portugal Primeira Liga,10,0-1,20,0-29,0,,1,1,0,0,0,0,lost,
-2026-12-20 15:55,Tenerife - Real Oviedo,Spain LaLiga 2,24,0-0,34,30-49,0,,1,5,2,0,0,1,lost,
-2026-12-20 15:55,Servette - Young Boys,Switzerland Super League,10,0-0,7,0-29,0,,0,0,1,1,0,0,lost,
-2026-12-20 15:55,Thun - Sion,Switzerland Super League,10,0-0,0,0-29,0,,0,0,0,0,0,0,lost,
-2026-12-20 15:55,SC Verl - TSV Havelse,Germany 3. Liga,20,1-2,21,0-29,0,,2,3,0,0,0,1,won,25
-2026-12-20 16:00,Celta Vigo - Atletico Madrid,Spain LaLiga,30,0-0,44,30-49,0,0.52,3,7,4,0,0,1,lost,
-2026-12-20 16:00,Manchester United W - Tottenham Hotspur W,England FA Women’s Super League,55,0-1,29,0-29,0,,3,9,7,1,0,1,lost,
-2026-12-20 16:00,Manchester United W - Tottenham Hotspur W,England FA Women’s Super League,60,0-1,22,0-29,0,,3,9,7,1,0,1,lost,
-2026-12-20 16:00,Tenerife - Real Oviedo,Spain LaLiga 2,30,0-0,20,0-29,0,,1,6,2,0,0,1,lost,
-2026-12-20 16:00,Kisvarda FC - MTK Budapest,Hungary NB I,70,0-2,36,30-49,0,,2,6,8,4,0,1,won,86
-2026-12-20 16:05,Freiburg - VfB Stuttgart,Germany Bundesliga,61,1-1,95,80+,0,2.93,8,14,8,1,0,1,lost,
-2026-12-20 16:05,Nacional - Moreirense,Portugal Primeira Liga,20,0-1,10,0-29,0,,1,1,0,0,0,1,lost,
-2026-12-20 16:05,Rangers - Hearts,Scotland Premiership,61,4-0,33,30-49,0,,3,9,5,5,0,1,lost,
-2026-12-20 16:05,Thun - Sion,Switzerland Super League,21,0-0,7,0-29,0,,0,2,0,1,0,1,lost,
-2026-12-20 16:05,Hamburger SV - Bayern Munich W,Germany Frauen-Bundesliga,31,0-2,59,50-64,0,,5,8,3,0,0,1,won,48
-2026-12-20 16:05,Hamburger SV - Bayern Munich W,Germany Frauen-Bundesliga,40,0-2,42,30-49,0,,5,11,3,0,0,1,won,48
-2026-12-20 16:10,St.Truiden - Kortrijk,Belgium Belgian Pro League,34,2-0,64,50-64,0,,4,7,6,2,0,1,won,51
-2026-12-20 16:10,St.Truiden - Kortrijk,Belgium Belgian Pro League,40,2-0,52,50-64,0,,5,9,6,2,0,1,won,51
-2026-12-20 16:10,Sheffield United W - Sunderland W,England WSL 2,52,0-3,44,30-49,0,,4,8,9,1,0,1,lost,
-2026-12-20 16:10,Servette - Young Boys,Switzerland Super League,21,0-0,3,0-29,0,,0,0,1,1,0,1,unknown,40
-2026-12-20 16:10,Servette - Young Boys,Switzerland Super League,31,0-0,8,0-29,0,,0,0,2,2,0,1,won,40
-2026-12-20 16:10,Panathinaikos - Iraklis,Greece Super League,24,0-0,29,0-29,0,,1,3,3,0,0,1,lost,
-2026-12-20 16:10,SD Huesca - Real Madrid Castilla,Spain Primera Division RFEF: Group 2,40,0-2,38,30-49,0,,4,5,3,1,0,1,won,51
-2026-12-20 16:15,Nacional - Moreirense,Portugal Primeira Liga,30,0-1,15,0-29,0,,1,2,1,0,0,1,lost,
-2026-12-20 16:15,Leicester City W - Burnley W,England WSL 2,40,1-0,55,50-64,0,,3,7,7,0,0,1,lost,
-2026-12-20 16:15,Thun - Sion,Switzerland Super League,31,0-0,21,0-29,0,,1,5,0,2,0,1,lost,
-2026-12-20 16:15,Olympiacos - Panetolikos,Greece Super League,40,1-0,44,30-49,0,,1,7,11,0,0,1,lost,
-2026-12-20 16:15,AS Real Bamako - Black Bulls Maputo,Africa Confederation Cup: Group D,10,0-0,14,0-29,0,,0,2,1,0,0,0,won,16
-2026-12-20 16:15,SC Verl - TSV Havelse,Germany 3. Liga,30,2-2,27,0-29,0,,3,4,0,0,0,1,lost,
-2026-12-20 16:15,Arenas Getxo - Unionistas de Salamanca,Spain Primera Division RFEF: Group 1,44,2-0,84,80+,1,,8,15,5,2,0,1,won,58
-2026-12-20 16:20,Celta Vigo - Atletico Madrid,Spain LaLiga,40,0-0,49,30-49,0,0.58,4,9,6,1,0,1,won,47
-2026-12-20 16:20,Go Ahead Eagles - Ajax,Netherlands Eredivisie,15,0-0,52,50-64,0,,2,5,4,0,0,0,lost,
-2026-12-20 16:20,St.Truiden - Kortrijk,Belgium Belgian Pro League,51,3-0,43,30-49,0,,5,9,9,2,0,1,won,61
-2026-12-20 16:20,Sheffield United W - Sunderland W,England WSL 2,62,0-3,35,30-49,0,,4,10,10,1,0,1,lost,
-2026-12-20 16:20,Olympiacos - Panetolikos,Greece Super League,52,1-0,48,30-49,0,,2,10,14,0,0,1,won,62
-2026-12-20 16:20,UTA Arad - Universitatea Cluj,Romania Liga 1,53,0-2,52,50-64,0,,5,13,5,1,0,1,won,58
-2026-12-20 16:20,Omonia Nicosia - Aris Limassol,Cyprus 1st Division,40,3-0,42,30-49,0,,6,8,2,1,0,1,lost,
-2026-12-20 16:20,Antequera CF - CDA Aguilas FC,Spain Primera Division RFEF: Group 2,44,1-0,52,50-64,0,,5,6,6,3,0,1,lost,
-2026-12-20 16:20,Sporting Hasselt - KSC Lokeren,Belgium Challenger Pro League,45,0-0,41,30-49,0,,3,10,6,0,0,1,lost,
-2026-12-20 16:25,Go Ahead Eagles - Ajax,Netherlands Eredivisie,24,0-0,98,80+,1,,4,8,9,0,0,1,lost,
-2026-12-20 16:25,Leicester City W - Burnley W,England WSL 2,51,1-0,31,30-49,0,,3,10,7,0,0,1,lost,
-2026-12-20 16:25,Wiliete Benguela - FC Nouadhibou,Africa CAF Champions League: Group A,10,0-0,3,0-29,0,,0,1,0,0,0,0,lost,
-2026-12-20 16:25,Colombe - Orlando Pirates,Africa CAF Champions League: Group C,10,0-0,10,0-29,0,,0,1,1,0,0,0,lost,
-2026-12-20 16:25,Al Ahly - Raja Casablanca,Africa Confederation Cup: Group A,10,0-0,0,0-29,0,,0,0,0,1,0,0,lost,
-2026-12-20 16:30,Beşiktaş - Rizespor,Turkiye Süper Lig,15,0-0,21,0-29,0,,0,3,3,1,0,0,lost,
-2026-12-20 16:30,St.Truiden - Kortrijk,Belgium Belgian Pro League,61,4-0,41,30-49,0,,6,11,9,2,0,1,won,71
-2026-12-20 16:30,Hamburger SV - Bayern Munich W,Germany Frauen-Bundesliga,53,1-2,57,50-64,0,,8,15,4,3,0,1,unknown,74
-2026-12-20 16:30,Hamburger SV - Bayern Munich W,Germany Frauen-Bundesliga,64,1-2,55,50-64,0,,9,17,7,3,0,1,won,74
-2026-12-20 16:30,Omonia Nicosia - Aris Limassol,Cyprus 1st Division,54,3-0,28,0-29,0,,6,9,2,1,0,1,lost,
-2026-12-20 16:30,Arenas Getxo - Unionistas de Salamanca,Spain Primera Division RFEF: Group 1,58,2-1,97,80+,0,,13,24,9,2,0,1,lost,
-2026-12-20 16:35,Tenerife - Real Oviedo,Spain LaLiga 2,45,0-0,47,30-49,0,,3,10,6,0,0,1,lost,
-2026-12-20 16:35,Palermo - Virtus Entella,Italy Serie B,14,0-0,16,0-29,0,,1,2,0,0,0,0,won,18
-2026-12-20 16:35,Leicester City W - Burnley W,England WSL 2,63,1-0,37,30-49,0,,5,12,7,0,0,1,won,78
-2026-12-20 16:35,Olympiacos - Panetolikos,Greece Super League,62,3-0,64,50-64,0,,5,15,15,0,0,1,lost,
-2026-12-20 16:35,Wiliete Benguela - FC Nouadhibou,Africa CAF Champions League: Group A,20,0-0,8,0-29,0,,0,1,1,0,0,1,lost,
-2026-12-20 16:35,Colombe - Orlando Pirates,Africa CAF Champions League: Group C,20,0-0,19,0-29,0,,0,3,2,1,0,1,lost,
-2026-12-20 16:35,Al Ahly - Raja Casablanca,Africa Confederation Cup: Group A,20,0-0,0,0-29,0,,0,0,0,1,0,1,lost,
-2026-12-20 16:35,AS Real Bamako - Black Bulls Maputo,Africa Confederation Cup: Group D,20,0-1,26,0-29,0,,1,4,1,0,0,1,lost,
-2026-12-20 16:35,Omonia Nicosia - Aris Limassol,Cyprus 1st Division,64,3-0,36,30-49,0,,6,13,3,1,0,1,won,74
-2026-12-20 16:35,Antequera CF - CDA Aguilas FC,Spain Primera Division RFEF: Group 2,70,2-0,32,30-49,0,,6,12,6,3,1,1,won,74
-2026-12-20 16:40,Celta Vigo - Atletico Madrid,Spain LaLiga,52,0-1,46,30-49,0,0.79,5,10,8,2,0,1,lost,
-2026-12-20 16:40,Beşiktaş - Rizespor,Turkiye Süper Lig,20,0-0,21,0-29,0,,0,4,3,1,0,1,lost,
-2026-12-20 16:40,Tenerife - Real Oviedo,Spain LaLiga 2,53,0-0,38,30-49,0,,4,12,6,0,0,1,lost,
-2026-12-20 16:40,Servette - Young Boys,Switzerland Super League,40,0-1,30,30-49,0,,2,3,2,3,0,1,won,50
-2026-12-20 16:40,Panathinaikos - Iraklis,Greece Super League,34,0-0,30,30-49,0,,1,5,5,0,0,1,won,51
-2026-12-20 16:40,Panathinaikos - Iraklis,Greece Super League,44,0-0,33,30-49,0,,2,5,7,1,0,1,won,51
-2026-12-20 16:40,UTA Arad - Universitatea Cluj,Romania Liga 1,63,2-3,43,30-49,0,,6,14,7,1,0,1,lost,
-2026-12-20 16:45,Union Berlin - Hoffenheim,Germany Bundesliga,11,0-1,74,65-79,1,0.59,2,3,0,0,0,0,won,16
-2026-12-20 16:45,Beşiktaş - Rizespor,Turkiye Süper Lig,31,0-0,46,30-49,0,,2,8,4,1,0,1,won,45
-2026-12-20 16:45,Thun - Sion,Switzerland Super League,41,0-0,22,0-29,0,,2,7,0,3,0,1,lost,
-2026-12-20 16:45,Panathinaikos - Iraklis,Greece Super League,51,1-0,48,30-49,0,,4,8,7,1,0,1,won,56
-2026-12-20 16:45,Colombe - Orlando Pirates,Africa CAF Champions League: Group C,31,0-0,20,0-29,0,,1,4,2,1,0,1,lost,
-2026-12-20 16:45,Al Ahly - Raja Casablanca,Africa Confederation Cup: Group A,30,0-0,18,0-29,0,,1,1,1,3,0,1,lost,
-2026-12-20 16:45,AS Real Bamako - Black Bulls Maputo,Africa Confederation Cup: Group D,31,0-1,18,0-29,0,,1,6,1,0,0,1,won,45
-2026-12-20 16:45,AS Real Bamako - Black Bulls Maputo,Africa Confederation Cup: Group D,41,0-1,15,0-29,0,,1,6,2,0,0,1,won,45
-2026-12-20 16:45,Treviso - Carpi,Italy Serie C: Group A,10,0-0,33,30-49,0,,1,3,1,0,0,0,won,15
-2026-12-20 16:50,Celta Vigo - Atletico Madrid,Spain LaLiga,62,0-1,44,30-49,0,0.88,5,12,10,2,0,1,lost,
-2026-12-20 16:50,Riviera - AS Monaco,France Coupe de France,14,0-0,60,50-64,0,,3,4,3,0,0,0,won,19
-2026-12-20 16:50,Tenerife - Real Oviedo,Spain LaLiga 2,63,0-0,32,30-49,0,,4,12,8,1,0,1,lost,
-2026-12-20 16:50,Palermo - Virtus Entella,Italy Serie B,24,1-0,79,65-79,1,,5,8,1,1,0,1,won,34
-2026-12-20 16:50,SC Verl - TSV Havelse,Germany 3. Liga,40,2-2,45,30-49,0,,5,7,1,0,0,1,unknown,59
-2026-12-20 16:50,SC Verl - TSV Havelse,Germany 3. Liga,54,2-2,39,30-49,0,,7,10,1,0,0,1,won,59
-2026-12-20 16:50,Muglaspor - Keciorengucu,Turkiye 1st Lig,33,0-1,15,0-29,0,,1,4,3,0,0,0,lost,
-2026-12-20 16:55,Arsenal - Manchester United,England Premier League,11,1-0,11,0-29,0,0.03,1,1,0,0,0,0,lost,
-2026-12-20 16:55,Go Ahead Eagles - Ajax,Netherlands Eredivisie,34,0-0,54,50-64,0,,4,9,10,0,0,1,lost,
-2026-12-20 16:55,Nacional - Moreirense,Portugal Primeira Liga,48,0-1,19,0-29,0,,3,8,2,3,0,0,lost,
-2026-12-20 16:55,Servette - Young Boys,Switzerland Super League,50,1-1,36,30-49,0,,3,6,4,4,0,1,won,66
-2026-12-20 16:55,Servette - Young Boys,Switzerland Super League,60,1-1,31,30-49,0,,3,7,7,5,0,1,won,66
-2026-12-20 16:55,Thun - Sion,Switzerland Super League,53,0-0,17,0-29,0,,2,10,0,3,0,1,won,68
-2026-12-20 16:55,Thun - Sion,Switzerland Super League,63,0-0,37,30-49,0,,3,13,3,4,0,1,won,68
-2026-12-20 16:55,OFI Crete - Kalamata,Greece Super League,11,0-0,9,0-29,0,,0,1,1,0,0,0,lost,
-2026-12-20 16:55,Puskas FC Academy - Zalaegerszeg,Hungary NB I,10,0-0,10,0-29,0,,0,1,1,0,0,0,lost,
-2026-12-20 16:55,Lecco - Renate,Italy Serie C: Group A,10,0-0,6,0-29,0,,0,2,0,0,0,0,lost,
-2026-12-20 16:55,Guidonia Montecelio - Ravenna,Italy Serie C: Group B,10,0-0,26,0-29,0,,1,3,0,0,0,0,lost,
-2026-12-20 16:55,Giugliano - Cavese,Italy Serie C: Group C,10,0-0,10,0-29,0,,0,1,1,0,0,0,lost,
-2026-12-20 17:00,Bressuire - Genets Anglet,France Coupe de France,10,0-0,0,0-29,0,,0,0,0,0,0,0,lost,
-2026-12-20 17:00,FC Fleury 91 - Concarneau,France Coupe de France,14,0-1,24,0-29,0,,1,3,1,0,0,0,lost,
-2026-12-20 17:00,Riviera - AS Monaco,France Coupe de France,24,0-1,55,50-64,0,,4,5,4,0,0,1,won,30
-2026-12-20 17:01,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,14,0-0,18,0-29,0,,0,1,3,0,0,0,lost,
-2026-12-20 17:01,Nacional - Moreirense,Portugal Primeira Liga,53,0-1,37,30-49,0,,4,10,2,3,0,1,lost,
-2026-12-20 17:01,Palermo - Virtus Entella,Italy Serie B,34,2-0,76,65-79,0,,7,11,4,1,0,1,won,44
-2026-12-20 17:05,Arsenal - Manchester United,England Premier League,21,1-0,21,0-29,0,0.13,2,2,0,0,0,1,won,35
-2026-12-20 17:05,Arsenal - Manchester United,England Premier League,31,1-0,53,50-64,0,0.53,4,4,2,0,0,1,won,35
-2026-12-20 17:05,Riviera - AS Monaco,France Coupe de France,30,0-2,70,65-79,1,,6,7,4,0,0,1,won,34
-2026-12-20 17:05,Go Ahead Eagles - Ajax,Netherlands Eredivisie,44,0-0,41,30-49,0,,4,10,10,0,0,1,lost,
-2026-12-20 17:05,Nacional - Moreirense,Portugal Primeira Liga,63,0-1,49,30-49,0,,5,13,6,3,0,1,won,73
-2026-12-20 17:05,Wiliete Benguela - FC Nouadhibou,Africa CAF Champions League: Group A,31,0-0,20,0-29,0,,0,5,2,0,0,1,lost,
-2026-12-20 17:05,Puskas FC Academy - Zalaegerszeg,Hungary NB I,20,0-0,29,0-29,0,,0,2,4,0,0,1,lost,
-2026-12-20 17:05,Lecco - Renate,Italy Serie C: Group A,20,0-0,61,50-64,0,,3,6,1,1,0,1,won,35
-2026-12-20 17:05,Lecco - Renate,Italy Serie C: Group A,31,0-0,30,30-49,0,,3,6,2,1,0,1,won,35
-2026-12-20 17:05,Giugliano - Cavese,Italy Serie C: Group C,20,0-0,12,0-29,0,,0,1,2,1,0,1,lost,
-2026-12-20 17:10,Union Berlin - Hoffenheim,Germany Bundesliga,21,0-2,97,80+,0,1.29,4,6,0,0,0,1,lost,
-2026-12-20 17:10,Bressuire - Genets Anglet,France Coupe de France,20,0-0,7,0-29,0,,0,0,1,0,0,1,unknown,40
-2026-12-20 17:10,Bressuire - Genets Anglet,France Coupe de France,30,0-0,30,30-49,0,,1,4,2,0,0,1,won,40
-2026-12-20 17:10,FC Fleury 91 - Concarneau,France Coupe de France,24,0-1,20,0-29,0,,1,3,2,0,0,1,lost,
-2026-12-20 17:10,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,24,0-0,29,0-29,0,,0,3,5,0,0,1,lost,
-2026-12-20 17:10,Go Ahead Eagles - Ajax,Netherlands Eredivisie,51,0-0,49,30-49,0,,5,12,10,0,0,1,lost,
-2026-12-20 17:10,Beşiktaş - Rizespor,Turkiye Süper Lig,45,1-0,54,50-64,0,,4,11,8,1,0,1,won,52
-2026-12-20 17:10,Panathinaikos - Iraklis,Greece Super League,61,2-0,55,50-64,0,,7,11,8,1,0,1,unknown,81
-2026-12-20 17:10,OFI Crete - Kalamata,Greece Super League,21,0-0,44,30-49,0,,1,5,3,1,0,1,lost,
-2026-12-20 17:10,Colombe - Orlando Pirates,Africa CAF Champions League: Group C,41,0-0,18,0-29,0,,1,5,3,1,0,1,won,51
-2026-12-20 17:10,SC Verl - TSV Havelse,Germany 3. Liga,64,4-2,0,0-29,0,,0,0,0,1,0,1,lost,
-2026-12-20 17:10,Treviso - Carpi,Italy Serie C: Group A,21,0-1,61,50-64,0,,3,6,3,1,0,1,lost,
-2026-12-20 17:10,Guidonia Montecelio - Ravenna,Italy Serie C: Group B,21,0-0,13,0-29,0,,1,3,0,1,0,1,lost,
-2026-12-20 17:10,Giugliano - Cavese,Italy Serie C: Group C,31,0-0,11,0-29,0,,0,1,3,1,0,1,won,40
-2026-12-20 17:15,Union Berlin - Hoffenheim,Germany Bundesliga,31,0-2,64,50-64,0,1.45,4,7,0,0,0,1,won,46
-2026-12-20 17:15,Union Berlin - Hoffenheim,Germany Bundesliga,41,0-2,52,50-64,0,1.45,4,7,1,0,0,1,won,46
-2026-12-20 17:15,Bressuire - Genets Anglet,France Coupe de France,40,0-1,30,30-49,0,,2,6,3,0,0,1,won,45
-2026-12-20 17:15,OFI Crete - Kalamata,Greece Super League,31,0-0,23,0-29,0,,1,5,4,1,0,1,lost,
-2026-12-20 17:15,Wiliete Benguela - FC Nouadhibou,Africa CAF Champions League: Group A,41,0-0,26,0-29,0,,1,7,3,0,0,1,lost,
-2026-12-20 17:15,Puskas FC Academy - Zalaegerszeg,Hungary NB I,30,0-0,37,30-49,0,,2,4,4,1,0,1,lost,
-2026-12-20 17:15,Treviso - Carpi,Italy Serie C: Group A,31,0-1,47,30-49,0,,4,7,4,1,0,1,lost,
-2026-12-20 17:15,Guidonia Montecelio - Ravenna,Italy Serie C: Group B,31,0-0,21,0-29,0,,2,4,0,2,0,1,lost,
-2026-12-20 17:20,Go Ahead Eagles - Ajax,Netherlands Eredivisie,61,0-0,43,30-49,0,,5,13,12,1,0,1,lost,
-2026-12-20 17:20,SC Verl - TSV Havelse,Germany 3. Liga,70,4-2,0,0-29,0,,0,0,0,1,0,1,lost,
-2026-12-20 17:20,CE Europa - Gimnastic,Spain Primera Division RFEF: Group 2,13,0-0,22,0-29,0,,0,0,4,0,0,0,won,17
-2026-12-20 17:25,Genoa - Udinese,Italy Serie A,10,0-0,1,0-29,0,0.01,0,1,0,0,0,0,lost,
-2026-12-20 17:25,Beşiktaş - Rizespor,Turkiye Süper Lig,52,2-0,50,50-64,0,,5,14,8,2,0,1,lost,
-2026-12-20 17:25,Wiliete Benguela - FC Nouadhibou,Africa CAF Champions League: Group A,53,0-0,25,0-29,0,,2,10,3,0,0,1,lost,
-2026-12-20 17:25,Colombe - Orlando Pirates,Africa CAF Champions League: Group C,51,0-1,37,30-49,0,,3,8,4,1,0,1,lost,
-2026-12-20 17:25,Al Ahly - Raja Casablanca,Africa Confederation Cup: Group A,46,0-0,28,0-29,0,,4,6,6,3,0,0,lost,
-2026-12-20 17:25,AS Real Bamako - Black Bulls Maputo,Africa Confederation Cup: Group D,54,0-2,46,30-49,0,,4,13,3,1,0,1,won,64
-2026-12-20 17:25,Muglaspor - Keciorengucu,Turkiye 1st Lig,43,0-1,25,0-29,0,,2,6,3,0,0,1,won,59
-2026-12-20 17:25,Muglaspor - Keciorengucu,Turkiye 1st Lig,54,0-1,23,0-29,0,,2,8,4,0,0,1,won,59
-2026-12-20 17:30,Al Ahly - Raja Casablanca,Africa Confederation Cup: Group A,51,0-0,25,0-29,0,,4,6,6,4,0,1,won,66
-2026-12-20 17:30,Al Ahly - Raja Casablanca,Africa Confederation Cup: Group A,61,0-0,30,30-49,0,,5,7,6,4,0,1,won,66
-2026-12-20 17:30,AS Real Bamako - Black Bulls Maputo,Africa Confederation Cup: Group D,64,1-2,43,30-49,0,,6,15,4,1,0,1,won,69
-2026-12-20 17:35,Arsenal - Manchester United,England Premier League,41,2-0,45,30-49,0,0.63,6,6,2,1,0,1,won,46
-2026-12-20 17:35,Genoa - Udinese,Italy Serie A,20,0-0,19,0-29,0,0.04,1,2,1,0,0,1,lost,
-2026-12-20 17:35,Beşiktaş - Rizespor,Turkiye Süper Lig,62,2-0,45,30-49,0,,5,15,11,3,0,1,won,77
-2026-12-20 17:35,Palermo - Virtus Entella,Italy Serie B,44,3-0,61,50-64,0,,8,12,6,3,0,1,lost,
-2026-12-20 17:35,Wiliete Benguela - FC Nouadhibou,Africa CAF Champions League: Group A,63,0-0,30,30-49,0,,3,12,4,1,0,1,lost,
-2026-12-20 17:35,Colombe - Orlando Pirates,Africa CAF Champions League: Group C,61,0-1,22,0-29,0,,3,10,4,1,0,1,lost,
-2026-12-20 17:35,AEL Limassol - APOEL Nicosia,Cyprus 1st Division,13,2-0,51,50-64,0,,3,3,1,0,0,0,lost,
-2026-12-20 17:35,Puskas FC Academy - Zalaegerszeg,Hungary NB I,40,0-0,30,30-49,0,,3,5,4,2,0,1,won,49
-2026-12-20 17:40,FC Fleury 91 - Concarneau,France Coupe de France,30,0-1,38,30-49,0,,2,4,3,0,1,1,lost,
-2026-12-20 17:40,Riviera - AS Monaco,France Coupe de France,44,0-4,72,65-79,0,,9,10,7,2,0,1,won,50
-2026-12-20 17:40,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,33,0-0,35,30-49,0,,1,5,6,0,0,1,lost,
-2026-12-20 17:40,Palermo - Virtus Entella,Italy Serie B,50,3-0,74,65-79,0,,9,14,8,3,0,1,lost,
-2026-12-20 17:40,CE Europa - Gimnastic,Spain Primera Division RFEF: Group 2,22,0-1,35,30-49,0,,1,1,5,1,0,1,lost,
-2026-12-20 17:40,Muglaspor - Keciorengucu,Turkiye 1st Lig,65,1-2,34,30-49,0,,4,10,5,0,0,1,won,74
-2026-12-20 17:45,Arsenal - Manchester United,England Premier League,51,3-1,94,80+,1,2.33,9,11,3,3,0,1,won,56
-2026-12-20 17:45,Genoa - Udinese,Italy Serie A,30,0-0,46,30-49,0,0.67,2,4,2,0,0,1,lost,
-2026-12-20 17:45,OFI Crete - Kalamata,Greece Super League,41,0-0,33,30-49,0,,2,7,5,2,0,1,lost,
-2026-12-20 17:45,Lecco - Renate,Italy Serie C: Group A,40,1-0,39,30-49,0,,4,9,2,1,0,1,lost,
-2026-12-20 17:45,Treviso - Carpi,Italy Serie C: Group A,41,0-1,32,30-49,0,,4,8,4,1,0,1,won,57
-2026-12-20 17:45,Treviso - Carpi,Italy Serie C: Group A,52,0-1,37,30-49,0,,5,9,5,1,1,1,won,57
-2026-12-20 17:45,Guidonia Montecelio - Ravenna,Italy Serie C: Group B,41,0-0,20,0-29,0,,2,7,0,2,0,1,lost,
-2026-12-20 17:45,Giugliano - Cavese,Italy Serie C: Group C,40,1-0,18,0-29,0,,1,2,3,1,0,1,lost,
-2026-12-20 17:45,Merida - CD Extremadura 1924,Spain Primera Division RFEF: Group 1,13,0-0,2,0-29,0,,0,1,0,0,0,0,lost,
-2026-12-20 17:45,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,10,0-0,6,0-29,0,,0,2,0,0,0,0,lost,
-2026-12-20 17:50,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,44,0-0,22,0-29,0,,1,7,6,0,0,1,lost,
-2026-12-20 17:50,Palermo - Virtus Entella,Italy Serie B,60,3-0,63,50-64,0,,10,18,9,4,0,1,won,75
-2026-12-20 17:50,Palermo - Virtus Entella,Italy Serie B,70,3-0,53,50-64,0,,10,21,10,6,0,1,won,75
-2026-12-20 17:50,CE Europa - Gimnastic,Spain Primera Division RFEF: Group 2,32,0-1,35,30-49,0,,2,2,6,1,0,1,lost,
-2026-12-20 17:55,Deportivo Alaves - Elche,Spain LaLiga,10,0-0,41,30-49,0,0.15,2,2,1,0,0,0,lost,
-2026-12-20 17:55,Union Berlin - Hoffenheim,Germany Bundesliga,51,0-3,89,80+,0,1.77,7,11,5,1,0,1,won,66
-2026-12-20 17:55,Union Berlin - Hoffenheim,Germany Bundesliga,62,0-3,72,65-79,0,2.08,9,14,6,2,0,1,won,66
-2026-12-20 17:55,Bressuire - Genets Anglet,France Coupe de France,52,1-2,47,30-49,0,,5,10,4,1,0,1,won,67
-2026-12-20 17:55,Bressuire - Genets Anglet,France Coupe de France,62,1-2,39,30-49,0,,6,12,5,1,0,1,won,67
-2026-12-20 17:55,FC Fleury 91 - Concarneau,France Coupe de France,44,0-1,24,0-29,0,,3,5,3,0,1,1,lost,
-2026-12-20 17:55,Riviera - AS Monaco,France Coupe de France,50,0-5,64,50-64,0,,10,12,7,2,0,1,lost,
-2026-12-20 17:55,Sporting Gijon - Leganes,Spain LaLiga 2,10,0-0,0,0-29,0,,0,0,0,0,0,0,won,25
-2026-12-20 17:55,Sporting Gijon - Leganes,Spain LaLiga 2,20,0-0,7,0-29,0,,0,0,1,0,0,1,won,25
-2026-12-20 17:55,OFI Crete - Kalamata,Greece Super League,53,0-0,41,30-49,0,,4,10,6,2,0,1,lost,
-2026-12-20 17:55,Puskas FC Academy - Zalaegerszeg,Hungary NB I,54,0-1,41,30-49,0,,5,9,5,3,0,1,lost,
-2026-12-20 17:55,Lecco - Renate,Italy Serie C: Group A,50,1-0,25,0-29,0,,4,10,2,1,0,1,lost,
-2026-12-20 17:55,Guidonia Montecelio - Ravenna,Italy Serie C: Group B,52,0-0,52,50-64,0,,5,12,2,2,0,1,won,67
-2026-12-20 17:55,Guidonia Montecelio - Ravenna,Italy Serie C: Group B,62,0-0,39,30-49,0,,6,13,4,2,0,1,won,67
-2026-12-20 17:55,Merida - CD Extremadura 1924,Spain Primera Division RFEF: Group 1,23,0-0,14,0-29,0,,0,3,1,0,0,1,lost,
-2026-12-20 17:55,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,23,0-0,14,0-29,0,,0,2,2,0,0,1,lost,
-2026-12-20 18:00,Getafe - Levante,Spain LaLiga,14,0-0,2,0-29,0,0.03,0,1,0,1,0,0,lost,
-2026-12-20 18:00,FC Fleury 91 - Concarneau,France Coupe de France,53,0-1,27,0-29,0,,4,6,3,0,1,1,lost,
-2026-12-20 18:00,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,54,0-0,25,0-29,0,,1,9,7,0,0,1,lost,
-2026-12-20 18:00,Union St.Gilloise - Club Brugge,Belgium Belgian Pro League,11,1-0,24,0-29,0,,1,3,0,0,0,0,won,28
-2026-12-20 18:00,Union St.Gilloise - Club Brugge,Belgium Belgian Pro League,22,1-0,12,0-29,0,,1,3,0,0,0,1,won,28
-2026-12-20 18:00,FC Andorra - Cadiz,Spain LaLiga 2,13,0-0,8,0-29,0,,0,1,1,0,0,0,lost,
-2026-12-20 18:00,Aris - AEK Athens,Greece Super League,14,0-0,36,30-49,0,,2,3,1,0,0,0,lost,
-2026-12-20 18:00,Giugliano - Cavese,Italy Serie C: Group C,51,1-0,14,0-29,0,,1,4,3,1,0,1,lost,
-2026-12-20 18:05,Arsenal - Manchester United,England Premier League,61,3-2,77,65-79,0,2.95,10,12,3,3,0,1,lost,
-2026-12-20 18:05,OFI Crete - Kalamata,Greece Super League,63,0-0,27,0-29,0,,4,10,7,2,0,1,lost,
-2026-12-20 18:05,Mainz 05 - Bayer Leverkusen W,Germany Frauen-Bundesliga,15,0-1,36,30-49,0,,2,2,2,0,0,0,lost,
-2026-12-20 18:05,Puskas FC Academy - Zalaegerszeg,Hungary NB I,64,0-1,57,50-64,0,,8,13,6,3,0,1,lost,
-2026-12-20 18:05,Lecco - Renate,Italy Serie C: Group A,60,1-0,26,0-29,0,,4,11,3,2,0,1,lost,
-2026-12-20 18:05,Treviso - Carpi,Italy Serie C: Group A,62,2-1,64,50-64,0,,8,12,8,1,1,1,lost,
-2026-12-20 18:10,Deportivo Alaves - Elche,Spain LaLiga,20,0-0,24,0-29,0,0.17,2,3,1,0,0,1,lost,
-2026-12-20 18:10,Getafe - Levante,Spain LaLiga,24,0-0,8,0-29,0,0.05,0,1,1,1,0,1,lost,
-2026-12-20 18:10,FC Fleury 91 - Concarneau,France Coupe de France,63,0-1,50,50-64,0,,6,9,6,2,1,1,won,78
-2026-12-20 18:10,Riviera - AS Monaco,France Coupe de France,60,0-5,61,50-64,0,,11,15,8,2,0,1,unknown,80
-2026-12-20 18:10,Riviera - AS Monaco,France Coupe de France,70,0-5,52,50-64,0,,12,17,8,3,0,1,won,80
-2026-12-20 18:10,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,60,0-0,20,0-29,0,,1,10,7,0,0,1,lost,
-2026-12-20 18:10,Aris - AEK Athens,Greece Super League,24,0-0,24,0-29,0,,2,4,1,0,0,1,lost,
-2026-12-20 18:10,Mainz 05 - Bayer Leverkusen W,Germany Frauen-Bundesliga,24,0-1,51,50-64,0,,3,5,3,0,0,1,lost,
-2026-12-20 18:10,AEL Limassol - APOEL Nicosia,Cyprus 1st Division,31,2-0,46,30-49,0,,3,9,4,2,0,1,lost,
-2026-12-20 18:10,Giugliano - Cavese,Italy Serie C: Group C,61,1-0,11,0-29,0,,1,5,3,1,0,1,lost,
-2026-12-20 18:15,Deportivo Alaves - Elche,Spain LaLiga,30,0-0,69,65-79,1,0.97,4,6,2,0,0,1,lost,
-2026-12-20 18:15,Genoa - Udinese,Italy Serie A,40,0-0,34,30-49,0,0.71,2,5,3,0,0,1,lost,
-2026-12-20 18:15,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,70,0-0,38,30-49,0,,3,13,8,1,0,1,lost,
-2026-12-20 18:15,FC Andorra - Cadiz,Spain LaLiga 2,24,0-0,19,0-29,0,,0,2,3,1,0,1,lost,
-2026-12-20 18:15,Lecco - Renate,Italy Serie C: Group A,70,1-0,22,0-29,0,,4,11,4,2,0,1,lost,
-2026-12-20 18:20,CE Europa - Gimnastic,Spain Primera Division RFEF: Group 2,42,0-1,29,0-29,0,,2,2,8,1,0,1,lost,
-2026-12-20 18:25,Genoa - Udinese,Italy Serie A,54,0-0,31,30-49,0,0.81,3,7,3,0,0,1,won,68
-2026-12-20 18:25,Genoa - Udinese,Italy Serie A,64,0-0,52,50-64,0,1.02,5,11,5,0,0,1,won,68
-2026-12-20 18:25,AEL Limassol - APOEL Nicosia,Cyprus 1st Division,46,2-0,43,30-49,0,,4,12,6,3,0,1,won,61
-2026-12-20 18:25,AEL Limassol - APOEL Nicosia,Cyprus 1st Division,51,2-0,52,50-64,0,,5,13,7,3,0,1,won,61
-2026-12-20 18:25,Merida - CD Extremadura 1924,Spain Primera Division RFEF: Group 1,33,0-0,29,0-29,0,,2,5,1,2,0,1,lost,
-2026-12-20 18:25,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,34,0-0,16,0-29,0,,0,2,4,0,0,1,lost,
-2026-12-20 18:30,CF Estrela da Amadora - Maritimo,Portugal Primeira Liga,13,0-0,35,30-49,0,,2,4,0,0,0,0,lost,
-2026-12-20 18:30,Westerlo - Gent,Belgium Belgian Pro League,10,0-0,27,0-29,0,,1,1,1,0,0,0,won,15
-2026-12-20 18:30,Dinamo Bucuresti - FC Rapid 1923,Romania Liga 1,12,0-0,42,30-49,0,,2,3,1,0,0,0,lost,
-2026-12-20 18:30,Merida - CD Extremadura 1924,Spain Primera Division RFEF: Group 1,43,0-0,21,0-29,0,,2,6,2,3,0,1,won,57
-2026-12-20 18:30,Merida - CD Extremadura 1924,Spain Primera Division RFEF: Group 1,51,0-0,21,0-29,0,,2,7,3,3,0,1,won,57
-2026-12-20 18:30,CE Europa - Gimnastic,Spain Primera Division RFEF: Group 2,53,0-1,39,30-49,0,,3,6,9,1,0,1,lost,
-2026-12-20 18:35,CF Estrela da Amadora - Maritimo,Portugal Primeira Liga,23,0-0,41,30-49,0,,3,5,1,1,0,1,won,32
-2026-12-20 18:35,Sporting Gijon - Leganes,Spain LaLiga 2,31,2-0,37,30-49,0,,2,4,2,2,0,1,lost,
-2026-12-20 18:35,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,40,0-0,31,30-49,0,,0,4,6,0,0,1,unknown,59
-2026-12-20 18:35,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,54,0-0,27,0-29,0,,1,6,8,0,0,1,won,59
-2026-12-20 18:40,Getafe - Levante,Spain LaLiga,34,0-0,11,0-29,0,0.15,0,3,1,2,0,1,lost,
-2026-12-20 18:40,Union St.Gilloise - Club Brugge,Belgium Belgian Pro League,33,2-1,40,30-49,0,,2,6,3,0,0,1,lost,
-2026-12-20 18:40,FC Andorra - Cadiz,Spain LaLiga 2,33,0-0,35,30-49,0,,1,4,5,2,0,1,lost,
-2026-12-20 18:40,Aris - AEK Athens,Greece Super League,30,0-0,46,30-49,0,,3,6,2,0,0,1,lost,
-2026-12-20 18:40,Dinamo Bucuresti - FC Rapid 1923,Romania Liga 1,23,0-0,48,30-49,0,,3,6,2,0,0,1,won,38
-2026-12-20 18:40,Dinamo Bucuresti - FC Rapid 1923,Romania Liga 1,33,0-0,33,30-49,0,,3,7,3,0,0,1,won,38
-2026-12-20 18:40,Mainz 05 - Bayer Leverkusen W,Germany Frauen-Bundesliga,34,0-1,32,30-49,0,,3,7,3,0,0,1,lost,
-2026-12-20 18:40,AEL Limassol - APOEL Nicosia,Cyprus 1st Division,61,2-1,81,80+,1,,9,19,10,3,0,1,lost,
-2026-12-20 18:40,CE Europa - Gimnastic,Spain Primera Division RFEF: Group 2,62,0-1,33,30-49,0,,3,10,9,1,0,1,lost,
-2026-12-20 18:45,Deportivo Alaves - Elche,Spain LaLiga,40,0-0,45,30-49,0,1.06,4,8,2,0,0,1,lost,
-2026-12-20 18:45,Westerlo - Gent,Belgium Belgian Pro League,25,1-0,38,30-49,0,,2,4,3,1,0,1,won,30
-2026-12-20 18:45,Sporting Gijon - Leganes,Spain LaLiga 2,40,2-0,20,0-29,0,,2,4,3,2,0,1,lost,
-2026-12-20 18:45,Mainz 05 - Bayer Leverkusen W,Germany Frauen-Bundesliga,40,0-1,60,50-64,0,,5,9,4,0,0,1,lost,
-2026-12-20 18:45,AEL Limassol - APOEL Nicosia,Cyprus 1st Division,70,2-1,61,50-64,0,,10,21,12,4,0,1,won,81
-2026-12-20 18:45,Hapoel Beer Sheva - Hapoel Ramat Gan,Israel Premier League,13,1-0,53,50-64,0,,2,2,4,1,0,0,won,28
-2026-12-20 18:45,Hapoel Beer Sheva - Hapoel Ramat Gan,Israel Premier League,22,1-0,47,30-49,0,,3,3,4,1,0,1,won,28
-2026-12-20 18:50,Deportivo Alaves - Elche,Spain LaLiga,53,0-0,37,30-49,0,1.11,4,9,3,1,0,1,won,63
-2026-12-20 18:50,Getafe - Levante,Spain LaLiga,44,0-0,13,0-29,0,0.30,0,5,1,2,0,1,lost,
-2026-12-20 18:50,Union St.Gilloise - Club Brugge,Belgium Belgian Pro League,41,2-1,46,30-49,0,,4,9,3,0,0,1,lost,
-2026-12-20 18:50,FC Andorra - Cadiz,Spain LaLiga 2,43,0-0,44,30-49,0,,3,7,6,2,0,1,lost,
-2026-12-20 18:50,Aris - AEK Athens,Greece Super League,44,0-0,29,0-29,0,,3,7,4,0,0,1,lost,
-2026-12-20 18:50,Mainz 05 - Bayer Leverkusen W,Germany Frauen-Bundesliga,53,0-1,69,65-79,1,,8,15,7,0,0,1,won,63
-2026-12-20 18:50,Merida - CD Extremadura 1924,Spain Primera Division RFEF: Group 1,61,1-0,29,0-29,0,,3,9,4,4,0,1,lost,
-2026-12-20 18:55,Getafe - Levante,Spain LaLiga,50,0-0,8,0-29,0,0.30,0,5,1,3,0,1,lost,
-2026-12-20 18:55,Schalke 04 - Borussia M'gladbach,Germany Bundesliga,10,0-0,26,0-29,0,0.02,1,1,2,0,0,0,lost,
-2026-12-20 18:55,FC Andorra - Cadiz,Spain LaLiga 2,51,0-0,31,30-49,0,,3,8,7,3,0,1,won,66
-2026-12-20 18:55,FC Andorra - Cadiz,Spain LaLiga 2,62,0-0,30,30-49,0,,3,12,7,3,0,1,won,66
-2026-12-20 18:55,Sporting Gijon - Leganes,Spain LaLiga 2,53,2-0,15,0-29,0,,2,5,3,2,0,1,lost,
-2026-12-20 18:55,Fortuna Dusseldorf - RW Essen,Germany 3. Liga,11,0-1,7,0-29,0,,0,0,1,0,0,0,won,25
-2026-12-20 18:55,Fortuna Dusseldorf - RW Essen,Germany 3. Liga,21,0-1,3,0-29,0,,0,0,1,0,0,1,won,25
-2026-12-20 18:55,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,64,1-0,26,0-29,0,,2,8,8,0,0,1,lost,
-2026-12-20 19:00,Deportivo Alaves - Elche,Spain LaLiga,63,1-0,58,50-64,0,2.05,5,11,4,1,0,1,won,73
-2026-12-20 19:00,Schalke 04 - Borussia M'gladbach,Germany Bundesliga,20,0-0,54,50-64,0,0.19,2,3,5,1,0,1,won,31
-2026-12-20 19:00,Union St.Gilloise - Club Brugge,Belgium Belgian Pro League,54,2-1,49,30-49,0,,6,11,6,0,0,1,lost,
-2026-12-20 19:00,Westerlo - Gent,Belgium Belgian Pro League,30,2-0,33,30-49,0,,2,6,3,2,0,1,lost,
-2026-12-20 19:00,Sporting Gijon - Leganes,Spain LaLiga 2,62,2-0,46,30-49,0,,4,9,5,2,0,1,won,73
-2026-12-20 19:00,Aris - AEK Athens,Greece Super League,55,0-0,27,0-29,0,,4,8,4,2,0,1,lost,
-2026-12-20 19:00,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,70,1-0,23,0-29,0,,2,8,9,1,0,1,won,85
-2026-12-20 19:05,Getafe - Levante,Spain LaLiga,60,0-0,22,0-29,0,0.40,1,7,2,4,0,1,lost,
-2026-12-20 19:05,Union St.Gilloise - Club Brugge,Belgium Belgian Pro League,63,2-1,31,30-49,0,,6,12,6,1,0,1,won,73
-2026-12-20 19:05,Mainz 05 - Bayer Leverkusen W,Germany Frauen-Bundesliga,63,1-1,58,50-64,0,,10,18,7,1,0,1,lost,
-2026-12-20 19:05,Hapoel Beer Sheva - Hapoel Ramat Gan,Israel Premier League,32,1-1,52,50-64,0,,5,5,4,1,0,1,won,47
-2026-12-20 19:05,Hapoel Beer Sheva - Hapoel Ramat Gan,Israel Premier League,43,1-1,35,30-49,0,,5,7,4,2,0,1,won,47
-2026-12-20 19:10,CF Estrela da Amadora - Maritimo,Portugal Primeira Liga,32,0-1,57,50-64,0,,5,8,2,1,0,1,won,47
-2026-12-20 19:10,CF Estrela da Amadora - Maritimo,Portugal Primeira Liga,43,0-1,38,30-49,0,,5,10,3,1,0,1,won,47
-2026-12-20 19:10,Aris - AEK Athens,Greece Super League,60,0-0,20,0-29,0,,4,8,4,2,0,1,lost,
-2026-12-20 19:15,Getafe - Levante,Spain LaLiga,70,0-0,23,0-29,0,0.51,2,8,3,5,0,1,lost,
-2026-12-20 19:15,Schalke 04 - Borussia M'gladbach,Germany Bundesliga,31,1-0,64,50-64,0,0.70,4,5,6,1,0,1,lost,
-2026-12-20 19:15,Aris - AEK Athens,Greece Super League,70,0-0,41,30-49,0,,5,10,7,2,0,1,lost,
-2026-12-20 19:15,Dinamo Bucuresti - FC Rapid 1923,Romania Liga 1,43,0-1,69,65-79,1,,7,11,4,2,0,1,won,55
-2026-12-20 19:15,Fortuna Dusseldorf - RW Essen,Germany 3. Liga,31,1-1,32,30-49,0,,2,2,2,0,0,1,lost,
-2026-12-20 19:25,USM Alger - CS Sfaxien,Africa Confederation Cup: Group D,10,0-0,14,0-29,0,,0,0,2,0,0,0,lost,
-2026-12-20 19:30,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,13,0-0,27,0-29,0,,0,2,4,0,0,0,lost,
-2026-12-20 19:30,CF Estrela da Amadora - Maritimo,Portugal Primeira Liga,52,1-1,55,50-64,0,,7,13,4,1,0,1,lost,
-2026-12-20 19:35,Westerlo - Gent,Belgium Belgian Pro League,45,2-0,67,65-79,1,,6,11,7,2,0,1,lost,
-2026-12-20 19:35,Dinamo Bucuresti - FC Rapid 1923,Romania Liga 1,55,0-2,43,30-49,0,,7,12,6,2,0,1,lost,
-2026-12-20 19:40,Schalke 04 - Borussia M'gladbach,Germany Bundesliga,40,1-0,52,50-64,0,0.77,5,7,6,2,0,1,won,53
-2026-12-20 19:40,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,23,0-0,44,30-49,0,,0,5,7,0,0,1,lost,
-2026-12-20 19:40,CF Estrela da Amadora - Maritimo,Portugal Primeira Liga,62,1-1,55,50-64,0,,9,16,5,1,0,1,lost,
-2026-12-20 19:40,Dinamo Bucuresti - FC Rapid 1923,Romania Liga 1,65,0-2,53,50-64,0,,8,15,8,2,0,1,lost,
-2026-12-20 19:40,USM Alger - CS Sfaxien,Africa Confederation Cup: Group D,26,0-0,6,0-29,0,,0,0,2,0,0,1,lost,
-2026-12-20 19:45,Westerlo - Gent,Belgium Belgian Pro League,51,2-0,40,30-49,0,,6,12,7,2,0,1,lost,
-2026-12-20 19:45,USM Alger - CS Sfaxien,Africa Confederation Cup: Group D,31,0-0,23,0-29,0,,0,2,3,0,0,1,lost,
-2026-12-20 19:45,Fortuna Dusseldorf - RW Essen,Germany 3. Liga,41,1-1,0,0-29,0,,0,0,0,1,0,1,lost,
-2026-12-20 19:45,Hapoel Beer Sheva - Hapoel Ramat Gan,Israel Premier League,53,1-2,39,30-49,0,,5,9,6,3,0,1,lost,
-2026-12-20 19:50,Westerlo - Gent,Belgium Belgian Pro League,61,2-0,76,65-79,0,,9,17,10,2,0,1,won,76
-2026-12-20 19:50,Fortuna Dusseldorf - RW Essen,Germany 3. Liga,51,1-1,0,0-29,0,,0,0,0,2,0,1,won,61
-2026-12-20 19:55,Hapoel Beer Sheva - Hapoel Ramat Gan,Israel Premier League,63,1-2,29,0-29,0,,5,9,7,4,0,1,won,78
-2026-12-20 19:55,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,10,1-0,26,0-29,0,,1,3,0,0,0,0,lost,
-2026-12-20 20:01,Schalke 04 - Borussia M'gladbach,Germany Bundesliga,53,1-1,58,50-64,0,1.64,5,10,7,2,0,1,lost,
-2026-12-20 20:01,Atalanta - Napoli,Italy Serie A,11,0-0,19,0-29,0,0.04,1,2,1,0,0,0,won,16
-2026-12-20 20:05,Fortuna Dusseldorf - RW Essen,Germany 3. Liga,61,2-1,0,0-29,0,,0,0,0,2,0,1,lost,
-2026-12-20 20:10,Schalke 04 - Borussia M'gladbach,Germany Bundesliga,63,1-1,66,65-79,1,2.16,6,10,9,3,0,1,lost,
-2026-12-20 20:10,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,33,0-0,23,0-29,0,,0,6,7,0,0,1,lost,
-2026-12-20 20:10,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,20,1-0,55,50-64,0,,2,4,4,1,0,1,lost,
-2026-12-20 20:20,Deportivo A Coruna - Real Madrid,Spain LaLiga,10,0-0,59,50-64,0,0.31,2,2,1,0,0,0,won,20
-2026-12-20 20:20,Atalanta - Napoli,Italy Serie A,21,0-1,47,30-49,0,0.33,3,5,1,0,0,1,lost,
-2026-12-20 20:20,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,43,0-0,36,30-49,0,,0,8,10,0,0,1,won,61
-2026-12-20 20:20,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,51,0-0,34,30-49,0,,1,10,10,0,0,1,won,61
-2026-12-20 20:20,USM Alger - CS Sfaxien,Africa Confederation Cup: Group D,41,0-0,20,0-29,0,,0,5,4,0,0,1,unknown,62
-2026-12-20 20:20,USM Alger - CS Sfaxien,Africa Confederation Cup: Group D,52,0-0,20,0-29,0,,0,8,5,1,0,1,won,62
-2026-12-20 20:20,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,34,1-0,39,30-49,0,,3,6,5,1,0,1,won,49
-2026-12-20 20:25,Atalanta - Napoli,Italy Serie A,36,0-1,36,30-49,0,0.44,4,8,2,0,0,1,won,41
-2026-12-20 20:25,USM Alger - CS Sfaxien,Africa Confederation Cup: Group D,62,0-1,40,30-49,0,,3,12,5,1,0,1,won,67
-2026-12-20 20:30,Atalanta - Napoli,Italy Serie A,41,1-1,52,50-64,0,0.83,5,10,2,0,0,1,won,46
-2026-12-20 20:30,Lens - US Reipertswiller,France Coupe de France,19,1-0,35,30-49,0,,3,5,0,0,0,0,won,29
-2026-12-20 20:30,Lens - US Reipertswiller,France Coupe de France,24,1-0,33,30-49,0,,3,6,0,1,0,1,won,29
-2026-12-20 20:35,Deportivo A Coruna - Real Madrid,Spain LaLiga,20,0-1,89,80+,1,0.95,4,6,1,1,0,1,lost,
-2026-12-20 20:35,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,61,1-0,56,50-64,0,,4,13,12,1,0,1,lost,
-2026-12-20 20:35,Castellon - Granada,Spain LaLiga 2,19,0-0,27,0-29,0,,1,6,2,0,0,0,lost,
-2026-12-20 20:40,Castellon - Granada,Spain LaLiga 2,24,0-0,41,30-49,0,,2,7,2,0,0,1,lost,
-2026-12-20 20:45,Deportivo A Coruna - Real Madrid,Spain LaLiga,31,0-1,100,80+,0,2.42,7,10,3,1,0,1,lost,
-2026-12-20 20:55,Santa Clara - Vitoria de Guimaraes,Portugal Primeira Liga,11,0-0,30,30-49,0,,1,3,1,0,0,0,lost,
-2026-12-20 21:00,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,49,1-1,35,30-49,0,,4,8,6,2,0,1,lost,
-2026-12-20 21:00,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,51,1-1,27,0-29,0,,4,8,6,4,0,0,lost,
-2026-12-20 21:10,Atalanta - Napoli,Italy Serie A,51,1-2,63,50-64,0,1.84,6,11,3,0,0,1,won,65
-2026-12-20 21:10,Atalanta - Napoli,Italy Serie A,60,1-2,77,65-79,1,2.40,7,14,5,1,0,1,won,65
-2026-12-20 21:10,Santa Clara - Vitoria de Guimaraes,Portugal Primeira Liga,26,0-0,37,30-49,0,,2,7,2,0,0,1,lost,
-2026-12-20 21:10,Castellon - Granada,Spain LaLiga 2,34,0-0,44,30-49,0,,2,8,6,1,0,1,lost,
-2026-12-20 21:10,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,60,1-1,23,0-29,0,,4,8,6,5,0,1,lost,
-2026-12-20 21:15,Deportivo A Coruna - Real Madrid,Spain LaLiga,40,0-1,95,80+,1,2.47,7,11,4,1,0,1,lost,
-2026-12-20 21:15,Santa Clara - Vitoria de Guimaraes,Portugal Primeira Liga,31,0-0,23,0-29,0,,2,7,2,1,0,1,lost,
-2026-12-20 21:17,Castellon - Granada,Spain LaLiga 2,44,0-0,41,30-49,0,,3,10,7,1,0,1,won,60
-2026-12-20 21:17,Castellon - Granada,Spain LaLiga 2,53,0-0,49,30-49,0,,5,13,7,1,0,1,won,60
-2026-12-20 21:20,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,70,1-1,44,30-49,0,,6,13,6,6,0,1,lost,
-2026-12-20 21:25,Deportivo A Coruna - Real Madrid,Spain LaLiga,52,0-1,90,80+,0,2.99,8,12,5,1,0,1,won,67
-2026-12-20 21:25,Deportivo A Coruna - Real Madrid,Spain LaLiga,60,0-1,96,80+,1,3.12,9,14,7,1,0,1,won,67
-2026-12-20 21:35,Atalanta - Napoli,Italy Serie A,70,2-2,66,65-79,0,2.65,8,15,6,1,0,1,lost,
-2026-12-20 21:35,Castellon - Granada,Spain LaLiga 2,60,1-0,47,30-49,0,,6,14,8,1,0,1,lost,
-2026-12-20 21:45,Santa Clara - Vitoria de Guimaraes,Portugal Primeira Liga,41,0-0,37,30-49,0,,3,8,4,1,0,1,lost,
-2026-12-20 21:50,Santa Clara - Vitoria de Guimaraes,Portugal Primeira Liga,54,0-0,35,30-49,0,,3,10,7,2,0,1,won,64
-2026-12-20 22:05,Santa Clara - Vitoria de Guimaraes,Portugal Primeira Liga,64,0-1,50,50-64,0,,5,13,9,2,0,1,lost,
+date,match,league,minute0,score0,pressure,band,is_signal,xg,sot,shots,corners,yc,rc,has_delta,result,goal_obs_min,no_data,pressure_side,scorer_side,reason
+2026-12-20 02:25,Wellington Phoenix W - Brisbane Roar FC W,Australia A-League Women,10,0-0,66,65-79,1,,3,5,0,0,0,0,won,19,,,,
+2026-12-20 02:50,Wellington Phoenix W - Brisbane Roar FC W,Australia A-League Women,25,1-0,75,65-79,0,,6,9,2,0,0,1,lost,,,,,
+2026-12-20 03:15,Wellington Phoenix W - Brisbane Roar FC W,Australia A-League Women,35,1-0,49,30-49,0,,6,10,3,0,0,1,won,52,,,,
+2026-12-20 03:15,Wellington Phoenix W - Brisbane Roar FC W,Australia A-League Women,44,1-0,54,50-64,0,,7,12,4,0,0,1,won,52,,,,
+2026-12-20 03:30,Wellington Phoenix W - Brisbane Roar FC W,Australia A-League Women,52,2-0,76,65-79,1,,9,18,5,0,0,1,lost,,,,,
+2026-12-20 03:35,Wellington Phoenix W - Brisbane Roar FC W,Australia A-League Women,62,2-0,66,65-79,0,,10,21,8,1,0,1,won,72,,,,
+2026-12-20 06:25,Sydney FC W - Central Coast Mariners W,Australia A-League Women,10,0-0,3,0-29,0,,0,1,0,0,0,0,lost,,,,,
+2026-12-20 06:35,Sydney FC W - Central Coast Mariners W,Australia A-League Women,20,0-0,31,30-49,0,,1,4,1,0,0,1,lost,,,,,
+2026-12-20 06:45,Sydney FC W - Central Coast Mariners W,Australia A-League Women,30,0-0,12,0-29,0,,1,4,1,0,0,1,lost,,,,,
+2026-12-20 07:10,Sydney FC W - Central Coast Mariners W,Australia A-League Women,40,0-0,17,0-29,0,,1,5,2,0,0,1,won,52,,,,
+2026-12-20 07:30,Sydney FC W - Central Coast Mariners W,Australia A-League Women,52,0-1,44,30-49,0,,5,9,2,0,0,1,lost,,,,,
+2026-12-20 07:45,Sydney FC W - Central Coast Mariners W,Australia A-League Women,66,0-1,32,30-49,0,,6,11,3,1,0,1,lost,,,,,
+2026-12-20 08:25,Adelaide United - Newcastle Jets,Australia A-League,11,0-0,9,0-29,0,,0,1,1,0,0,0,lost,,,,,
+2026-12-20 08:35,Adelaide United - Newcastle Jets,Australia A-League,21,0-0,33,30-49,0,,1,2,3,0,0,1,lost,,,,,
+2026-12-20 08:45,Adelaide United - Newcastle Jets,Australia A-League,31,0-0,50,50-64,0,,3,4,5,0,0,1,lost,,,,,
+2026-12-20 09:15,Adelaide United - Newcastle Jets,Australia A-League,41,0-0,47,30-49,0,,3,7,8,0,0,1,won,58,,,,
+2026-12-20 09:15,Adelaide United - Newcastle Jets,Australia A-League,53,0-0,41,30-49,0,,3,9,11,0,0,1,won,58,,,,
+2026-12-20 09:25,AmaZulu FC - Kruger United,South Africa Premiership,14,0-0,10,0-29,0,,0,2,1,0,0,0,won,24,,,,
+2026-12-20 09:35,Adelaide United - Newcastle Jets,Australia A-League,63,0-1,38,30-49,0,,4,10,12,1,0,1,lost,,,,,
+2026-12-20 09:40,AmaZulu FC - Kruger United,South Africa Premiership,24,1-0,22,0-29,0,,0,5,2,0,0,1,lost,,,,,
+2026-12-20 10:10,AmaZulu FC - Kruger United,South Africa Premiership,34,1-0,22,0-29,0,,0,6,4,0,0,1,lost,,,,,
+2026-12-20 10:20,AmaZulu FC - Kruger United,South Africa Premiership,44,1-0,18,0-29,0,,0,7,5,0,0,1,lost,,,,,
+2026-12-20 10:30,AmaZulu FC - Kruger United,South Africa Premiership,54,1-0,22,0-29,0,,0,8,7,1,0,1,lost,,,,,
+2026-12-20 10:40,AmaZulu FC - Kruger United,South Africa Premiership,60,1-0,32,30-49,0,,1,9,8,1,0,1,lost,,,,,
+2026-12-20 10:55,Gençlerbirliği - Corum FK,Turkiye Süper Lig,14,0-0,19,0-29,0,,1,3,0,0,0,0,won,24,,,,
+2026-12-20 11:01,Istanbulspor - Sivasspor,Turkiye 1st Lig,10,0-0,7,0-29,0,,0,0,1,0,0,0,lost,,,,,
+2026-12-20 11:05,Istanbulspor - Sivasspor,Turkiye 1st Lig,20,0-0,4,0-29,0,,0,0,1,1,0,1,lost,,,,,
+2026-12-20 11:10,Gençlerbirliği - Corum FK,Turkiye Süper Lig,24,1-1,80,80+,1,,5,7,2,1,0,1,lost,,,,,
+2026-12-20 11:15,Istanbulspor - Sivasspor,Turkiye 1st Lig,30,0-0,38,30-49,0,,1,5,3,1,0,1,lost,,,,,
+2026-12-20 11:25,CD Teruel - Cartagena,Spain Primera Division RFEF: Group 2,12,0-1,22,0-29,0,,1,1,1,0,0,0,won,22,,,,
+2026-12-20 11:25,Buriram United - Lamphun Warrior,Thailand Thai League,11,0-0,45,30-49,0,,2,3,1,0,0,0,lost,,,,,
+2026-12-20 11:25,Chonburi - Ayutthaya United FC,Thailand Thai League,11,0-0,3,0-29,0,,0,1,0,0,0,0,lost,,,,,
+2026-12-20 11:31,Racing de Ferrol - Zamora,Spain Primera Division RFEF: Group 1,13,0-0,18,0-29,0,,1,2,0,0,0,0,lost,,,,,
+2026-12-20 11:35,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,14,0-0,5,0-29,0,,0,0,1,0,0,0,won,19,,,,
+2026-12-20 11:35,Buriram United - Lamphun Warrior,Thailand Thai League,21,0-0,46,30-49,0,,3,6,1,0,0,1,lost,,,,,
+2026-12-20 11:35,Chonburi - Ayutthaya United FC,Thailand Thai League,21,0-0,46,30-49,0,,2,5,1,0,0,1,lost,,,,,
+2026-12-20 11:40,Gençlerbirliği - Corum FK,Turkiye Süper Lig,34,1-1,47,30-49,0,,6,8,2,3,0,1,lost,,,,,
+2026-12-20 11:40,Racing de Ferrol - Zamora,Spain Primera Division RFEF: Group 1,23,0-0,13,0-29,0,,1,3,0,1,0,1,lost,,,,,
+2026-12-20 11:40,CD Teruel - Cartagena,Spain Primera Division RFEF: Group 2,22,0-2,52,50-64,0,,3,4,2,0,0,1,lost,,,,,
+2026-12-20 11:40,Istanbulspor - Sivasspor,Turkiye 1st Lig,40,0-0,40,30-49,0,,3,7,4,3,0,1,won,51,,,,
+2026-12-20 11:45,Gençlerbirliği - Corum FK,Turkiye Süper Lig,44,1-1,42,30-49,0,,6,10,3,4,0,1,won,55,,,,
+2026-12-20 11:45,Gençlerbirliği - Corum FK,Turkiye Süper Lig,50,1-1,35,30-49,0,,6,11,3,5,0,1,won,55,,,,
+2026-12-20 11:45,PSV W - Feyenoord W,Netherlands Women's Eredivisie,14,0-0,0,0-29,0,,0,0,0,1,0,0,won,29,,,,
+2026-12-20 11:45,PSV W - Feyenoord W,Netherlands Women's Eredivisie,24,0-0,0,0-29,0,,0,0,0,1,0,1,won,29,,,,
+2026-12-20 11:45,Racing de Ferrol - Zamora,Spain Primera Division RFEF: Group 1,34,0-0,33,30-49,0,,3,6,0,2,0,1,won,43,,,,
+2026-12-20 11:45,Buriram United - Lamphun Warrior,Thailand Thai League,31,0-0,59,50-64,0,,4,9,4,0,0,1,lost,,,,,
+2026-12-20 11:45,Chonburi - Ayutthaya United FC,Thailand Thai League,31,0-0,54,50-64,0,,4,7,3,0,0,1,won,46,,,,
+2026-12-20 11:45,Chonburi - Ayutthaya United FC,Thailand Thai League,41,0-0,27,0-29,0,,4,7,3,1,0,1,won,46,,,,
+2026-12-20 11:45,Istanbulspor - Sivasspor,Turkiye 1st Lig,51,1-0,53,50-64,0,,5,10,7,3,0,1,won,56,,,,
+2026-12-20 11:50,CD Teruel - Cartagena,Spain Primera Division RFEF: Group 2,32,0-1,32,30-49,0,,3,5,3,1,0,1,lost,,,,,
+2026-12-20 11:55,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,24,1-0,24,0-29,0,,1,3,1,1,0,1,lost,,,,,
+2026-12-20 11:55,Sporting Club Delhi - Churchill Brothers,India Super League,10,0-0,3,0-29,0,,0,1,0,1,0,0,won,25,,,,
+2026-12-20 11:55,Sporting Club Delhi - Churchill Brothers,India Super League,20,0-0,21,0-29,0,,1,3,0,1,0,1,won,25,,,,
+2026-12-20 12:00,Fiorentina - Bologna,Italy Serie A,14,1-0,20,0-29,0,0.09,2,2,0,0,0,0,lost,,,,,
+2026-12-20 12:00,Desenzano - Cittadella,Italy Serie C: Group A,14,0-0,38,30-49,0,,2,4,1,0,0,0,lost,,,,,
+2026-12-20 12:00,Inter U23 - Casarano,Italy Serie C: Group C,14,0-0,5,0-29,0,,0,2,0,0,0,0,lost,,,,,
+2026-12-20 12:05,Inter U23 - Casarano,Italy Serie C: Group C,24,0-0,15,0-29,0,,0,4,1,0,0,1,won,34,,,,
+2026-12-20 12:05,Istanbulspor - Sivasspor,Turkiye 1st Lig,61,2-0,48,30-49,0,,7,13,7,5,0,1,lost,,,,,
+2026-12-20 12:10,Fiorentina - Bologna,Italy Serie A,24,1-0,70,65-79,1,0.52,6,6,0,1,0,1,lost,,,,,
+2026-12-20 12:10,Gençlerbirliği - Corum FK,Turkiye Süper Lig,60,2-1,62,50-64,0,,8,15,6,5,0,1,lost,,,,,
+2026-12-20 12:10,Desenzano - Cittadella,Italy Serie C: Group A,24,0-0,29,0-29,0,,2,6,1,0,0,1,lost,,,,,
+2026-12-20 12:10,Dolomiti Bellunesi - Pergolettese,Italy Serie C: Group A,14,0-0,20,0-29,0,,0,2,3,1,0,0,lost,,,,,
+2026-12-20 12:10,Buriram United - Lamphun Warrior,Thailand Thai League,41,0-0,46,30-49,0,,5,10,5,0,0,1,won,52,,,,
+2026-12-20 12:15,Gençlerbirliği - Corum FK,Turkiye Süper Lig,70,2-1,46,30-49,0,,8,19,7,6,0,1,lost,,,,,
+2026-12-20 12:15,Sporting Club Delhi - Churchill Brothers,India Super League,30,0-1,37,30-49,0,,3,6,0,1,0,1,lost,,,,,
+2026-12-20 12:20,Durham W - Ipswich Town W,England WSL 2,15,0-1,28,0-29,0,,0,4,4,0,0,0,won,20,,,,
+2026-12-20 12:20,Dolomiti Bellunesi - Pergolettese,Italy Serie C: Group A,24,0-0,29,0-29,0,,1,4,3,1,0,1,lost,,,,,
+2026-12-20 12:20,CD Teruel - Cartagena,Spain Primera Division RFEF: Group 2,42,0-1,66,65-79,1,,5,12,5,1,0,1,lost,,,,,
+2026-12-20 12:20,Buriram United - Lamphun Warrior,Thailand Thai League,52,1-0,86,80+,1,,10,16,7,0,0,1,won,62,,,,
+2026-12-20 12:25,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,34,1-0,18,0-29,0,,1,4,2,2,0,1,lost,,,,,
+2026-12-20 12:25,Budapest Honved - Gyori ETO,Hungary NB I,10,0-0,30,30-49,0,,1,2,1,0,0,0,lost,,,,,
+2026-12-20 12:25,Racing de Ferrol - Zamora,Spain Primera Division RFEF: Group 1,43,1-0,32,30-49,0,,4,7,1,4,0,1,lost,,,,,
+2026-12-20 12:25,Chonburi - Ayutthaya United FC,Thailand Thai League,48,1-0,28,0-29,0,,5,10,3,1,0,0,lost,,,,,
+2026-12-20 12:25,Ratchaburi FC - Pattani FC,Thailand Thai League,11,0-0,24,0-29,0,,1,3,0,0,0,0,lost,,,,,
+2026-12-20 12:30,Aberdeen - Celtic,Scotland Premiership,10,0-0,20,0-29,0,,1,1,0,0,0,0,unknown,31,,,,
+2026-12-20 12:30,Aberdeen - Celtic,Scotland Premiership,24,0-0,41,30-49,0,,2,2,4,0,0,1,won,31,,,,
+2026-12-20 12:30,Charlton Athletic W - Arsenal W,England FA Women’s Super League,14,0-0,32,30-49,0,,1,2,3,0,0,0,lost,,,,,
+2026-12-20 12:30,Manchester City W - Everton W,England FA Women’s Super League,11,1-0,36,30-49,0,,2,2,0,0,0,0,lost,,,,,
+2026-12-20 12:30,PSV W - Feyenoord W,Netherlands Women's Eredivisie,34,1-0,0,0-29,0,,0,0,0,1,0,1,lost,,,,,
+2026-12-20 12:30,Racing de Ferrol - Zamora,Spain Primera Division RFEF: Group 1,52,1-0,58,50-64,0,,6,9,5,4,0,1,lost,,,,,
+2026-12-20 12:30,CD Teruel - Cartagena,Spain Primera Division RFEF: Group 2,54,0-1,68,65-79,0,,6,16,11,2,0,1,lost,,,,,
+2026-12-20 12:30,Chonburi - Ayutthaya United FC,Thailand Thai League,53,1-0,26,0-29,0,,5,10,3,1,0,1,lost,,,,,
+2026-12-20 12:35,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,44,1-0,50,50-64,0,,3,8,5,2,1,1,lost,,,,,
+2026-12-20 12:35,Aberdeen - Celtic,Scotland Premiership,31,0-1,37,30-49,0,,3,3,4,0,0,1,won,35,,,,
+2026-12-20 12:35,Manchester City W - Everton W,England FA Women’s Super League,21,1-0,22,0-29,0,,2,3,0,1,0,1,lost,,,,,
+2026-12-20 12:35,Budapest Honved - Gyori ETO,Hungary NB I,20,0-0,25,0-29,0,,1,3,2,0,0,1,won,35,,,,
+2026-12-20 12:35,Budapest Honved - Gyori ETO,Hungary NB I,30,0-0,26,0-29,0,,2,4,2,0,0,1,won,35,,,,
+2026-12-20 12:35,CD Teruel - Cartagena,Spain Primera Division RFEF: Group 2,64,0-1,45,30-49,0,,6,18,12,2,0,1,won,74,,,,
+2026-12-20 12:35,Buriram United - Lamphun Warrior,Thailand Thai League,62,2-0,55,50-64,0,,11,18,7,1,0,1,won,77,,,,
+2026-12-20 12:35,Chonburi - Ayutthaya United FC,Thailand Thai League,63,1-0,24,0-29,0,,5,11,3,2,1,1,won,73,,,,
+2026-12-20 12:35,Ratchaburi FC - Pattani FC,Thailand Thai League,21,0-0,16,0-29,0,,1,4,0,0,0,1,lost,,,,,
+2026-12-20 12:40,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,51,1-0,40,30-49,0,,3,10,7,2,1,1,lost,,,,,
+2026-12-20 12:40,Charlton Athletic W - Arsenal W,England FA Women’s Super League,24,0-0,28,0-29,0,,1,3,4,0,0,1,lost,,,,,
+2026-12-20 12:40,Durham W - Ipswich Town W,England WSL 2,20,0-2,43,30-49,0,,1,5,4,0,0,1,lost,,,,,
+2026-12-20 12:40,Desenzano - Cittadella,Italy Serie C: Group A,34,0-0,51,50-64,0,,3,11,3,0,0,1,lost,,,,,
+2026-12-20 12:40,Inter U23 - Casarano,Italy Serie C: Group C,34,1-0,18,0-29,0,,1,5,1,1,0,1,won,50,,,,
+2026-12-20 12:40,Inter U23 - Casarano,Italy Serie C: Group C,44,1-0,12,0-29,0,,1,6,1,2,0,1,won,50,,,,
+2026-12-20 12:40,Racing de Ferrol - Zamora,Spain Primera Division RFEF: Group 1,62,1-0,36,30-49,0,,6,11,6,4,1,1,lost,,,,,
+2026-12-20 12:40,Ratchaburi FC - Pattani FC,Thailand Thai League,31,0-0,30,30-49,0,,2,6,1,0,0,1,won,41,,,,
+2026-12-20 12:45,Fiorentina - Bologna,Italy Serie A,34,1-0,44,30-49,0,0.72,6,6,1,1,0,1,won,52,,,,
+2026-12-20 12:45,Fiorentina - Bologna,Italy Serie A,44,1-0,40,30-49,0,0.78,6,7,2,4,0,1,won,52,,,,
+2026-12-20 12:45,Manchester City W - Everton W,England FA Women’s Super League,31,1-0,20,0-29,0,,2,5,0,1,0,1,won,45,,,,
+2026-12-20 12:45,Manchester City W - Everton W,England FA Women’s Super League,41,1-0,44,30-49,0,,4,9,1,1,0,1,won,45,,,,
+2026-12-20 12:45,Darmstadt - Greuther Furth,Germany 2. Bundesliga,10,1-0,34,30-49,0,,1,1,2,0,0,0,won,15,,,,
+2026-12-20 12:45,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,11,0-0,3,0-29,0,,0,1,0,0,0,0,won,15,,,,
+2026-12-20 12:45,Durham W - Ipswich Town W,England WSL 2,30,0-2,42,30-49,0,,2,7,5,0,0,1,lost,,,,,
+2026-12-20 12:45,Sporting Club Delhi - Churchill Brothers,India Super League,40,0-1,25,0-29,0,,3,7,1,1,0,1,lost,,,,,
+2026-12-20 12:45,Inter U23 - Casarano,Italy Serie C: Group C,50,2-0,27,0-29,0,,1,9,2,3,0,1,won,55,,,,
+2026-12-20 12:45,PSV W - Feyenoord W,Netherlands Women's Eredivisie,44,1-0,0,0-29,0,,0,0,0,2,1,1,lost,,,,,
+2026-12-20 12:50,NEC Nijmegen - ADO Den Haag,Netherlands Eredivisie,61,1-0,33,30-49,0,,4,12,7,2,1,1,won,76,,,,
+2026-12-20 12:50,Desenzano - Cittadella,Italy Serie C: Group A,44,0-0,45,30-49,0,,4,14,4,0,0,1,won,61,,,,
+2026-12-20 12:50,Desenzano - Cittadella,Italy Serie C: Group A,51,0-0,42,30-49,0,,5,14,5,0,0,1,won,61,,,,
+2026-12-20 12:50,Dolomiti Bellunesi - Pergolettese,Italy Serie C: Group A,34,0-0,25,0-29,0,,1,4,5,1,0,1,lost,,,,,
+2026-12-20 12:50,PSV W - Feyenoord W,Netherlands Women's Eredivisie,52,1-0,0,0-29,0,,0,0,0,3,1,1,lost,,,,,
+2026-12-20 12:55,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,12,0-0,28,0-29,0,,1,1,2,1,0,0,won,22,,,,
+2026-12-20 12:55,Sporting Club Delhi - Churchill Brothers,India Super League,51,0-1,39,30-49,0,,4,12,2,1,0,1,lost,,,,,
+2026-12-20 13:01,Fiorentina - Bologna,Italy Serie A,52,1-1,68,65-79,1,1.04,9,10,3,5,0,1,won,68,,,,
+2026-12-20 13:01,Fiorentina - Bologna,Italy Serie A,62,1-1,54,50-64,0,1.24,10,11,5,5,1,1,won,68,,,,
+2026-12-20 13:01,Standard Liege - Anderlecht,Belgium Belgian Pro League,12,0-0,28,0-29,0,,1,1,2,0,0,0,lost,,,,,
+2026-12-20 13:01,Dolomiti Bellunesi - Pergolettese,Italy Serie C: Group A,44,0-0,18,0-29,0,,1,5,5,1,0,1,lost,,,,,
+2026-12-20 13:01,PSV W - Feyenoord W,Netherlands Women's Eredivisie,66,1-0,0,0-29,0,,0,0,0,3,1,1,lost,,,,,
+2026-12-20 13:05,Standard Liege - Anderlecht,Belgium Belgian Pro League,22,0-0,40,30-49,0,,2,3,3,1,0,1,won,32,,,,
+2026-12-20 13:05,Charlton Athletic W - Arsenal W,England FA Women’s Super League,34,0-0,36,30-49,0,,2,5,5,0,0,1,won,47,,,,
+2026-12-20 13:05,Charlton Athletic W - Arsenal W,England FA Women’s Super League,44,0-0,40,30-49,0,,3,8,6,0,0,1,won,47,,,,
+2026-12-20 13:05,Darmstadt - Greuther Furth,Germany 2. Bundesliga,20,2-0,68,65-79,1,,4,5,2,0,0,1,lost,,,,,
+2026-12-20 13:05,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,20,1-0,18,0-29,0,,1,2,0,0,0,1,won,35,,,,
+2026-12-20 13:05,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,31,1-0,7,0-29,0,,1,2,0,0,0,1,won,35,,,,
+2026-12-20 13:05,VfB Stuttgart II - 1. FC Saarbrucken,Germany 3. Liga,20,0-1,0,0-29,0,,0,0,0,1,0,0,lost,,,,,
+2026-12-20 13:05,Sporting Club Delhi - Churchill Brothers,India Super League,61,0-1,38,30-49,0,,5,15,3,1,0,1,won,76,,,,
+2026-12-20 13:05,Desenzano - Cittadella,Italy Serie C: Group A,61,0-1,42,30-49,0,,5,15,8,0,0,1,lost,,,,,
+2026-12-20 13:05,Dolomiti Bellunesi - Pergolettese,Italy Serie C: Group A,52,0-0,16,0-29,0,,1,6,5,1,0,1,lost,,,,,
+2026-12-20 13:10,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,22,0-1,62,50-64,0,,3,4,4,1,0,1,lost,,,,,
+2026-12-20 13:10,Durham W - Ipswich Town W,England WSL 2,40,0-2,42,30-49,0,,3,9,6,0,0,1,won,52,,,,
+2026-12-20 13:10,Inter U23 - Casarano,Italy Serie C: Group C,60,3-0,33,30-49,0,,3,11,3,4,0,1,lost,,,,,
+2026-12-20 13:15,Aberdeen - Celtic,Scotland Premiership,40,0-2,42,30-49,0,,4,5,5,0,0,1,lost,,,,,
+2026-12-20 13:15,Darmstadt - Greuther Furth,Germany 2. Bundesliga,31,2-0,62,50-64,0,,5,9,4,1,0,1,lost,,,,,
+2026-12-20 13:15,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,33,0-1,40,30-49,0,,3,5,6,2,0,1,won,43,,,,
+2026-12-20 13:15,VfB Stuttgart II - 1. FC Saarbrucken,Germany 3. Liga,31,0-1,0,0-29,0,,0,0,0,2,0,1,lost,,,,,
+2026-12-20 13:15,Budapest Honved - Gyori ETO,Hungary NB I,40,0-1,36,30-49,0,,3,7,3,0,0,1,lost,,,,,
+2026-12-20 13:15,Dolomiti Bellunesi - Pergolettese,Italy Serie C: Group A,62,0-0,39,30-49,0,,3,10,6,1,0,1,lost,,,,,
+2026-12-20 13:15,Inter U23 - Casarano,Italy Serie C: Group C,70,3-0,26,0-29,0,,3,12,5,5,0,1,won,85,,,,
+2026-12-20 13:15,Ratchaburi FC - Pattani FC,Thailand Thai League,41,1-0,24,0-29,0,,2,6,3,0,0,1,lost,,,,,
+2026-12-20 13:20,Standard Liege - Anderlecht,Belgium Belgian Pro League,32,0-1,38,30-49,0,,3,6,3,2,0,1,lost,,,,,
+2026-12-20 13:20,Manchester City W - Everton W,England FA Women’s Super League,51,1-1,34,30-49,0,,5,10,2,2,0,1,won,60,,,,
+2026-12-20 13:25,Rayo Vallecano - Malaga,Spain LaLiga,14,0-1,30,30-49,0,0.24,1,4,1,0,0,0,won,24,,,,
+2026-12-20 13:25,Colchester United - Fleetwood Town,England League 2,11,0-0,22,0-29,0,0.16,0,1,1,0,0,0,lost,,,,,
+2026-12-20 13:25,Samsunspor - Gaziantep FK,Turkiye Süper Lig,10,0-0,0,0-29,0,,0,0,0,0,0,0,lost,,,,,
+2026-12-20 13:25,Charlton Athletic W - Arsenal W,England FA Women’s Super League,52,0-2,51,50-64,0,,5,10,7,0,0,1,won,67,,,,
+2026-12-20 13:25,Charlton Athletic W - Arsenal W,England FA Women’s Super League,62,0-2,50,50-64,0,,7,14,7,1,0,1,won,67,,,,
+2026-12-20 13:25,Manchester City W - Everton W,England FA Women’s Super League,60,2-1,73,65-79,1,,9,15,4,2,0,1,won,65,,,,
+2026-12-20 13:25,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,41,1-1,19,0-29,0,,2,4,0,1,0,1,lost,,,,,
+2026-12-20 13:25,Durham W - Ipswich Town W,England WSL 2,52,0-3,46,30-49,0,,5,13,6,0,0,1,lost,,,,,
+2026-12-20 13:25,FC Vaduz - Lugano,Switzerland Super League,11,0-0,0,0-29,0,,0,0,0,0,0,0,won,26,,,,
+2026-12-20 13:25,FC Vaduz - Lugano,Switzerland Super League,21,0-0,13,0-29,0,,0,0,2,0,1,1,won,26,,,,
+2026-12-20 13:25,AEK Larnaca - Nea Salamis,Cyprus 1st Division,10,1-0,54,50-64,0,,2,2,2,0,0,0,lost,,,,,
+2026-12-20 13:25,Budapest Honved - Gyori ETO,Hungary NB I,52,0-1,46,30-49,0,,5,12,4,1,0,1,lost,,,,,
+2026-12-20 13:25,Ratchaburi FC - Pattani FC,Thailand Thai League,54,1-0,30,30-49,0,,3,9,4,1,0,1,lost,,,,,
+2026-12-20 13:25,Igdir FK - Van Spor Kulubu,Turkiye 1st Lig,10,0-0,27,0-29,0,,1,1,1,0,0,0,lost,,,,,
+2026-12-20 13:31,Samsunspor - Gaziantep FK,Turkiye Süper Lig,20,0-0,20,0-29,0,,0,2,2,1,0,1,won,31,,,,
+2026-12-20 13:31,Aberdeen - Celtic,Scotland Premiership,58,0-2,54,50-64,0,,8,11,6,0,0,1,lost,,,,,
+2026-12-20 13:31,Albacete - Mallorca,Spain LaLiga 2,14,0-0,22,0-29,0,,1,2,1,0,0,0,won,29,,,,
+2026-12-20 13:31,Albacete - Mallorca,Spain LaLiga 2,24,0-0,25,0-29,0,,1,2,3,2,0,1,won,29,,,,
+2026-12-20 13:31,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,51,1-1,23,0-29,0,,3,5,1,1,0,1,won,61,,,,
+2026-12-20 13:31,Durham W - Ipswich Town W,England WSL 2,62,0-3,50,50-64,0,,7,15,7,0,0,1,won,72,,,,
+2026-12-20 13:31,RB Leipzig W - Hoffenheim W,Germany Frauen-Bundesliga,15,1-0,18,0-29,0,,1,1,1,0,0,0,lost,,,,,
+2026-12-20 13:35,Colchester United - Fleetwood Town,England League 2,21,0-0,18,0-29,0,0.24,0,2,1,1,0,1,lost,,,,,
+2026-12-20 13:35,Aberdeen - Celtic,Scotland Premiership,63,0-2,59,50-64,0,,8,12,9,0,0,1,lost,,,,,
+2026-12-20 13:35,AEK Larnaca - Nea Salamis,Cyprus 1st Division,20,1-0,37,30-49,0,,2,3,3,0,0,1,lost,,,,,
+2026-12-20 13:35,VfB Stuttgart II - 1. FC Saarbrucken,Germany 3. Liga,40,0-1,0,0-29,0,,0,0,0,2,0,1,won,48,,,,
+2026-12-20 13:35,Budapest Honved - Gyori ETO,Hungary NB I,62,0-1,31,30-49,0,,5,13,5,1,1,1,lost,,,,,
+2026-12-20 13:35,Ratchaburi FC - Pattani FC,Thailand Thai League,64,1-0,30,30-49,0,,3,11,6,2,0,1,won,79,,,,
+2026-12-20 13:35,Igdir FK - Van Spor Kulubu,Turkiye 1st Lig,20,0-0,14,0-29,0,,1,1,1,0,0,1,lost,,,,,
+2026-12-20 13:40,Rayo Vallecano - Malaga,Spain LaLiga,24,1-1,38,30-49,0,0.31,2,6,2,0,0,1,lost,,,,,
+2026-12-20 13:40,RB Leipzig W - Hoffenheim W,Germany Frauen-Bundesliga,24,1-0,15,0-29,0,,1,2,1,0,0,1,lost,,,,,
+2026-12-20 13:40,AEK Larnaca - Nea Salamis,Cyprus 1st Division,31,1-0,39,30-49,0,,2,4,6,0,0,1,won,41,,,,
+2026-12-20 13:45,Colchester United - Fleetwood Town,England League 2,31,0-0,31,30-49,0,0.39,0,4,3,1,0,1,lost,,,,,
+2026-12-20 13:45,Manchester City W - Everton W,England FA Women’s Super League,70,3-1,41,30-49,0,,10,16,4,3,0,1,lost,,,,,
+2026-12-20 13:45,Darmstadt - Greuther Furth,Germany 2. Bundesliga,40,2-0,41,30-49,0,,5,11,4,2,0,1,lost,,,,,
+2026-12-20 13:45,FC Vaduz - Lugano,Switzerland Super League,31,1-0,17,0-29,0,,1,1,2,1,1,1,lost,,,,,
+2026-12-20 13:45,AEK Larnaca - Nea Salamis,Cyprus 1st Division,41,2-0,54,50-64,0,,5,7,6,0,0,1,won,45,,,,
+2026-12-20 13:45,Igdir FK - Van Spor Kulubu,Turkiye 1st Lig,30,0-0,25,0-29,0,,2,3,1,1,0,1,lost,,,,,
+2026-12-20 13:50,Standard Liege - Anderlecht,Belgium Belgian Pro League,42,0-1,21,0-29,0,,3,5,3,3,0,1,lost,,,,,
+2026-12-20 13:50,Albacete - Mallorca,Spain LaLiga 2,34,0-1,40,30-49,0,,3,5,3,2,0,1,lost,,,,,
+2026-12-20 13:55,Darmstadt - Greuther Furth,Germany 2. Bundesliga,51,2-0,35,30-49,0,,5,12,5,2,0,1,lost,,,,,
+2026-12-20 13:55,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,43,1-1,54,50-64,0,,5,8,7,2,0,1,won,60,,,,
+2026-12-20 13:55,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,50,1-1,56,50-64,0,,5,10,10,2,0,1,won,60,,,,
+2026-12-20 13:55,Richards Bay - Siwelele F.C.,South Africa Premiership,10,0-0,40,30-49,0,,2,2,0,0,0,0,lost,,,,,
+2026-12-20 13:55,TS Galaxy - Milford FC,South Africa Premiership,11,0-0,0,0-29,0,,0,0,0,0,0,0,lost,,,,,
+2026-12-20 13:55,VfB Stuttgart II - 1. FC Saarbrucken,Germany 3. Liga,54,0-2,0,0-29,0,,0,0,0,2,0,1,lost,,,,,
+2026-12-20 13:55,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,11,0-0,0,0-29,0,,0,0,0,0,0,0,lost,,,,,
+2026-12-20 13:55,Giana Erminio - FC Arzignano Valchiampo,Italy Serie C: Group A,10,1-0,20,0-29,0,,1,1,0,0,0,0,lost,,,,,
+2026-12-20 13:55,Union Brescia - Lumezzane,Italy Serie C: Group A,10,0-0,41,30-49,0,,1,3,2,0,0,0,lost,,,,,
+2026-12-20 13:55,Perugia - Atalanta U23,Italy Serie C: Group B,10,0-0,18,0-29,0,,0,1,2,0,0,0,lost,,,,,
+2026-12-20 13:55,Catania - Foggia,Italy Serie C: Group C,10,1-0,20,0-29,0,,1,1,0,0,0,0,lost,,,,,
+2026-12-20 14:00,Lyon - Nancy,France Coupe de France,11,0-0,7,0-29,0,,0,0,1,0,0,0,won,16,,,,
+2026-12-20 14:00,Paris FC - Sochaux,France Coupe de France,10,0-0,20,0-29,0,,1,1,0,0,0,0,won,12,,,,
+2026-12-20 14:00,Cambuur - FC Groningen,Netherlands Eredivisie,14,0-0,10,0-29,0,,0,0,2,0,0,0,lost,,,,,
+2026-12-20 14:00,Feyenoord - FC Twente,Netherlands Eredivisie,14,1-0,22,0-29,0,,1,2,1,0,0,0,lost,,,,,
+2026-12-20 14:00,Standard Liege - Anderlecht,Belgium Belgian Pro League,53,0-1,23,0-29,0,,3,6,4,4,0,1,lost,,,,,
+2026-12-20 14:00,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,60,2-1,43,30-49,0,,6,12,10,4,0,1,won,66,,,,
+2026-12-20 14:00,TS Galaxy - Milford FC,South Africa Premiership,21,0-0,15,0-29,0,,1,1,0,0,0,1,won,31,,,,
+2026-12-20 14:00,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,10,0-0,3,0-29,0,,0,1,0,1,0,0,lost,,,,,
+2026-12-20 14:05,Darmstadt - Greuther Furth,Germany 2. Bundesliga,61,2-0,39,30-49,0,,6,13,6,3,0,1,lost,,,,,
+2026-12-20 14:05,RB Leipzig W - Hoffenheim W,Germany Frauen-Bundesliga,30,1-0,43,30-49,0,,3,4,1,0,0,1,lost,,,,,
+2026-12-20 14:05,VfB Stuttgart II - 1. FC Saarbrucken,Germany 3. Liga,63,0-2,0,0-29,0,,0,0,0,2,0,1,lost,,,,,
+2026-12-20 14:05,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,21,0-0,38,30-49,0,,1,2,3,0,0,1,lost,,,,,
+2026-12-20 14:05,Giana Erminio - FC Arzignano Valchiampo,Italy Serie C: Group A,20,1-0,53,50-64,0,,3,6,0,0,0,1,lost,,,,,
+2026-12-20 14:05,Igdir FK - Van Spor Kulubu,Turkiye 1st Lig,40,0-0,13,0-29,0,,2,3,1,1,1,1,won,46,,,,
+2026-12-20 14:15,Rayo Vallecano - Malaga,Spain LaLiga,30,1-1,49,30-49,0,0.40,3,8,3,2,0,1,unknown,55,,,,
+2026-12-20 14:15,Rayo Vallecano - Malaga,Spain LaLiga,40,1-1,41,30-49,0,0.63,3,9,5,4,0,1,won,55,,,,
+2026-12-20 14:15,Lyon - Nancy,France Coupe de France,20,0-1,20,0-29,0,,1,1,1,0,0,1,won,31,,,,
+2026-12-20 14:15,Sable FC - Rennes,France Coupe de France,16,0-0,13,0-29,0,,0,2,2,0,0,0,won,30,,,,
+2026-12-20 14:15,Sable FC - Rennes,France Coupe de France,20,0-0,10,0-29,0,,0,2,2,0,0,1,won,30,,,,
+2026-12-20 14:15,US Castaneenne - Marseille,France Coupe de France,11,0-0,0,0-29,0,,0,0,0,0,0,0,unknown,31,,,,
+2026-12-20 14:15,US Castaneenne - Marseille,France Coupe de France,20,0-0,7,0-29,0,,0,0,1,0,0,1,won,31,,,,
+2026-12-20 14:15,Valenciennes - Lille,France Coupe de France,11,0-1,18,0-29,0,,1,1,0,0,0,0,lost,,,,,
+2026-12-20 14:15,Cambuur - FC Groningen,Netherlands Eredivisie,24,0-0,6,0-29,0,,0,0,2,0,0,1,lost,,,,,
+2026-12-20 14:15,Feyenoord - FC Twente,Netherlands Eredivisie,24,1-0,13,0-29,0,,1,2,1,0,0,1,lost,,,,,
+2026-12-20 14:15,Colchester United - Fleetwood Town,England League 2,41,0-0,30,30-49,0,0.62,0,6,4,2,0,1,lost,,,,,
+2026-12-20 14:15,Samsunspor - Gaziantep FK,Turkiye Süper Lig,31,1-0,38,30-49,0,,2,5,3,1,0,1,unknown,56,,,,
+2026-12-20 14:15,Samsunspor - Gaziantep FK,Turkiye Süper Lig,41,1-0,28,0-29,0,,3,6,3,1,0,1,won,56,,,,
+2026-12-20 14:15,Standard Liege - Anderlecht,Belgium Belgian Pro League,63,0-1,29,0-29,0,,3,8,6,4,0,1,unknown,83,,,,
+2026-12-20 14:15,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,46,2-1,24,0-29,0,,5,7,1,1,0,0,lost,,,,,
+2026-12-20 14:15,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,51,2-1,22,0-29,0,,5,7,1,1,0,1,lost,,,,,
+2026-12-20 14:15,Richards Bay - Siwelele F.C.,South Africa Premiership,20,0-0,42,30-49,0,,3,3,1,0,0,1,unknown,45,,,,
+2026-12-20 14:15,Richards Bay - Siwelele F.C.,South Africa Premiership,30,0-0,22,0-29,0,,3,3,1,0,0,1,won,45,,,,
+2026-12-20 14:15,TS Galaxy - Milford FC,South Africa Premiership,31,0-1,52,50-64,0,,4,5,1,0,0,1,lost,,,,,
+2026-12-20 14:15,RB Leipzig W - Hoffenheim W,Germany Frauen-Bundesliga,40,1-0,44,30-49,0,,5,6,2,0,0,1,lost,,,,,
+2026-12-20 14:15,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,31,0-0,20,0-29,0,,1,2,4,0,0,1,lost,,,,,
+2026-12-20 14:15,Giana Erminio - FC Arzignano Valchiampo,Italy Serie C: Group A,30,1-0,53,50-64,0,,4,9,2,0,0,1,lost,,,,,
+2026-12-20 14:15,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,24,0-0,1,0-29,0,,0,1,0,1,0,1,lost,,,,,
+2026-12-20 14:15,Union Brescia - Lumezzane,Italy Serie C: Group A,20,0-0,57,50-64,0,,2,6,4,0,0,1,lost,,,,,
+2026-12-20 14:15,Union Brescia - Lumezzane,Italy Serie C: Group A,30,0-0,48,30-49,0,,3,8,5,0,0,1,lost,,,,,
+2026-12-20 14:15,Perugia - Atalanta U23,Italy Serie C: Group B,20,0-0,23,0-29,0,,0,3,3,0,0,1,lost,,,,,
+2026-12-20 14:15,Perugia - Atalanta U23,Italy Serie C: Group B,30,0-0,37,30-49,0,,1,5,5,0,0,1,lost,,,,,
+2026-12-20 14:15,Catania - Foggia,Italy Serie C: Group C,20,1-0,59,50-64,0,,3,4,2,2,0,1,lost,,,,,
+2026-12-20 14:15,Catania - Foggia,Italy Serie C: Group C,30,1-0,56,50-64,0,,5,6,3,2,0,1,lost,,,,,
+2026-12-20 14:20,Nottingham Forest - Everton,England Premier League,16,0-0,38,30-49,0,0.21,1,2,4,0,0,0,won,21,,,,
+2026-12-20 14:20,Sunderland - Crystal Palace,England Premier League,16,0-0,20,0-29,0,0.15,1,2,1,0,0,0,won,21,,,,
+2026-12-20 14:20,Sable FC - Rennes,France Coupe de France,30,0-2,32,30-49,0,,2,4,2,1,0,1,won,34,,,,
+2026-12-20 14:20,Valenciennes - Lille,France Coupe de France,20,0-1,28,0-29,0,,1,2,2,0,0,1,lost,,,,,
+2026-12-20 14:20,Colchester United - Fleetwood Town,England League 2,50,0-0,28,0-29,0,0.64,1,7,4,2,0,1,lost,,,,,
+2026-12-20 14:20,Albacete - Mallorca,Spain LaLiga 2,44,0-1,65,65-79,1,,4,10,8,2,0,1,lost,,,,,
+2026-12-20 14:20,Catanzaro - S.S. Arezzo,Italy Serie B,14,0-0,26,0-29,0,,1,4,1,1,0,0,won,19,,,,
+2026-12-20 14:20,FC Heidenheim - Eintracht Braunschweig,Germany 2. Bundesliga,70,3-1,43,30-49,0,,7,13,11,4,0,1,lost,,,,,
+2026-12-20 14:20,Hannover 96 - Kaiserslautern,Germany 2. Bundesliga,60,2-1,31,30-49,0,,5,8,3,2,0,1,lost,,,,,
+2026-12-20 14:20,FC Vaduz - Lugano,Switzerland Super League,41,1-0,50,50-64,0,,3,5,5,2,1,1,lost,,,,,
+2026-12-20 14:25,Venezia - Monza,Italy Serie A,15,0-0,0,0-29,0,,0,0,0,0,0,0,won,25,,,,
+2026-12-20 14:25,Venezia - Monza,Italy Serie A,20,0-0,0,0-29,0,,0,0,0,0,0,1,won,25,,,,
+2026-12-20 14:25,Paris FC - Sochaux,France Coupe de France,20,1-0,29,0-29,0,,2,3,0,0,0,1,lost,,,,,
+2026-12-20 14:30,Brighton - Ipswich Town,England Premier League,15,0-0,66,65-79,1,0.70,1,4,2,1,0,0,lost,,,,,
+2026-12-20 14:30,Rayo Vallecano - Malaga,Spain LaLiga,55,3-1,80,80+,1,1.70,7,15,8,4,0,1,lost,,,,,
+2026-12-20 14:30,Torino - Cagliari,Italy Serie A,14,0-0,4,0-29,0,0.05,0,3,0,1,0,0,lost,,,,,
+2026-12-20 14:30,Lyon - Nancy,France Coupe de France,31,1-1,40,30-49,0,,3,4,2,0,0,1,lost,,,,,
+2026-12-20 14:30,US Castaneenne - Marseille,France Coupe de France,31,0-2,27,0-29,0,,1,2,3,0,0,1,lost,,,,,
+2026-12-20 14:30,Valenciennes - Lille,France Coupe de France,31,0-1,18,0-29,0,,1,4,2,0,0,1,lost,,,,,
+2026-12-20 14:30,Colchester United - Fleetwood Town,England League 2,60,0-0,38,30-49,0,0.88,2,10,5,2,0,1,lost,,,,,
+2026-12-20 14:30,Samsunspor - Gaziantep FK,Turkiye Süper Lig,56,2-0,43,30-49,0,,5,9,6,2,0,1,lost,,,,,
+2026-12-20 14:30,Liverpool W - Crystal Palace W,England FA Women’s Super League,16,1-0,67,65-79,1,,4,6,3,0,0,0,lost,,,,,
+2026-12-20 14:30,West Ham United W - Birmingham City W,England FA Women’s Super League,16,0-0,27,0-29,0,,2,3,0,0,0,0,lost,,,,,
+2026-12-20 14:30,Albacete - Mallorca,Spain LaLiga 2,54,0-1,38,30-49,0,,4,12,9,4,0,1,lost,,,,,
+2026-12-20 14:30,Newcastle United W - Watford W,England WSL 2,11,0-0,16,0-29,0,,0,1,2,0,0,0,lost,,,,,
+2026-12-20 14:30,Southampton W - Wolves W,England WSL 2,16,0-0,26,0-29,0,,1,1,3,0,0,0,lost,,,,,
+2026-12-20 14:30,FC Vaduz - Lugano,Switzerland Super League,51,1-0,37,30-49,0,,3,8,7,2,1,1,won,69,,,,
+2026-12-20 14:30,FC Vaduz - Lugano,Switzerland Super League,64,1-0,42,30-49,0,,4,11,10,2,1,1,won,69,,,,
+2026-12-20 14:30,Dinamo Zagreb - Hajduk Split,Croatia HNL,13,0-0,2,0-29,0,,0,1,0,0,1,0,lost,,,,,
+2026-12-20 14:30,RB Leipzig W - Hoffenheim W,Germany Frauen-Bundesliga,57,1-0,27,0-29,0,,5,8,3,0,0,1,lost,,,,,
+2026-12-20 14:30,AEK Larnaca - Nea Salamis,Cyprus 1st Division,58,3-0,46,30-49,0,,6,12,8,1,0,1,lost,,,,,
+2026-12-20 14:30,Odisha FC - Kerala Blasters FC,India Super League,15,0-0,20,0-29,0,,1,2,1,0,0,0,lost,,,,,
+2026-12-20 14:35,Brighton - Ipswich Town,England Premier League,20,0-0,100,80+,0,1.33,2,6,2,1,0,1,lost,,,,,
+2026-12-20 14:35,Nottingham Forest - Everton,England Premier League,21,1-0,90,80+,1,0.77,3,4,4,0,0,1,lost,,,,,
+2026-12-20 14:35,Sunderland - Crystal Palace,England Premier League,21,0-1,53,50-64,0,0.57,2,3,1,0,0,1,lost,,,,,
+2026-12-20 14:35,Rayo Vallecano - Malaga,Spain LaLiga,60,3-1,55,50-64,0,1.74,7,16,8,4,0,1,lost,,,,,
+2026-12-20 14:35,Torino - Cagliari,Italy Serie A,24,0-0,21,0-29,0,0.15,0,4,2,1,0,1,won,34,,,,
+2026-12-20 14:35,Liverpool W - Crystal Palace W,England FA Women’s Super League,21,1-0,57,50-64,0,,4,7,3,0,0,1,lost,,,,,
+2026-12-20 14:35,West Ham United W - Birmingham City W,England FA Women’s Super League,21,0-0,20,0-29,0,,2,3,0,0,0,1,lost,,,,,
+2026-12-20 14:35,Albacete - Mallorca,Spain LaLiga 2,60,0-1,38,30-49,0,,4,13,10,4,0,1,lost,,,,,
+2026-12-20 14:35,Southampton W - Wolves W,England WSL 2,21,0-0,20,0-29,0,,1,1,3,0,0,1,lost,,,,,
+2026-12-20 14:35,RB Leipzig W - Hoffenheim W,Germany Frauen-Bundesliga,62,1-0,43,30-49,0,,6,9,4,1,0,1,lost,,,,,
+2026-12-20 14:35,AEK Larnaca - Nea Salamis,Cyprus 1st Division,63,3-0,31,30-49,0,,6,12,8,2,0,1,lost,,,,,
+2026-12-20 14:35,Odisha FC - Kerala Blasters FC,India Super League,20,0-0,21,0-29,0,,1,3,1,0,0,1,lost,,,,,
+2026-12-20 14:35,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,30,0-0,1,0-29,0,,0,1,0,1,0,1,lost,,,,,
+2026-12-20 14:35,Igdir FK - Van Spor Kulubu,Turkiye 1st Lig,60,1-0,37,30-49,0,,6,9,1,3,2,1,lost,,,,,
+2026-12-20 14:40,Brighton - Ipswich Town,England Premier League,31,0-0,100,80+,0,1.73,4,10,4,1,0,1,won,40,,,,
+2026-12-20 14:40,Cambuur - FC Groningen,Netherlands Eredivisie,34,0-0,9,0-29,0,,0,0,3,1,0,1,lost,,,,,
+2026-12-20 14:40,Feyenoord - FC Twente,Netherlands Eredivisie,30,1-0,34,30-49,0,,2,3,2,1,0,1,lost,,,,,
+2026-12-20 14:40,Samsunspor - Gaziantep FK,Turkiye Süper Lig,61,1-0,30,30-49,0,,5,10,6,2,0,1,lost,,,,,
+2026-12-20 14:40,Newcastle United W - Watford W,England WSL 2,22,0-0,39,30-49,0,,0,3,6,0,0,1,lost,,,,,
+2026-12-20 14:40,Dinamo Zagreb - Hajduk Split,Croatia HNL,23,0-0,22,0-29,0,,1,2,1,0,1,1,lost,,,,,
+2026-12-20 14:40,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,46,0-0,24,0-29,0,,1,3,7,0,0,1,won,53,,,,
+2026-12-20 14:40,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,47,0-0,4,0-29,0,,0,3,0,1,0,1,won,52,,,,
+2026-12-20 14:45,Nottingham Forest - Everton,England Premier League,31,0-0,43,30-49,0,0.81,2,5,4,0,0,1,won,46,,,,
+2026-12-20 14:45,Nottingham Forest - Everton,England Premier League,41,0-0,42,30-49,0,1.08,2,6,4,2,0,1,won,46,,,,
+2026-12-20 14:45,Sunderland - Crystal Palace,England Premier League,31,0-1,43,30-49,0,0.69,3,5,1,0,0,1,lost,,,,,
+2026-12-20 14:45,Rayo Vallecano - Malaga,Spain LaLiga,70,3-1,83,80+,0,1.92,10,20,11,4,0,1,won,85,,,,
+2026-12-20 14:45,Venezia - Monza,Italy Serie A,30,1-1,43,30-49,0,0.54,2,5,0,1,0,1,lost,,,,,
+2026-12-20 14:45,Cambuur - FC Groningen,Netherlands Eredivisie,44,0-0,27,0-29,0,,1,2,5,1,0,1,won,54,,,,
+2026-12-20 14:45,Feyenoord - FC Twente,Netherlands Eredivisie,44,1-0,34,30-49,0,,3,8,3,3,0,1,won,55,,,,
+2026-12-20 14:45,Feyenoord - FC Twente,Netherlands Eredivisie,50,1-0,23,0-29,0,,3,9,3,2,1,1,won,55,,,,
+2026-12-20 14:45,Liverpool W - Crystal Palace W,England FA Women’s Super League,31,1-0,94,80+,0,,8,12,4,0,0,1,lost,,,,,
+2026-12-20 14:45,West Ham United W - Birmingham City W,England FA Women’s Super League,31,0-0,29,0-29,0,,3,5,0,0,0,1,lost,,,,,
+2026-12-20 14:45,Catanzaro - S.S. Arezzo,Italy Serie B,25,0-1,37,30-49,0,,2,6,2,1,0,1,lost,,,,,
+2026-12-20 14:45,Newcastle United W - Watford W,England WSL 2,31,0-0,39,30-49,0,,1,5,7,0,0,1,won,42,,,,
+2026-12-20 14:45,Southampton W - Wolves W,England WSL 2,31,0-0,34,30-49,0,,2,3,4,0,0,1,won,46,,,,
+2026-12-20 14:45,Southampton W - Wolves W,England WSL 2,41,0-0,42,30-49,0,,4,6,4,0,0,1,won,46,,,,
+2026-12-20 14:45,Richards Bay - Siwelele F.C.,South Africa Premiership,45,1-0,45,30-49,0,,5,8,3,0,0,1,won,58,,,,
+2026-12-20 14:45,Richards Bay - Siwelele F.C.,South Africa Premiership,53,1-0,39,30-49,0,,6,10,3,0,0,1,won,58,,,,
+2026-12-20 14:45,Kisvarda FC - MTK Budapest,Hungary NB I,10,0-0,10,0-29,0,,0,1,1,0,0,0,unknown,29,,,,
+2026-12-20 14:45,Kisvarda FC - MTK Budapest,Hungary NB I,24,0-0,4,0-29,0,,0,1,1,1,0,1,won,29,,,,
+2026-12-20 14:45,Odisha FC - Kerala Blasters FC,India Super League,30,0-0,35,30-49,0,,2,4,3,0,0,1,lost,,,,,
+2026-12-20 14:45,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,53,1-0,57,50-64,0,,4,6,8,0,0,1,won,58,,,,
+2026-12-20 14:50,Freiburg - VfB Stuttgart,Germany Bundesliga,11,0-0,18,0-29,0,0.03,1,1,1,0,0,0,won,21,,,,
+2026-12-20 14:50,Sable FC - Rennes,France Coupe de France,40,0-3,45,30-49,0,,4,9,2,2,0,1,won,48,,,,
+2026-12-20 14:50,US Castaneenne - Marseille,France Coupe de France,41,0-2,25,0-29,0,,2,4,3,0,0,1,won,49,,,,
+2026-12-20 14:50,Cambuur - FC Groningen,Netherlands Eredivisie,54,1-0,26,0-29,0,,2,5,5,1,0,1,won,60,,,,
+2026-12-20 14:50,Rangers - Hearts,Scotland Premiership,13,0-0,14,0-29,0,,0,1,2,0,0,0,won,18,,,,
+2026-12-20 14:50,Manchester United W - Tottenham Hotspur W,England FA Women’s Super League,11,0-0,27,0-29,0,,1,2,1,0,0,0,won,21,,,,
+2026-12-20 14:50,Albacete - Mallorca,Spain LaLiga 2,70,0-1,40,30-49,0,,5,16,10,4,0,1,unknown,90,,,,
+2026-12-20 14:50,Newcastle United W - Watford W,England WSL 2,42,1-0,47,30-49,0,,3,8,8,1,0,1,won,47,,,,
+2026-12-20 14:50,Dinamo Zagreb - Hajduk Split,Croatia HNL,33,0-0,18,0-29,0,,1,5,1,1,1,1,won,48,,,,
+2026-12-20 14:50,Dinamo Zagreb - Hajduk Split,Croatia HNL,43,0-0,9,0-29,0,,1,5,1,2,1,1,won,48,,,,
+2026-12-20 14:50,Giana Erminio - FC Arzignano Valchiampo,Italy Serie C: Group A,48,1-0,54,50-64,0,,6,15,5,1,0,1,lost,,,,,
+2026-12-20 14:50,Union Brescia - Lumezzane,Italy Serie C: Group A,47,0-0,51,50-64,0,,5,13,7,1,0,1,lost,,,,,
+2026-12-20 14:50,Catania - Foggia,Italy Serie C: Group C,47,1-0,35,30-49,0,,5,9,4,2,0,1,lost,,,,,
+2026-12-20 14:55,Lyon - Nancy,France Coupe de France,41,1-1,28,0-29,0,,3,4,4,0,0,1,won,50,,,,
+2026-12-20 14:55,Paris FC - Sochaux,France Coupe de France,34,1-0,13,0-29,0,,2,3,0,0,0,1,lost,,,,,
+2026-12-20 14:55,Valenciennes - Lille,France Coupe de France,41,0-1,43,30-49,0,,3,8,3,0,0,1,won,53,,,,
+2026-12-20 14:55,TS Galaxy - Milford FC,South Africa Premiership,49,0-1,24,0-29,0,,4,9,3,0,0,0,lost,,,,,
+2026-12-20 14:55,Giana Erminio - FC Arzignano Valchiampo,Italy Serie C: Group A,53,1-0,47,30-49,0,,6,16,6,1,0,1,lost,,,,,
+2026-12-20 14:55,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,52,1-0,25,0-29,0,,1,4,1,1,0,1,lost,,,,,
+2026-12-20 14:55,Union Brescia - Lumezzane,Italy Serie C: Group A,52,0-0,38,30-49,0,,5,14,7,2,0,1,won,67,,,,
+2026-12-20 14:55,Union Brescia - Lumezzane,Italy Serie C: Group A,62,0-0,51,50-64,0,,6,17,9,2,0,1,won,67,,,,
+2026-12-20 14:55,Perugia - Atalanta U23,Italy Serie C: Group B,50,0-0,51,50-64,0,,3,12,10,1,0,1,lost,,,,,
+2026-12-20 14:55,Catania - Foggia,Italy Serie C: Group C,52,1-0,42,30-49,0,,5,9,6,2,0,1,won,67,,,,
+2026-12-20 14:55,Catania - Foggia,Italy Serie C: Group C,62,1-0,42,30-49,0,,5,14,7,3,0,1,won,67,,,,
+2026-12-20 15:00,Paris FC - Sochaux,France Coupe de France,41,1-0,20,0-29,0,,2,4,1,0,0,1,won,57,,,,
+2026-12-20 15:00,Paris FC - Sochaux,France Coupe de France,52,1-0,19,0-29,0,,2,6,2,0,0,1,won,57,,,,
+2026-12-20 15:00,US Castaneenne - Marseille,France Coupe de France,54,0-4,45,30-49,0,,5,7,5,0,0,1,won,59,,,,
+2026-12-20 15:00,Feyenoord - FC Twente,Netherlands Eredivisie,60,1-1,35,30-49,0,,5,11,3,2,1,1,won,70,,,,
+2026-12-20 15:00,Sheffield United W - Sunderland W,England WSL 2,10,0-0,25,0-29,0,,0,1,3,0,0,0,won,16,,,,
+2026-12-20 15:00,TS Galaxy - Milford FC,South Africa Premiership,54,0-1,34,30-49,0,,4,10,4,0,0,1,lost,,,,,
+2026-12-20 15:00,Giana Erminio - FC Arzignano Valchiampo,Italy Serie C: Group A,63,1-0,33,30-49,0,,6,17,6,2,0,1,won,73,,,,
+2026-12-20 15:00,Perugia - Atalanta U23,Italy Serie C: Group B,60,0-0,56,50-64,0,,5,15,12,2,0,1,won,70,,,,
+2026-12-20 15:05,Sunderland - Crystal Palace,England Premier League,41,0-1,27,0-29,0,0.69,3,5,1,1,0,1,won,46,,,,
+2026-12-20 15:05,Freiburg - VfB Stuttgart,Germany Bundesliga,21,1-0,49,30-49,0,0.47,2,2,2,0,0,1,lost,,,,,
+2026-12-20 15:05,Sable FC - Rennes,France Coupe de France,53,0-4,40,30-49,0,,6,12,2,3,0,1,won,63,,,,
+2026-12-20 15:05,Valenciennes - Lille,France Coupe de France,53,0-2,31,30-49,0,,4,9,4,0,0,1,won,63,,,,
+2026-12-20 15:05,Feyenoord - FC Twente,Netherlands Eredivisie,70,1-2,44,30-49,0,,7,14,4,2,1,1,won,75,,,,
+2026-12-20 15:05,West Ham United W - Birmingham City W,England FA Women’s Super League,41,0-0,34,30-49,0,,4,7,1,1,0,1,won,48,,,,
+2026-12-20 15:05,Manchester United W - Tottenham Hotspur W,England FA Women’s Super League,21,0-1,40,30-49,0,,2,4,2,0,0,1,lost,,,,,
+2026-12-20 15:05,Richards Bay - Siwelele F.C.,South Africa Premiership,63,2-0,33,30-49,0,,7,11,3,0,0,1,lost,,,,,
+2026-12-20 15:05,Folgore Caratese - Ospitaletto,Italy Serie C: Group A,63,2-0,55,50-64,0,,7,11,8,0,0,1,lost,,,,,
+2026-12-20 15:05,Pro Vercelli - AlbinoLeffe,Italy Serie C: Group A,62,1-0,26,0-29,0,,2,6,3,1,0,1,lost,,,,,
+2026-12-20 15:10,Torino - Cagliari,Italy Serie A,34,1-0,73,65-79,1,1.29,3,8,2,2,0,1,lost,,,,,
+2026-12-20 15:10,Lyon - Nancy,France Coupe de France,50,3-1,39,30-49,0,,4,7,5,4,0,1,lost,,,,,
+2026-12-20 15:10,Paris FC - Sochaux,France Coupe de France,62,1-1,36,30-49,0,,4,9,3,0,0,1,won,67,,,,
+2026-12-20 15:10,Cambuur - FC Groningen,Netherlands Eredivisie,60,1-1,52,50-64,0,,3,6,9,2,0,1,lost,,,,,
+2026-12-20 15:10,Rangers - Hearts,Scotland Premiership,23,2-0,26,0-29,0,,1,3,2,0,0,1,lost,,,,,
+2026-12-20 15:10,Catanzaro - S.S. Arezzo,Italy Serie B,34,0-1,61,50-64,0,,4,8,5,1,0,1,lost,,,,,
+2026-12-20 15:10,TS Galaxy - Milford FC,South Africa Premiership,64,0-1,37,30-49,0,,5,14,4,1,0,1,lost,,,,,
+2026-12-20 15:15,Brighton - Ipswich Town,England Premier League,40,1-0,85,80+,1,1.96,5,12,5,1,0,1,lost,,,,,
+2026-12-20 15:15,Sunderland - Crystal Palace,England Premier League,51,0-2,41,30-49,0,0.79,5,8,1,2,0,1,won,56,,,,
+2026-12-20 15:15,Freiburg - VfB Stuttgart,Germany Bundesliga,31,1-0,57,50-64,0,0.87,3,4,3,0,0,1,lost,,,,,
+2026-12-20 15:15,Venezia - Monza,Italy Serie A,40,1-1,23,0-29,0,0.67,2,5,0,2,0,1,lost,,,,,
+2026-12-20 15:15,Sable FC - Rennes,France Coupe de France,63,0-5,70,65-79,0,,10,18,3,3,0,1,won,73,,,,
+2026-12-20 15:15,Cambuur - FC Groningen,Netherlands Eredivisie,70,1-1,32,30-49,0,,4,7,10,2,0,1,won,85,,,,
+2026-12-20 15:15,Liverpool W - Crystal Palace W,England FA Women’s Super League,41,1-0,59,50-64,0,,8,14,5,0,0,1,won,59,,,,
+2026-12-20 15:15,Liverpool W - Crystal Palace W,England FA Women’s Super League,54,1-0,48,30-49,0,,8,16,6,2,0,1,won,59,,,,
+2026-12-20 15:15,Manchester United W - Tottenham Hotspur W,England FA Women’s Super League,31,0-1,44,30-49,0,,2,5,6,0,0,1,lost,,,,,
+2026-12-20 15:15,Catanzaro - S.S. Arezzo,Italy Serie B,42,0-1,43,30-49,0,,4,10,6,1,0,1,lost,,,,,
+2026-12-20 15:15,Hamburger SV - Bayern Munich W,Germany Frauen-Bundesliga,10,0-1,40,30-49,0,,2,2,0,0,0,0,won,16,,,,
+2026-12-20 15:15,Odisha FC - Kerala Blasters FC,India Super League,40,0-0,20,0-29,0,,2,5,3,0,0,1,lost,,,,,
+2026-12-20 15:15,Perugia - Atalanta U23,Italy Serie C: Group B,70,0-1,53,50-64,0,,7,17,13,2,0,1,lost,,,,,
+2026-12-20 15:20,Brighton - Ipswich Town,England Premier League,51,1-0,72,65-79,0,2.08,5,14,7,1,0,1,won,62,,,,
+2026-12-20 15:20,Torino - Cagliari,Italy Serie A,44,1-0,54,50-64,0,1.31,4,9,3,2,0,1,lost,,,,,
+2026-12-20 15:20,US Castaneenne - Marseille,France Coupe de France,64,0-5,49,30-49,0,,8,10,5,0,0,1,lost,,,,,
+2026-12-20 15:20,Valenciennes - Lille,France Coupe de France,63,1-2,43,30-49,0,,5,14,5,1,0,1,lost,,,,,
+2026-12-20 15:20,Southampton W - Wolves W,England WSL 2,53,1-0,49,30-49,0,,6,9,6,0,0,1,won,63,,,,
+2026-12-20 15:20,Sheffield United W - Sunderland W,England WSL 2,25,0-1,44,30-49,0,,2,3,5,1,0,1,won,33,,,,
+2026-12-20 15:20,Sheffield United W - Sunderland W,England WSL 2,31,0-1,37,30-49,0,,2,4,6,1,0,1,won,33,,,,
+2026-12-20 15:20,Dinamo Zagreb - Hajduk Split,Croatia HNL,53,1-0,36,30-49,0,,2,8,4,2,1,1,won,58,,,,
+2026-12-20 15:20,Arenas Getxo - Unionistas de Salamanca,Spain Primera Division RFEF: Group 1,11,1-0,21,0-29,0,,1,2,0,0,0,0,won,21,,,,
+2026-12-20 15:25,Nottingham Forest - Everton,England Premier League,52,1-0,58,50-64,0,2.28,3,10,4,2,0,1,won,62,,,,
+2026-12-20 15:25,Nottingham Forest - Everton,England Premier League,47,1-0,59,50-64,0,2.06,3,10,4,2,0,0,won,62,,,,
+2026-12-20 15:25,Torino - Cagliari,Italy Serie A,50,1-0,89,80+,0,1.98,5,11,6,2,0,1,lost,,,,,
+2026-12-20 15:25,Venezia - Monza,Italy Serie A,52,1-1,26,0-29,0,0.88,2,5,1,3,0,1,won,67,,,,
+2026-12-20 15:25,Venezia - Monza,Italy Serie A,62,1-1,26,0-29,0,0.90,2,6,2,3,0,1,won,67,,,,
+2026-12-20 15:25,Lyon - Nancy,France Coupe de France,65,2-1,31,30-49,0,,4,10,7,5,0,1,lost,,,,,
+2026-12-20 15:25,Paris FC - Sochaux,France Coupe de France,70,1-3,45,30-49,0,,6,12,4,0,0,1,won,81,,,,
+2026-12-20 15:25,St.Truiden - Kortrijk,Belgium Belgian Pro League,14,0-0,32,30-49,0,,1,2,3,1,0,0,won,24,,,,
+2026-12-20 15:25,West Ham United W - Birmingham City W,England FA Women’s Super League,53,0-1,38,30-49,0,,6,10,1,2,0,1,lost,,,,,
+2026-12-20 15:25,Catanzaro - S.S. Arezzo,Italy Serie B,52,0-1,27,0-29,0,,4,10,6,1,0,1,won,68,,,,
+2026-12-20 15:25,Catanzaro - S.S. Arezzo,Italy Serie B,62,0-1,25,0-29,0,,4,11,6,2,0,1,won,68,,,,
+2026-12-20 15:25,Leicester City W - Burnley W,England WSL 2,10,0-0,41,30-49,0,,1,3,2,0,0,0,lost,,,,,
+2026-12-20 15:25,Olympiacos - Panetolikos,Greece Super League,10,0-0,25,0-29,0,,0,1,3,0,0,0,won,25,,,,
+2026-12-20 15:25,Olympiacos - Panetolikos,Greece Super League,20,0-0,46,30-49,0,,0,3,7,0,0,1,won,25,,,,
+2026-12-20 15:25,Kisvarda FC - MTK Budapest,Hungary NB I,35,0-1,19,0-29,0,,1,2,2,1,0,1,lost,,,,,
+2026-12-20 15:25,Odisha FC - Kerala Blasters FC,India Super League,53,0-0,42,30-49,0,,4,9,5,0,0,1,lost,,,,,
+2026-12-20 15:25,Antequera CF - CDA Aguilas FC,Spain Primera Division RFEF: Group 2,10,0-0,27,0-29,0,,1,1,1,0,0,0,lost,,,,,
+2026-12-20 15:30,Brighton - Ipswich Town,England Premier League,62,2-0,100,80+,1,3.11,9,18,8,1,0,1,won,72,,,,
+2026-12-20 15:30,Lyon - Nancy,France Coupe de France,70,2-1,41,30-49,0,,5,12,7,5,0,1,lost,,,,,
+2026-12-20 15:30,St.Truiden - Kortrijk,Belgium Belgian Pro League,24,1-0,33,30-49,0,,2,3,3,1,0,1,won,29,,,,
+2026-12-20 15:30,Newcastle United W - Watford W,England WSL 2,54,2-0,76,65-79,1,,7,11,13,1,0,1,lost,,,,,
+2026-12-20 15:30,Sheffield United W - Sunderland W,England WSL 2,40,0-2,39,30-49,0,,3,5,7,1,0,1,won,46,,,,
+2026-12-20 15:30,UTA Arad - Universitatea Cluj,Romania Liga 1,14,0-0,32,30-49,0,,1,2,3,0,0,0,won,29,,,,
+2026-12-20 15:30,UTA Arad - Universitatea Cluj,Romania Liga 1,24,0-0,25,0-29,0,,1,4,3,0,0,1,won,29,,,,
+2026-12-20 15:30,Omonia Nicosia - Aris Limassol,Cyprus 1st Division,12,1-0,16,0-29,0,,1,1,0,0,0,0,won,27,,,,
+2026-12-20 15:30,Omonia Nicosia - Aris Limassol,Cyprus 1st Division,21,1-0,55,50-64,0,,3,3,2,0,0,1,won,27,,,,
+2026-12-20 15:35,Liverpool W - Crystal Palace W,England FA Women’s Super League,64,1-1,77,65-79,1,,12,22,6,2,0,1,lost,,,,,
+2026-12-20 15:35,West Ham United W - Birmingham City W,England FA Women’s Super League,63,0-1,27,0-29,0,,6,12,1,3,0,1,lost,,,,,
+2026-12-20 15:35,Southampton W - Wolves W,England WSL 2,63,2-0,50,50-64,0,,7,12,8,2,0,1,lost,,,,,
+2026-12-20 15:35,Leicester City W - Burnley W,England WSL 2,20,0-0,36,30-49,0,,2,4,2,0,0,1,lost,,,,,
+2026-12-20 15:35,Hamburger SV - Bayern Munich W,Germany Frauen-Bundesliga,20,0-2,53,50-64,0,,3,4,2,0,0,1,lost,,,,,
+2026-12-20 15:35,Kisvarda FC - MTK Budapest,Hungary NB I,45,0-1,18,0-29,0,,1,2,4,2,0,1,lost,,,,,
+2026-12-20 15:35,Odisha FC - Kerala Blasters FC,India Super League,63,0-0,43,30-49,0,,6,11,6,1,0,1,lost,,,,,
+2026-12-20 15:35,SD Huesca - Real Madrid Castilla,Spain Primera Division RFEF: Group 2,30,0-1,23,0-29,0,,3,4,1,0,0,0,won,34,,,,
+2026-12-20 15:40,Nottingham Forest - Everton,England Premier League,62,2-0,71,65-79,1,2.46,5,12,5,2,0,1,won,77,,,,
+2026-12-20 15:40,Sunderland - Crystal Palace,England Premier League,61,1-2,60,50-64,0,1.22,7,11,4,2,0,1,lost,,,,,
+2026-12-20 15:40,Celta Vigo - Atletico Madrid,Spain LaLiga,10,0-0,55,50-64,0,0.28,2,4,1,0,0,0,lost,,,,,
+2026-12-20 15:40,Freiburg - VfB Stuttgart,Germany Bundesliga,41,1-0,50,50-64,0,1.11,3,6,4,1,0,1,won,51,,,,
+2026-12-20 15:40,Torino - Cagliari,Italy Serie A,61,1-0,81,80+,1,2.12,7,15,9,2,0,1,lost,,,,,
+2026-12-20 15:40,Rangers - Hearts,Scotland Premiership,33,2-0,18,0-29,0,,1,3,3,0,0,1,lost,,,,,
+2026-12-20 15:40,Newcastle United W - Watford W,England WSL 2,64,2-0,67,65-79,0,,8,15,16,1,0,1,lost,,,,,
+2026-12-20 15:40,Leicester City W - Burnley W,England WSL 2,31,0-0,25,0-29,0,,2,4,3,0,0,1,won,40,,,,
+2026-12-20 15:40,Dinamo Zagreb - Hajduk Split,Croatia HNL,63,1-1,23,0-29,0,,3,9,4,2,1,1,lost,,,,,
+2026-12-20 15:40,Kisvarda FC - MTK Budapest,Hungary NB I,51,0-1,22,0-29,0,,1,5,4,2,0,1,lost,,,,,
+2026-12-20 15:40,Antequera CF - CDA Aguilas FC,Spain Primera Division RFEF: Group 2,31,0-0,31,30-49,0,,2,3,4,3,0,1,won,40,,,,
+2026-12-20 15:43,Manchester United W - Tottenham Hotspur W,England FA Women’s Super League,41,0-1,33,30-49,0,,2,7,7,1,0,1,lost,,,,,
+2026-12-20 15:43,Omonia Nicosia - Aris Limassol,Cyprus 1st Division,31,2-0,55,50-64,0,,5,7,2,0,0,1,won,40,,,,
+2026-12-20 15:43,Kisvarda FC - MTK Budapest,Hungary NB I,61,0-1,10,0-29,0,,1,5,4,3,0,1,won,70,,,,
+2026-12-20 15:45,Rangers - Hearts,Scotland Premiership,43,2-0,21,0-29,0,,1,5,4,0,0,1,won,56,,,,
+2026-12-20 15:45,Rangers - Hearts,Scotland Premiership,51,2-0,20,0-29,0,,1,6,5,2,0,1,won,56,,,,
+2026-12-20 15:45,Tenerife - Real Oviedo,Spain LaLiga 2,15,0-0,9,0-29,0,,0,2,1,0,0,0,lost,,,,,
+2026-12-20 15:45,Olympiacos - Panetolikos,Greece Super League,31,1-0,39,30-49,0,,1,5,8,0,0,1,lost,,,,,
+2026-12-20 15:45,SC Verl - TSV Havelse,Germany 3. Liga,13,1-1,33,30-49,0,,2,3,0,0,0,0,won,15,,,,
+2026-12-20 15:45,Arenas Getxo - Unionistas de Salamanca,Spain Primera Division RFEF: Group 1,30,2-0,38,30-49,0,,3,7,1,0,0,1,lost,,,,,
+2026-12-20 15:45,Sporting Hasselt - KSC Lokeren,Belgium Challenger Pro League,30,0-0,24,0-29,0,,1,6,5,0,0,0,lost,,,,,
+2026-12-20 15:50,Celta Vigo - Atletico Madrid,Spain LaLiga,20,0-0,55,50-64,0,0.35,3,5,3,0,0,1,lost,,,,,
+2026-12-20 15:50,Panathinaikos - Iraklis,Greece Super League,12,0-0,15,0-29,0,,0,1,2,0,0,0,won,19,,,,
+2026-12-20 15:50,UTA Arad - Universitatea Cluj,Romania Liga 1,34,0-1,42,30-49,0,,3,7,3,1,0,1,won,49,,,,
+2026-12-20 15:50,UTA Arad - Universitatea Cluj,Romania Liga 1,43,0-1,28,0-29,0,,3,9,3,1,0,1,won,49,,,,
+2026-12-20 15:55,Freiburg - VfB Stuttgart,Germany Bundesliga,51,1-1,96,80+,1,2.41,6,10,6,1,0,1,lost,,,,,
+2026-12-20 15:55,Nacional - Moreirense,Portugal Primeira Liga,10,0-1,20,0-29,0,,1,1,0,0,0,0,lost,,,,,
+2026-12-20 15:55,Tenerife - Real Oviedo,Spain LaLiga 2,24,0-0,34,30-49,0,,1,5,2,0,0,1,lost,,,,,
+2026-12-20 15:55,Servette - Young Boys,Switzerland Super League,10,0-0,7,0-29,0,,0,0,1,1,0,0,lost,,,,,
+2026-12-20 15:55,Thun - Sion,Switzerland Super League,10,0-0,0,0-29,0,,0,0,0,0,0,0,lost,,,,,
+2026-12-20 15:55,SC Verl - TSV Havelse,Germany 3. Liga,20,1-2,21,0-29,0,,2,3,0,0,0,1,won,25,,,,
+2026-12-20 16:00,Celta Vigo - Atletico Madrid,Spain LaLiga,30,0-0,44,30-49,0,0.52,3,7,4,0,0,1,lost,,,,,
+2026-12-20 16:00,Manchester United W - Tottenham Hotspur W,England FA Women’s Super League,55,0-1,29,0-29,0,,3,9,7,1,0,1,lost,,,,,
+2026-12-20 16:00,Manchester United W - Tottenham Hotspur W,England FA Women’s Super League,60,0-1,22,0-29,0,,3,9,7,1,0,1,lost,,,,,
+2026-12-20 16:00,Tenerife - Real Oviedo,Spain LaLiga 2,30,0-0,20,0-29,0,,1,6,2,0,0,1,lost,,,,,
+2026-12-20 16:00,Kisvarda FC - MTK Budapest,Hungary NB I,70,0-2,36,30-49,0,,2,6,8,4,0,1,won,86,,,,
+2026-12-20 16:05,Freiburg - VfB Stuttgart,Germany Bundesliga,61,1-1,95,80+,0,2.93,8,14,8,1,0,1,lost,,,,,
+2026-12-20 16:05,Nacional - Moreirense,Portugal Primeira Liga,20,0-1,10,0-29,0,,1,1,0,0,0,1,lost,,,,,
+2026-12-20 16:05,Rangers - Hearts,Scotland Premiership,61,4-0,33,30-49,0,,3,9,5,5,0,1,lost,,,,,
+2026-12-20 16:05,Thun - Sion,Switzerland Super League,21,0-0,7,0-29,0,,0,2,0,1,0,1,lost,,,,,
+2026-12-20 16:05,Hamburger SV - Bayern Munich W,Germany Frauen-Bundesliga,31,0-2,59,50-64,0,,5,8,3,0,0,1,won,48,,,,
+2026-12-20 16:05,Hamburger SV - Bayern Munich W,Germany Frauen-Bundesliga,40,0-2,42,30-49,0,,5,11,3,0,0,1,won,48,,,,
+2026-12-20 16:10,St.Truiden - Kortrijk,Belgium Belgian Pro League,34,2-0,64,50-64,0,,4,7,6,2,0,1,won,51,,,,
+2026-12-20 16:10,St.Truiden - Kortrijk,Belgium Belgian Pro League,40,2-0,52,50-64,0,,5,9,6,2,0,1,won,51,,,,
+2026-12-20 16:10,Sheffield United W - Sunderland W,England WSL 2,52,0-3,44,30-49,0,,4,8,9,1,0,1,lost,,,,,
+2026-12-20 16:10,Servette - Young Boys,Switzerland Super League,21,0-0,3,0-29,0,,0,0,1,1,0,1,unknown,40,,,,
+2026-12-20 16:10,Servette - Young Boys,Switzerland Super League,31,0-0,8,0-29,0,,0,0,2,2,0,1,won,40,,,,
+2026-12-20 16:10,Panathinaikos - Iraklis,Greece Super League,24,0-0,29,0-29,0,,1,3,3,0,0,1,lost,,,,,
+2026-12-20 16:10,SD Huesca - Real Madrid Castilla,Spain Primera Division RFEF: Group 2,40,0-2,38,30-49,0,,4,5,3,1,0,1,won,51,,,,
+2026-12-20 16:15,Nacional - Moreirense,Portugal Primeira Liga,30,0-1,15,0-29,0,,1,2,1,0,0,1,lost,,,,,
+2026-12-20 16:15,Leicester City W - Burnley W,England WSL 2,40,1-0,55,50-64,0,,3,7,7,0,0,1,lost,,,,,
+2026-12-20 16:15,Thun - Sion,Switzerland Super League,31,0-0,21,0-29,0,,1,5,0,2,0,1,lost,,,,,
+2026-12-20 16:15,Olympiacos - Panetolikos,Greece Super League,40,1-0,44,30-49,0,,1,7,11,0,0,1,lost,,,,,
+2026-12-20 16:15,AS Real Bamako - Black Bulls Maputo,Africa Confederation Cup: Group D,10,0-0,14,0-29,0,,0,2,1,0,0,0,won,16,,,,
+2026-12-20 16:15,SC Verl - TSV Havelse,Germany 3. Liga,30,2-2,27,0-29,0,,3,4,0,0,0,1,lost,,,,,
+2026-12-20 16:15,Arenas Getxo - Unionistas de Salamanca,Spain Primera Division RFEF: Group 1,44,2-0,84,80+,1,,8,15,5,2,0,1,won,58,,,,
+2026-12-20 16:20,Celta Vigo - Atletico Madrid,Spain LaLiga,40,0-0,49,30-49,0,0.58,4,9,6,1,0,1,won,47,,,,
+2026-12-20 16:20,Go Ahead Eagles - Ajax,Netherlands Eredivisie,15,0-0,52,50-64,0,,2,5,4,0,0,0,lost,,,,,
+2026-12-20 16:20,St.Truiden - Kortrijk,Belgium Belgian Pro League,51,3-0,43,30-49,0,,5,9,9,2,0,1,won,61,,,,
+2026-12-20 16:20,Sheffield United W - Sunderland W,England WSL 2,62,0-3,35,30-49,0,,4,10,10,1,0,1,lost,,,,,
+2026-12-20 16:20,Olympiacos - Panetolikos,Greece Super League,52,1-0,48,30-49,0,,2,10,14,0,0,1,won,62,,,,
+2026-12-20 16:20,UTA Arad - Universitatea Cluj,Romania Liga 1,53,0-2,52,50-64,0,,5,13,5,1,0,1,won,58,,,,
+2026-12-20 16:20,Omonia Nicosia - Aris Limassol,Cyprus 1st Division,40,3-0,42,30-49,0,,6,8,2,1,0,1,lost,,,,,
+2026-12-20 16:20,Antequera CF - CDA Aguilas FC,Spain Primera Division RFEF: Group 2,44,1-0,52,50-64,0,,5,6,6,3,0,1,lost,,,,,
+2026-12-20 16:20,Sporting Hasselt - KSC Lokeren,Belgium Challenger Pro League,45,0-0,41,30-49,0,,3,10,6,0,0,1,lost,,,,,
+2026-12-20 16:25,Go Ahead Eagles - Ajax,Netherlands Eredivisie,24,0-0,98,80+,1,,4,8,9,0,0,1,lost,,,,,
+2026-12-20 16:25,Leicester City W - Burnley W,England WSL 2,51,1-0,31,30-49,0,,3,10,7,0,0,1,lost,,,,,
+2026-12-20 16:25,Wiliete Benguela - FC Nouadhibou,Africa CAF Champions League: Group A,10,0-0,3,0-29,0,,0,1,0,0,0,0,lost,,,,,
+2026-12-20 16:25,Colombe - Orlando Pirates,Africa CAF Champions League: Group C,10,0-0,10,0-29,0,,0,1,1,0,0,0,lost,,,,,
+2026-12-20 16:25,Al Ahly - Raja Casablanca,Africa Confederation Cup: Group A,10,0-0,0,0-29,0,,0,0,0,1,0,0,lost,,,,,
+2026-12-20 16:30,Beşiktaş - Rizespor,Turkiye Süper Lig,15,0-0,21,0-29,0,,0,3,3,1,0,0,lost,,,,,
+2026-12-20 16:30,St.Truiden - Kortrijk,Belgium Belgian Pro League,61,4-0,41,30-49,0,,6,11,9,2,0,1,won,71,,,,
+2026-12-20 16:30,Hamburger SV - Bayern Munich W,Germany Frauen-Bundesliga,53,1-2,57,50-64,0,,8,15,4,3,0,1,unknown,74,,,,
+2026-12-20 16:30,Hamburger SV - Bayern Munich W,Germany Frauen-Bundesliga,64,1-2,55,50-64,0,,9,17,7,3,0,1,won,74,,,,
+2026-12-20 16:30,Omonia Nicosia - Aris Limassol,Cyprus 1st Division,54,3-0,28,0-29,0,,6,9,2,1,0,1,lost,,,,,
+2026-12-20 16:30,Arenas Getxo - Unionistas de Salamanca,Spain Primera Division RFEF: Group 1,58,2-1,97,80+,0,,13,24,9,2,0,1,lost,,,,,
+2026-12-20 16:35,Tenerife - Real Oviedo,Spain LaLiga 2,45,0-0,47,30-49,0,,3,10,6,0,0,1,lost,,,,,
+2026-12-20 16:35,Palermo - Virtus Entella,Italy Serie B,14,0-0,16,0-29,0,,1,2,0,0,0,0,won,18,,,,
+2026-12-20 16:35,Leicester City W - Burnley W,England WSL 2,63,1-0,37,30-49,0,,5,12,7,0,0,1,won,78,,,,
+2026-12-20 16:35,Olympiacos - Panetolikos,Greece Super League,62,3-0,64,50-64,0,,5,15,15,0,0,1,lost,,,,,
+2026-12-20 16:35,Wiliete Benguela - FC Nouadhibou,Africa CAF Champions League: Group A,20,0-0,8,0-29,0,,0,1,1,0,0,1,lost,,,,,
+2026-12-20 16:35,Colombe - Orlando Pirates,Africa CAF Champions League: Group C,20,0-0,19,0-29,0,,0,3,2,1,0,1,lost,,,,,
+2026-12-20 16:35,Al Ahly - Raja Casablanca,Africa Confederation Cup: Group A,20,0-0,0,0-29,0,,0,0,0,1,0,1,lost,,,,,
+2026-12-20 16:35,AS Real Bamako - Black Bulls Maputo,Africa Confederation Cup: Group D,20,0-1,26,0-29,0,,1,4,1,0,0,1,lost,,,,,
+2026-12-20 16:35,Omonia Nicosia - Aris Limassol,Cyprus 1st Division,64,3-0,36,30-49,0,,6,13,3,1,0,1,won,74,,,,
+2026-12-20 16:35,Antequera CF - CDA Aguilas FC,Spain Primera Division RFEF: Group 2,70,2-0,32,30-49,0,,6,12,6,3,1,1,won,74,,,,
+2026-12-20 16:40,Celta Vigo - Atletico Madrid,Spain LaLiga,52,0-1,46,30-49,0,0.79,5,10,8,2,0,1,lost,,,,,
+2026-12-20 16:40,Beşiktaş - Rizespor,Turkiye Süper Lig,20,0-0,21,0-29,0,,0,4,3,1,0,1,lost,,,,,
+2026-12-20 16:40,Tenerife - Real Oviedo,Spain LaLiga 2,53,0-0,38,30-49,0,,4,12,6,0,0,1,lost,,,,,
+2026-12-20 16:40,Servette - Young Boys,Switzerland Super League,40,0-1,30,30-49,0,,2,3,2,3,0,1,won,50,,,,
+2026-12-20 16:40,Panathinaikos - Iraklis,Greece Super League,34,0-0,30,30-49,0,,1,5,5,0,0,1,won,51,,,,
+2026-12-20 16:40,Panathinaikos - Iraklis,Greece Super League,44,0-0,33,30-49,0,,2,5,7,1,0,1,won,51,,,,
+2026-12-20 16:40,UTA Arad - Universitatea Cluj,Romania Liga 1,63,2-3,43,30-49,0,,6,14,7,1,0,1,lost,,,,,
+2026-12-20 16:45,Union Berlin - Hoffenheim,Germany Bundesliga,11,0-1,74,65-79,1,0.59,2,3,0,0,0,0,won,16,,,,
+2026-12-20 16:45,Beşiktaş - Rizespor,Turkiye Süper Lig,31,0-0,46,30-49,0,,2,8,4,1,0,1,won,45,,,,
+2026-12-20 16:45,Thun - Sion,Switzerland Super League,41,0-0,22,0-29,0,,2,7,0,3,0,1,lost,,,,,
+2026-12-20 16:45,Panathinaikos - Iraklis,Greece Super League,51,1-0,48,30-49,0,,4,8,7,1,0,1,won,56,,,,
+2026-12-20 16:45,Colombe - Orlando Pirates,Africa CAF Champions League: Group C,31,0-0,20,0-29,0,,1,4,2,1,0,1,lost,,,,,
+2026-12-20 16:45,Al Ahly - Raja Casablanca,Africa Confederation Cup: Group A,30,0-0,18,0-29,0,,1,1,1,3,0,1,lost,,,,,
+2026-12-20 16:45,AS Real Bamako - Black Bulls Maputo,Africa Confederation Cup: Group D,31,0-1,18,0-29,0,,1,6,1,0,0,1,won,45,,,,
+2026-12-20 16:45,AS Real Bamako - Black Bulls Maputo,Africa Confederation Cup: Group D,41,0-1,15,0-29,0,,1,6,2,0,0,1,won,45,,,,
+2026-12-20 16:45,Treviso - Carpi,Italy Serie C: Group A,10,0-0,33,30-49,0,,1,3,1,0,0,0,won,15,,,,
+2026-12-20 16:50,Celta Vigo - Atletico Madrid,Spain LaLiga,62,0-1,44,30-49,0,0.88,5,12,10,2,0,1,lost,,,,,
+2026-12-20 16:50,Riviera - AS Monaco,France Coupe de France,14,0-0,60,50-64,0,,3,4,3,0,0,0,won,19,,,,
+2026-12-20 16:50,Tenerife - Real Oviedo,Spain LaLiga 2,63,0-0,32,30-49,0,,4,12,8,1,0,1,lost,,,,,
+2026-12-20 16:50,Palermo - Virtus Entella,Italy Serie B,24,1-0,79,65-79,1,,5,8,1,1,0,1,won,34,,,,
+2026-12-20 16:50,SC Verl - TSV Havelse,Germany 3. Liga,40,2-2,45,30-49,0,,5,7,1,0,0,1,unknown,59,,,,
+2026-12-20 16:50,SC Verl - TSV Havelse,Germany 3. Liga,54,2-2,39,30-49,0,,7,10,1,0,0,1,won,59,,,,
+2026-12-20 16:50,Muglaspor - Keciorengucu,Turkiye 1st Lig,33,0-1,15,0-29,0,,1,4,3,0,0,0,lost,,,,,
+2026-12-20 16:55,Arsenal - Manchester United,England Premier League,11,1-0,11,0-29,0,0.03,1,1,0,0,0,0,lost,,,,,
+2026-12-20 16:55,Go Ahead Eagles - Ajax,Netherlands Eredivisie,34,0-0,54,50-64,0,,4,9,10,0,0,1,lost,,,,,
+2026-12-20 16:55,Nacional - Moreirense,Portugal Primeira Liga,48,0-1,19,0-29,0,,3,8,2,3,0,0,lost,,,,,
+2026-12-20 16:55,Servette - Young Boys,Switzerland Super League,50,1-1,36,30-49,0,,3,6,4,4,0,1,won,66,,,,
+2026-12-20 16:55,Servette - Young Boys,Switzerland Super League,60,1-1,31,30-49,0,,3,7,7,5,0,1,won,66,,,,
+2026-12-20 16:55,Thun - Sion,Switzerland Super League,53,0-0,17,0-29,0,,2,10,0,3,0,1,won,68,,,,
+2026-12-20 16:55,Thun - Sion,Switzerland Super League,63,0-0,37,30-49,0,,3,13,3,4,0,1,won,68,,,,
+2026-12-20 16:55,OFI Crete - Kalamata,Greece Super League,11,0-0,9,0-29,0,,0,1,1,0,0,0,lost,,,,,
+2026-12-20 16:55,Puskas FC Academy - Zalaegerszeg,Hungary NB I,10,0-0,10,0-29,0,,0,1,1,0,0,0,lost,,,,,
+2026-12-20 16:55,Lecco - Renate,Italy Serie C: Group A,10,0-0,6,0-29,0,,0,2,0,0,0,0,lost,,,,,
+2026-12-20 16:55,Guidonia Montecelio - Ravenna,Italy Serie C: Group B,10,0-0,26,0-29,0,,1,3,0,0,0,0,lost,,,,,
+2026-12-20 16:55,Giugliano - Cavese,Italy Serie C: Group C,10,0-0,10,0-29,0,,0,1,1,0,0,0,lost,,,,,
+2026-12-20 17:00,Bressuire - Genets Anglet,France Coupe de France,10,0-0,0,0-29,0,,0,0,0,0,0,0,lost,,,,,
+2026-12-20 17:00,FC Fleury 91 - Concarneau,France Coupe de France,14,0-1,24,0-29,0,,1,3,1,0,0,0,lost,,,,,
+2026-12-20 17:00,Riviera - AS Monaco,France Coupe de France,24,0-1,55,50-64,0,,4,5,4,0,0,1,won,30,,,,
+2026-12-20 17:01,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,14,0-0,18,0-29,0,,0,1,3,0,0,0,lost,,,,,
+2026-12-20 17:01,Nacional - Moreirense,Portugal Primeira Liga,53,0-1,37,30-49,0,,4,10,2,3,0,1,lost,,,,,
+2026-12-20 17:01,Palermo - Virtus Entella,Italy Serie B,34,2-0,76,65-79,0,,7,11,4,1,0,1,won,44,,,,
+2026-12-20 17:05,Arsenal - Manchester United,England Premier League,21,1-0,21,0-29,0,0.13,2,2,0,0,0,1,won,35,,,,
+2026-12-20 17:05,Arsenal - Manchester United,England Premier League,31,1-0,53,50-64,0,0.53,4,4,2,0,0,1,won,35,,,,
+2026-12-20 17:05,Riviera - AS Monaco,France Coupe de France,30,0-2,70,65-79,1,,6,7,4,0,0,1,won,34,,,,
+2026-12-20 17:05,Go Ahead Eagles - Ajax,Netherlands Eredivisie,44,0-0,41,30-49,0,,4,10,10,0,0,1,lost,,,,,
+2026-12-20 17:05,Nacional - Moreirense,Portugal Primeira Liga,63,0-1,49,30-49,0,,5,13,6,3,0,1,won,73,,,,
+2026-12-20 17:05,Wiliete Benguela - FC Nouadhibou,Africa CAF Champions League: Group A,31,0-0,20,0-29,0,,0,5,2,0,0,1,lost,,,,,
+2026-12-20 17:05,Puskas FC Academy - Zalaegerszeg,Hungary NB I,20,0-0,29,0-29,0,,0,2,4,0,0,1,lost,,,,,
+2026-12-20 17:05,Lecco - Renate,Italy Serie C: Group A,20,0-0,61,50-64,0,,3,6,1,1,0,1,won,35,,,,
+2026-12-20 17:05,Lecco - Renate,Italy Serie C: Group A,31,0-0,30,30-49,0,,3,6,2,1,0,1,won,35,,,,
+2026-12-20 17:05,Giugliano - Cavese,Italy Serie C: Group C,20,0-0,12,0-29,0,,0,1,2,1,0,1,lost,,,,,
+2026-12-20 17:10,Union Berlin - Hoffenheim,Germany Bundesliga,21,0-2,97,80+,0,1.29,4,6,0,0,0,1,lost,,,,,
+2026-12-20 17:10,Bressuire - Genets Anglet,France Coupe de France,20,0-0,7,0-29,0,,0,0,1,0,0,1,unknown,40,,,,
+2026-12-20 17:10,Bressuire - Genets Anglet,France Coupe de France,30,0-0,30,30-49,0,,1,4,2,0,0,1,won,40,,,,
+2026-12-20 17:10,FC Fleury 91 - Concarneau,France Coupe de France,24,0-1,20,0-29,0,,1,3,2,0,0,1,lost,,,,,
+2026-12-20 17:10,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,24,0-0,29,0-29,0,,0,3,5,0,0,1,lost,,,,,
+2026-12-20 17:10,Go Ahead Eagles - Ajax,Netherlands Eredivisie,51,0-0,49,30-49,0,,5,12,10,0,0,1,lost,,,,,
+2026-12-20 17:10,Beşiktaş - Rizespor,Turkiye Süper Lig,45,1-0,54,50-64,0,,4,11,8,1,0,1,won,52,,,,
+2026-12-20 17:10,Panathinaikos - Iraklis,Greece Super League,61,2-0,55,50-64,0,,7,11,8,1,0,1,unknown,81,,,,
+2026-12-20 17:10,OFI Crete - Kalamata,Greece Super League,21,0-0,44,30-49,0,,1,5,3,1,0,1,lost,,,,,
+2026-12-20 17:10,Colombe - Orlando Pirates,Africa CAF Champions League: Group C,41,0-0,18,0-29,0,,1,5,3,1,0,1,won,51,,,,
+2026-12-20 17:10,SC Verl - TSV Havelse,Germany 3. Liga,64,4-2,0,0-29,0,,0,0,0,1,0,1,lost,,,,,
+2026-12-20 17:10,Treviso - Carpi,Italy Serie C: Group A,21,0-1,61,50-64,0,,3,6,3,1,0,1,lost,,,,,
+2026-12-20 17:10,Guidonia Montecelio - Ravenna,Italy Serie C: Group B,21,0-0,13,0-29,0,,1,3,0,1,0,1,lost,,,,,
+2026-12-20 17:10,Giugliano - Cavese,Italy Serie C: Group C,31,0-0,11,0-29,0,,0,1,3,1,0,1,won,40,,,,
+2026-12-20 17:15,Union Berlin - Hoffenheim,Germany Bundesliga,31,0-2,64,50-64,0,1.45,4,7,0,0,0,1,won,46,,,,
+2026-12-20 17:15,Union Berlin - Hoffenheim,Germany Bundesliga,41,0-2,52,50-64,0,1.45,4,7,1,0,0,1,won,46,,,,
+2026-12-20 17:15,Bressuire - Genets Anglet,France Coupe de France,40,0-1,30,30-49,0,,2,6,3,0,0,1,won,45,,,,
+2026-12-20 17:15,OFI Crete - Kalamata,Greece Super League,31,0-0,23,0-29,0,,1,5,4,1,0,1,lost,,,,,
+2026-12-20 17:15,Wiliete Benguela - FC Nouadhibou,Africa CAF Champions League: Group A,41,0-0,26,0-29,0,,1,7,3,0,0,1,lost,,,,,
+2026-12-20 17:15,Puskas FC Academy - Zalaegerszeg,Hungary NB I,30,0-0,37,30-49,0,,2,4,4,1,0,1,lost,,,,,
+2026-12-20 17:15,Treviso - Carpi,Italy Serie C: Group A,31,0-1,47,30-49,0,,4,7,4,1,0,1,lost,,,,,
+2026-12-20 17:15,Guidonia Montecelio - Ravenna,Italy Serie C: Group B,31,0-0,21,0-29,0,,2,4,0,2,0,1,lost,,,,,
+2026-12-20 17:20,Go Ahead Eagles - Ajax,Netherlands Eredivisie,61,0-0,43,30-49,0,,5,13,12,1,0,1,lost,,,,,
+2026-12-20 17:20,SC Verl - TSV Havelse,Germany 3. Liga,70,4-2,0,0-29,0,,0,0,0,1,0,1,lost,,,,,
+2026-12-20 17:20,CE Europa - Gimnastic,Spain Primera Division RFEF: Group 2,13,0-0,22,0-29,0,,0,0,4,0,0,0,won,17,,,,
+2026-12-20 17:25,Genoa - Udinese,Italy Serie A,10,0-0,1,0-29,0,0.01,0,1,0,0,0,0,lost,,,,,
+2026-12-20 17:25,Beşiktaş - Rizespor,Turkiye Süper Lig,52,2-0,50,50-64,0,,5,14,8,2,0,1,lost,,,,,
+2026-12-20 17:25,Wiliete Benguela - FC Nouadhibou,Africa CAF Champions League: Group A,53,0-0,25,0-29,0,,2,10,3,0,0,1,lost,,,,,
+2026-12-20 17:25,Colombe - Orlando Pirates,Africa CAF Champions League: Group C,51,0-1,37,30-49,0,,3,8,4,1,0,1,lost,,,,,
+2026-12-20 17:25,Al Ahly - Raja Casablanca,Africa Confederation Cup: Group A,46,0-0,28,0-29,0,,4,6,6,3,0,0,lost,,,,,
+2026-12-20 17:25,AS Real Bamako - Black Bulls Maputo,Africa Confederation Cup: Group D,54,0-2,46,30-49,0,,4,13,3,1,0,1,won,64,,,,
+2026-12-20 17:25,Muglaspor - Keciorengucu,Turkiye 1st Lig,43,0-1,25,0-29,0,,2,6,3,0,0,1,won,59,,,,
+2026-12-20 17:25,Muglaspor - Keciorengucu,Turkiye 1st Lig,54,0-1,23,0-29,0,,2,8,4,0,0,1,won,59,,,,
+2026-12-20 17:30,Al Ahly - Raja Casablanca,Africa Confederation Cup: Group A,51,0-0,25,0-29,0,,4,6,6,4,0,1,won,66,,,,
+2026-12-20 17:30,Al Ahly - Raja Casablanca,Africa Confederation Cup: Group A,61,0-0,30,30-49,0,,5,7,6,4,0,1,won,66,,,,
+2026-12-20 17:30,AS Real Bamako - Black Bulls Maputo,Africa Confederation Cup: Group D,64,1-2,43,30-49,0,,6,15,4,1,0,1,won,69,,,,
+2026-12-20 17:35,Arsenal - Manchester United,England Premier League,41,2-0,45,30-49,0,0.63,6,6,2,1,0,1,won,46,,,,
+2026-12-20 17:35,Genoa - Udinese,Italy Serie A,20,0-0,19,0-29,0,0.04,1,2,1,0,0,1,lost,,,,,
+2026-12-20 17:35,Beşiktaş - Rizespor,Turkiye Süper Lig,62,2-0,45,30-49,0,,5,15,11,3,0,1,won,77,,,,
+2026-12-20 17:35,Palermo - Virtus Entella,Italy Serie B,44,3-0,61,50-64,0,,8,12,6,3,0,1,lost,,,,,
+2026-12-20 17:35,Wiliete Benguela - FC Nouadhibou,Africa CAF Champions League: Group A,63,0-0,30,30-49,0,,3,12,4,1,0,1,lost,,,,,
+2026-12-20 17:35,Colombe - Orlando Pirates,Africa CAF Champions League: Group C,61,0-1,22,0-29,0,,3,10,4,1,0,1,lost,,,,,
+2026-12-20 17:35,AEL Limassol - APOEL Nicosia,Cyprus 1st Division,13,2-0,51,50-64,0,,3,3,1,0,0,0,lost,,,,,
+2026-12-20 17:35,Puskas FC Academy - Zalaegerszeg,Hungary NB I,40,0-0,30,30-49,0,,3,5,4,2,0,1,won,49,,,,
+2026-12-20 17:40,FC Fleury 91 - Concarneau,France Coupe de France,30,0-1,38,30-49,0,,2,4,3,0,1,1,lost,,,,,
+2026-12-20 17:40,Riviera - AS Monaco,France Coupe de France,44,0-4,72,65-79,0,,9,10,7,2,0,1,won,50,,,,
+2026-12-20 17:40,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,33,0-0,35,30-49,0,,1,5,6,0,0,1,lost,,,,,
+2026-12-20 17:40,Palermo - Virtus Entella,Italy Serie B,50,3-0,74,65-79,0,,9,14,8,3,0,1,lost,,,,,
+2026-12-20 17:40,CE Europa - Gimnastic,Spain Primera Division RFEF: Group 2,22,0-1,35,30-49,0,,1,1,5,1,0,1,lost,,,,,
+2026-12-20 17:40,Muglaspor - Keciorengucu,Turkiye 1st Lig,65,1-2,34,30-49,0,,4,10,5,0,0,1,won,74,,,,
+2026-12-20 17:45,Arsenal - Manchester United,England Premier League,51,3-1,94,80+,1,2.33,9,11,3,3,0,1,won,56,,,,
+2026-12-20 17:45,Genoa - Udinese,Italy Serie A,30,0-0,46,30-49,0,0.67,2,4,2,0,0,1,lost,,,,,
+2026-12-20 17:45,OFI Crete - Kalamata,Greece Super League,41,0-0,33,30-49,0,,2,7,5,2,0,1,lost,,,,,
+2026-12-20 17:45,Lecco - Renate,Italy Serie C: Group A,40,1-0,39,30-49,0,,4,9,2,1,0,1,lost,,,,,
+2026-12-20 17:45,Treviso - Carpi,Italy Serie C: Group A,41,0-1,32,30-49,0,,4,8,4,1,0,1,won,57,,,,
+2026-12-20 17:45,Treviso - Carpi,Italy Serie C: Group A,52,0-1,37,30-49,0,,5,9,5,1,1,1,won,57,,,,
+2026-12-20 17:45,Guidonia Montecelio - Ravenna,Italy Serie C: Group B,41,0-0,20,0-29,0,,2,7,0,2,0,1,lost,,,,,
+2026-12-20 17:45,Giugliano - Cavese,Italy Serie C: Group C,40,1-0,18,0-29,0,,1,2,3,1,0,1,lost,,,,,
+2026-12-20 17:45,Merida - CD Extremadura 1924,Spain Primera Division RFEF: Group 1,13,0-0,2,0-29,0,,0,1,0,0,0,0,lost,,,,,
+2026-12-20 17:45,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,10,0-0,6,0-29,0,,0,2,0,0,0,0,lost,,,,,
+2026-12-20 17:50,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,44,0-0,22,0-29,0,,1,7,6,0,0,1,lost,,,,,
+2026-12-20 17:50,Palermo - Virtus Entella,Italy Serie B,60,3-0,63,50-64,0,,10,18,9,4,0,1,won,75,,,,
+2026-12-20 17:50,Palermo - Virtus Entella,Italy Serie B,70,3-0,53,50-64,0,,10,21,10,6,0,1,won,75,,,,
+2026-12-20 17:50,CE Europa - Gimnastic,Spain Primera Division RFEF: Group 2,32,0-1,35,30-49,0,,2,2,6,1,0,1,lost,,,,,
+2026-12-20 17:55,Deportivo Alaves - Elche,Spain LaLiga,10,0-0,41,30-49,0,0.15,2,2,1,0,0,0,lost,,,,,
+2026-12-20 17:55,Union Berlin - Hoffenheim,Germany Bundesliga,51,0-3,89,80+,0,1.77,7,11,5,1,0,1,won,66,,,,
+2026-12-20 17:55,Union Berlin - Hoffenheim,Germany Bundesliga,62,0-3,72,65-79,0,2.08,9,14,6,2,0,1,won,66,,,,
+2026-12-20 17:55,Bressuire - Genets Anglet,France Coupe de France,52,1-2,47,30-49,0,,5,10,4,1,0,1,won,67,,,,
+2026-12-20 17:55,Bressuire - Genets Anglet,France Coupe de France,62,1-2,39,30-49,0,,6,12,5,1,0,1,won,67,,,,
+2026-12-20 17:55,FC Fleury 91 - Concarneau,France Coupe de France,44,0-1,24,0-29,0,,3,5,3,0,1,1,lost,,,,,
+2026-12-20 17:55,Riviera - AS Monaco,France Coupe de France,50,0-5,64,50-64,0,,10,12,7,2,0,1,lost,,,,,
+2026-12-20 17:55,Sporting Gijon - Leganes,Spain LaLiga 2,10,0-0,0,0-29,0,,0,0,0,0,0,0,won,25,,,,
+2026-12-20 17:55,Sporting Gijon - Leganes,Spain LaLiga 2,20,0-0,7,0-29,0,,0,0,1,0,0,1,won,25,,,,
+2026-12-20 17:55,OFI Crete - Kalamata,Greece Super League,53,0-0,41,30-49,0,,4,10,6,2,0,1,lost,,,,,
+2026-12-20 17:55,Puskas FC Academy - Zalaegerszeg,Hungary NB I,54,0-1,41,30-49,0,,5,9,5,3,0,1,lost,,,,,
+2026-12-20 17:55,Lecco - Renate,Italy Serie C: Group A,50,1-0,25,0-29,0,,4,10,2,1,0,1,lost,,,,,
+2026-12-20 17:55,Guidonia Montecelio - Ravenna,Italy Serie C: Group B,52,0-0,52,50-64,0,,5,12,2,2,0,1,won,67,,,,
+2026-12-20 17:55,Guidonia Montecelio - Ravenna,Italy Serie C: Group B,62,0-0,39,30-49,0,,6,13,4,2,0,1,won,67,,,,
+2026-12-20 17:55,Merida - CD Extremadura 1924,Spain Primera Division RFEF: Group 1,23,0-0,14,0-29,0,,0,3,1,0,0,1,lost,,,,,
+2026-12-20 17:55,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,23,0-0,14,0-29,0,,0,2,2,0,0,1,lost,,,,,
+2026-12-20 18:00,Getafe - Levante,Spain LaLiga,14,0-0,2,0-29,0,0.03,0,1,0,1,0,0,lost,,,,,
+2026-12-20 18:00,FC Fleury 91 - Concarneau,France Coupe de France,53,0-1,27,0-29,0,,4,6,3,0,1,1,lost,,,,,
+2026-12-20 18:00,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,54,0-0,25,0-29,0,,1,9,7,0,0,1,lost,,,,,
+2026-12-20 18:00,Union St.Gilloise - Club Brugge,Belgium Belgian Pro League,11,1-0,24,0-29,0,,1,3,0,0,0,0,won,28,,,,
+2026-12-20 18:00,Union St.Gilloise - Club Brugge,Belgium Belgian Pro League,22,1-0,12,0-29,0,,1,3,0,0,0,1,won,28,,,,
+2026-12-20 18:00,FC Andorra - Cadiz,Spain LaLiga 2,13,0-0,8,0-29,0,,0,1,1,0,0,0,lost,,,,,
+2026-12-20 18:00,Aris - AEK Athens,Greece Super League,14,0-0,36,30-49,0,,2,3,1,0,0,0,lost,,,,,
+2026-12-20 18:00,Giugliano - Cavese,Italy Serie C: Group C,51,1-0,14,0-29,0,,1,4,3,1,0,1,lost,,,,,
+2026-12-20 18:05,Arsenal - Manchester United,England Premier League,61,3-2,77,65-79,0,2.95,10,12,3,3,0,1,lost,,,,,
+2026-12-20 18:05,OFI Crete - Kalamata,Greece Super League,63,0-0,27,0-29,0,,4,10,7,2,0,1,lost,,,,,
+2026-12-20 18:05,Mainz 05 - Bayer Leverkusen W,Germany Frauen-Bundesliga,15,0-1,36,30-49,0,,2,2,2,0,0,0,lost,,,,,
+2026-12-20 18:05,Puskas FC Academy - Zalaegerszeg,Hungary NB I,64,0-1,57,50-64,0,,8,13,6,3,0,1,lost,,,,,
+2026-12-20 18:05,Lecco - Renate,Italy Serie C: Group A,60,1-0,26,0-29,0,,4,11,3,2,0,1,lost,,,,,
+2026-12-20 18:05,Treviso - Carpi,Italy Serie C: Group A,62,2-1,64,50-64,0,,8,12,8,1,1,1,lost,,,,,
+2026-12-20 18:10,Deportivo Alaves - Elche,Spain LaLiga,20,0-0,24,0-29,0,0.17,2,3,1,0,0,1,lost,,,,,
+2026-12-20 18:10,Getafe - Levante,Spain LaLiga,24,0-0,8,0-29,0,0.05,0,1,1,1,0,1,lost,,,,,
+2026-12-20 18:10,FC Fleury 91 - Concarneau,France Coupe de France,63,0-1,50,50-64,0,,6,9,6,2,1,1,won,78,,,,
+2026-12-20 18:10,Riviera - AS Monaco,France Coupe de France,60,0-5,61,50-64,0,,11,15,8,2,0,1,unknown,80,,,,
+2026-12-20 18:10,Riviera - AS Monaco,France Coupe de France,70,0-5,52,50-64,0,,12,17,8,3,0,1,won,80,,,,
+2026-12-20 18:10,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,60,0-0,20,0-29,0,,1,10,7,0,0,1,lost,,,,,
+2026-12-20 18:10,Aris - AEK Athens,Greece Super League,24,0-0,24,0-29,0,,2,4,1,0,0,1,lost,,,,,
+2026-12-20 18:10,Mainz 05 - Bayer Leverkusen W,Germany Frauen-Bundesliga,24,0-1,51,50-64,0,,3,5,3,0,0,1,lost,,,,,
+2026-12-20 18:10,AEL Limassol - APOEL Nicosia,Cyprus 1st Division,31,2-0,46,30-49,0,,3,9,4,2,0,1,lost,,,,,
+2026-12-20 18:10,Giugliano - Cavese,Italy Serie C: Group C,61,1-0,11,0-29,0,,1,5,3,1,0,1,lost,,,,,
+2026-12-20 18:15,Deportivo Alaves - Elche,Spain LaLiga,30,0-0,69,65-79,1,0.97,4,6,2,0,0,1,lost,,,,,
+2026-12-20 18:15,Genoa - Udinese,Italy Serie A,40,0-0,34,30-49,0,0.71,2,5,3,0,0,1,lost,,,,,
+2026-12-20 18:15,US Marseille Endoume Catalans - Bourg en Bresse Peronnas 01,France Coupe de France,70,0-0,38,30-49,0,,3,13,8,1,0,1,lost,,,,,
+2026-12-20 18:15,FC Andorra - Cadiz,Spain LaLiga 2,24,0-0,19,0-29,0,,0,2,3,1,0,1,lost,,,,,
+2026-12-20 18:15,Lecco - Renate,Italy Serie C: Group A,70,1-0,22,0-29,0,,4,11,4,2,0,1,lost,,,,,
+2026-12-20 18:20,CE Europa - Gimnastic,Spain Primera Division RFEF: Group 2,42,0-1,29,0-29,0,,2,2,8,1,0,1,lost,,,,,
+2026-12-20 18:25,Genoa - Udinese,Italy Serie A,54,0-0,31,30-49,0,0.81,3,7,3,0,0,1,won,68,,,,
+2026-12-20 18:25,Genoa - Udinese,Italy Serie A,64,0-0,52,50-64,0,1.02,5,11,5,0,0,1,won,68,,,,
+2026-12-20 18:25,AEL Limassol - APOEL Nicosia,Cyprus 1st Division,46,2-0,43,30-49,0,,4,12,6,3,0,1,won,61,,,,
+2026-12-20 18:25,AEL Limassol - APOEL Nicosia,Cyprus 1st Division,51,2-0,52,50-64,0,,5,13,7,3,0,1,won,61,,,,
+2026-12-20 18:25,Merida - CD Extremadura 1924,Spain Primera Division RFEF: Group 1,33,0-0,29,0-29,0,,2,5,1,2,0,1,lost,,,,,
+2026-12-20 18:25,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,34,0-0,16,0-29,0,,0,2,4,0,0,1,lost,,,,,
+2026-12-20 18:30,CF Estrela da Amadora - Maritimo,Portugal Primeira Liga,13,0-0,35,30-49,0,,2,4,0,0,0,0,lost,,,,,
+2026-12-20 18:30,Westerlo - Gent,Belgium Belgian Pro League,10,0-0,27,0-29,0,,1,1,1,0,0,0,won,15,,,,
+2026-12-20 18:30,Dinamo Bucuresti - FC Rapid 1923,Romania Liga 1,12,0-0,42,30-49,0,,2,3,1,0,0,0,lost,,,,,
+2026-12-20 18:30,Merida - CD Extremadura 1924,Spain Primera Division RFEF: Group 1,43,0-0,21,0-29,0,,2,6,2,3,0,1,won,57,,,,
+2026-12-20 18:30,Merida - CD Extremadura 1924,Spain Primera Division RFEF: Group 1,51,0-0,21,0-29,0,,2,7,3,3,0,1,won,57,,,,
+2026-12-20 18:30,CE Europa - Gimnastic,Spain Primera Division RFEF: Group 2,53,0-1,39,30-49,0,,3,6,9,1,0,1,lost,,,,,
+2026-12-20 18:35,CF Estrela da Amadora - Maritimo,Portugal Primeira Liga,23,0-0,41,30-49,0,,3,5,1,1,0,1,won,32,,,,
+2026-12-20 18:35,Sporting Gijon - Leganes,Spain LaLiga 2,31,2-0,37,30-49,0,,2,4,2,2,0,1,lost,,,,,
+2026-12-20 18:35,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,40,0-0,31,30-49,0,,0,4,6,0,0,1,unknown,59,,,,
+2026-12-20 18:35,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,54,0-0,27,0-29,0,,1,6,8,0,0,1,won,59,,,,
+2026-12-20 18:40,Getafe - Levante,Spain LaLiga,34,0-0,11,0-29,0,0.15,0,3,1,2,0,1,lost,,,,,
+2026-12-20 18:40,Union St.Gilloise - Club Brugge,Belgium Belgian Pro League,33,2-1,40,30-49,0,,2,6,3,0,0,1,lost,,,,,
+2026-12-20 18:40,FC Andorra - Cadiz,Spain LaLiga 2,33,0-0,35,30-49,0,,1,4,5,2,0,1,lost,,,,,
+2026-12-20 18:40,Aris - AEK Athens,Greece Super League,30,0-0,46,30-49,0,,3,6,2,0,0,1,lost,,,,,
+2026-12-20 18:40,Dinamo Bucuresti - FC Rapid 1923,Romania Liga 1,23,0-0,48,30-49,0,,3,6,2,0,0,1,won,38,,,,
+2026-12-20 18:40,Dinamo Bucuresti - FC Rapid 1923,Romania Liga 1,33,0-0,33,30-49,0,,3,7,3,0,0,1,won,38,,,,
+2026-12-20 18:40,Mainz 05 - Bayer Leverkusen W,Germany Frauen-Bundesliga,34,0-1,32,30-49,0,,3,7,3,0,0,1,lost,,,,,
+2026-12-20 18:40,AEL Limassol - APOEL Nicosia,Cyprus 1st Division,61,2-1,81,80+,1,,9,19,10,3,0,1,lost,,,,,
+2026-12-20 18:40,CE Europa - Gimnastic,Spain Primera Division RFEF: Group 2,62,0-1,33,30-49,0,,3,10,9,1,0,1,lost,,,,,
+2026-12-20 18:45,Deportivo Alaves - Elche,Spain LaLiga,40,0-0,45,30-49,0,1.06,4,8,2,0,0,1,lost,,,,,
+2026-12-20 18:45,Westerlo - Gent,Belgium Belgian Pro League,25,1-0,38,30-49,0,,2,4,3,1,0,1,won,30,,,,
+2026-12-20 18:45,Sporting Gijon - Leganes,Spain LaLiga 2,40,2-0,20,0-29,0,,2,4,3,2,0,1,lost,,,,,
+2026-12-20 18:45,Mainz 05 - Bayer Leverkusen W,Germany Frauen-Bundesliga,40,0-1,60,50-64,0,,5,9,4,0,0,1,lost,,,,,
+2026-12-20 18:45,AEL Limassol - APOEL Nicosia,Cyprus 1st Division,70,2-1,61,50-64,0,,10,21,12,4,0,1,won,81,,,,
+2026-12-20 18:45,Hapoel Beer Sheva - Hapoel Ramat Gan,Israel Premier League,13,1-0,53,50-64,0,,2,2,4,1,0,0,won,28,,,,
+2026-12-20 18:45,Hapoel Beer Sheva - Hapoel Ramat Gan,Israel Premier League,22,1-0,47,30-49,0,,3,3,4,1,0,1,won,28,,,,
+2026-12-20 18:50,Deportivo Alaves - Elche,Spain LaLiga,53,0-0,37,30-49,0,1.11,4,9,3,1,0,1,won,63,,,,
+2026-12-20 18:50,Getafe - Levante,Spain LaLiga,44,0-0,13,0-29,0,0.30,0,5,1,2,0,1,lost,,,,,
+2026-12-20 18:50,Union St.Gilloise - Club Brugge,Belgium Belgian Pro League,41,2-1,46,30-49,0,,4,9,3,0,0,1,lost,,,,,
+2026-12-20 18:50,FC Andorra - Cadiz,Spain LaLiga 2,43,0-0,44,30-49,0,,3,7,6,2,0,1,lost,,,,,
+2026-12-20 18:50,Aris - AEK Athens,Greece Super League,44,0-0,29,0-29,0,,3,7,4,0,0,1,lost,,,,,
+2026-12-20 18:50,Mainz 05 - Bayer Leverkusen W,Germany Frauen-Bundesliga,53,0-1,69,65-79,1,,8,15,7,0,0,1,won,63,,,,
+2026-12-20 18:50,Merida - CD Extremadura 1924,Spain Primera Division RFEF: Group 1,61,1-0,29,0-29,0,,3,9,4,4,0,1,lost,,,,,
+2026-12-20 18:55,Getafe - Levante,Spain LaLiga,50,0-0,8,0-29,0,0.30,0,5,1,3,0,1,lost,,,,,
+2026-12-20 18:55,Schalke 04 - Borussia M'gladbach,Germany Bundesliga,10,0-0,26,0-29,0,0.02,1,1,2,0,0,0,lost,,,,,
+2026-12-20 18:55,FC Andorra - Cadiz,Spain LaLiga 2,51,0-0,31,30-49,0,,3,8,7,3,0,1,won,66,,,,
+2026-12-20 18:55,FC Andorra - Cadiz,Spain LaLiga 2,62,0-0,30,30-49,0,,3,12,7,3,0,1,won,66,,,,
+2026-12-20 18:55,Sporting Gijon - Leganes,Spain LaLiga 2,53,2-0,15,0-29,0,,2,5,3,2,0,1,lost,,,,,
+2026-12-20 18:55,Fortuna Dusseldorf - RW Essen,Germany 3. Liga,11,0-1,7,0-29,0,,0,0,1,0,0,0,won,25,,,,
+2026-12-20 18:55,Fortuna Dusseldorf - RW Essen,Germany 3. Liga,21,0-1,3,0-29,0,,0,0,1,0,0,1,won,25,,,,
+2026-12-20 18:55,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,64,1-0,26,0-29,0,,2,8,8,0,0,1,lost,,,,,
+2026-12-20 19:00,Deportivo Alaves - Elche,Spain LaLiga,63,1-0,58,50-64,0,2.05,5,11,4,1,0,1,won,73,,,,
+2026-12-20 19:00,Schalke 04 - Borussia M'gladbach,Germany Bundesliga,20,0-0,54,50-64,0,0.19,2,3,5,1,0,1,won,31,,,,
+2026-12-20 19:00,Union St.Gilloise - Club Brugge,Belgium Belgian Pro League,54,2-1,49,30-49,0,,6,11,6,0,0,1,lost,,,,,
+2026-12-20 19:00,Westerlo - Gent,Belgium Belgian Pro League,30,2-0,33,30-49,0,,2,6,3,2,0,1,lost,,,,,
+2026-12-20 19:00,Sporting Gijon - Leganes,Spain LaLiga 2,62,2-0,46,30-49,0,,4,9,5,2,0,1,won,73,,,,
+2026-12-20 19:00,Aris - AEK Athens,Greece Super League,55,0-0,27,0-29,0,,4,8,4,2,0,1,lost,,,,,
+2026-12-20 19:00,Pontevedra - Mirandes,Spain Primera Division RFEF: Group 1,70,1-0,23,0-29,0,,2,8,9,1,0,1,won,85,,,,
+2026-12-20 19:05,Getafe - Levante,Spain LaLiga,60,0-0,22,0-29,0,0.40,1,7,2,4,0,1,lost,,,,,
+2026-12-20 19:05,Union St.Gilloise - Club Brugge,Belgium Belgian Pro League,63,2-1,31,30-49,0,,6,12,6,1,0,1,won,73,,,,
+2026-12-20 19:05,Mainz 05 - Bayer Leverkusen W,Germany Frauen-Bundesliga,63,1-1,58,50-64,0,,10,18,7,1,0,1,lost,,,,,
+2026-12-20 19:05,Hapoel Beer Sheva - Hapoel Ramat Gan,Israel Premier League,32,1-1,52,50-64,0,,5,5,4,1,0,1,won,47,,,,
+2026-12-20 19:05,Hapoel Beer Sheva - Hapoel Ramat Gan,Israel Premier League,43,1-1,35,30-49,0,,5,7,4,2,0,1,won,47,,,,
+2026-12-20 19:10,CF Estrela da Amadora - Maritimo,Portugal Primeira Liga,32,0-1,57,50-64,0,,5,8,2,1,0,1,won,47,,,,
+2026-12-20 19:10,CF Estrela da Amadora - Maritimo,Portugal Primeira Liga,43,0-1,38,30-49,0,,5,10,3,1,0,1,won,47,,,,
+2026-12-20 19:10,Aris - AEK Athens,Greece Super League,60,0-0,20,0-29,0,,4,8,4,2,0,1,lost,,,,,
+2026-12-20 19:15,Getafe - Levante,Spain LaLiga,70,0-0,23,0-29,0,0.51,2,8,3,5,0,1,lost,,,,,
+2026-12-20 19:15,Schalke 04 - Borussia M'gladbach,Germany Bundesliga,31,1-0,64,50-64,0,0.70,4,5,6,1,0,1,lost,,,,,
+2026-12-20 19:15,Aris - AEK Athens,Greece Super League,70,0-0,41,30-49,0,,5,10,7,2,0,1,lost,,,,,
+2026-12-20 19:15,Dinamo Bucuresti - FC Rapid 1923,Romania Liga 1,43,0-1,69,65-79,1,,7,11,4,2,0,1,won,55,,,,
+2026-12-20 19:15,Fortuna Dusseldorf - RW Essen,Germany 3. Liga,31,1-1,32,30-49,0,,2,2,2,0,0,1,lost,,,,,
+2026-12-20 19:25,USM Alger - CS Sfaxien,Africa Confederation Cup: Group D,10,0-0,14,0-29,0,,0,0,2,0,0,0,lost,,,,,
+2026-12-20 19:30,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,13,0-0,27,0-29,0,,0,2,4,0,0,0,lost,,,,,
+2026-12-20 19:30,CF Estrela da Amadora - Maritimo,Portugal Primeira Liga,52,1-1,55,50-64,0,,7,13,4,1,0,1,lost,,,,,
+2026-12-20 19:35,Westerlo - Gent,Belgium Belgian Pro League,45,2-0,67,65-79,1,,6,11,7,2,0,1,lost,,,,,
+2026-12-20 19:35,Dinamo Bucuresti - FC Rapid 1923,Romania Liga 1,55,0-2,43,30-49,0,,7,12,6,2,0,1,lost,,,,,
+2026-12-20 19:40,Schalke 04 - Borussia M'gladbach,Germany Bundesliga,40,1-0,52,50-64,0,0.77,5,7,6,2,0,1,won,53,,,,
+2026-12-20 19:40,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,23,0-0,44,30-49,0,,0,5,7,0,0,1,lost,,,,,
+2026-12-20 19:40,CF Estrela da Amadora - Maritimo,Portugal Primeira Liga,62,1-1,55,50-64,0,,9,16,5,1,0,1,lost,,,,,
+2026-12-20 19:40,Dinamo Bucuresti - FC Rapid 1923,Romania Liga 1,65,0-2,53,50-64,0,,8,15,8,2,0,1,lost,,,,,
+2026-12-20 19:40,USM Alger - CS Sfaxien,Africa Confederation Cup: Group D,26,0-0,6,0-29,0,,0,0,2,0,0,1,lost,,,,,
+2026-12-20 19:45,Westerlo - Gent,Belgium Belgian Pro League,51,2-0,40,30-49,0,,6,12,7,2,0,1,lost,,,,,
+2026-12-20 19:45,USM Alger - CS Sfaxien,Africa Confederation Cup: Group D,31,0-0,23,0-29,0,,0,2,3,0,0,1,lost,,,,,
+2026-12-20 19:45,Fortuna Dusseldorf - RW Essen,Germany 3. Liga,41,1-1,0,0-29,0,,0,0,0,1,0,1,lost,,,,,
+2026-12-20 19:45,Hapoel Beer Sheva - Hapoel Ramat Gan,Israel Premier League,53,1-2,39,30-49,0,,5,9,6,3,0,1,lost,,,,,
+2026-12-20 19:50,Westerlo - Gent,Belgium Belgian Pro League,61,2-0,76,65-79,0,,9,17,10,2,0,1,won,76,,,,
+2026-12-20 19:50,Fortuna Dusseldorf - RW Essen,Germany 3. Liga,51,1-1,0,0-29,0,,0,0,0,2,0,1,won,61,,,,
+2026-12-20 19:55,Hapoel Beer Sheva - Hapoel Ramat Gan,Israel Premier League,63,1-2,29,0-29,0,,5,9,7,4,0,1,won,78,,,,
+2026-12-20 19:55,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,10,1-0,26,0-29,0,,1,3,0,0,0,0,lost,,,,,
+2026-12-20 20:01,Schalke 04 - Borussia M'gladbach,Germany Bundesliga,53,1-1,58,50-64,0,1.64,5,10,7,2,0,1,lost,,,,,
+2026-12-20 20:01,Atalanta - Napoli,Italy Serie A,11,0-0,19,0-29,0,0.04,1,2,1,0,0,0,won,16,,,,
+2026-12-20 20:05,Fortuna Dusseldorf - RW Essen,Germany 3. Liga,61,2-1,0,0-29,0,,0,0,0,2,0,1,lost,,,,,
+2026-12-20 20:10,Schalke 04 - Borussia M'gladbach,Germany Bundesliga,63,1-1,66,65-79,1,2.16,6,10,9,3,0,1,lost,,,,,
+2026-12-20 20:10,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,33,0-0,23,0-29,0,,0,6,7,0,0,1,lost,,,,,
+2026-12-20 20:10,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,20,1-0,55,50-64,0,,2,4,4,1,0,1,lost,,,,,
+2026-12-20 20:20,Deportivo A Coruna - Real Madrid,Spain LaLiga,10,0-0,59,50-64,0,0.31,2,2,1,0,0,0,won,20,,,,
+2026-12-20 20:20,Atalanta - Napoli,Italy Serie A,21,0-1,47,30-49,0,0.33,3,5,1,0,0,1,lost,,,,,
+2026-12-20 20:20,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,43,0-0,36,30-49,0,,0,8,10,0,0,1,won,61,,,,
+2026-12-20 20:20,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,51,0-0,34,30-49,0,,1,10,10,0,0,1,won,61,,,,
+2026-12-20 20:20,USM Alger - CS Sfaxien,Africa Confederation Cup: Group D,41,0-0,20,0-29,0,,0,5,4,0,0,1,unknown,62,,,,
+2026-12-20 20:20,USM Alger - CS Sfaxien,Africa Confederation Cup: Group D,52,0-0,20,0-29,0,,0,8,5,1,0,1,won,62,,,,
+2026-12-20 20:20,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,34,1-0,39,30-49,0,,3,6,5,1,0,1,won,49,,,,
+2026-12-20 20:25,Atalanta - Napoli,Italy Serie A,36,0-1,36,30-49,0,0.44,4,8,2,0,0,1,won,41,,,,
+2026-12-20 20:25,USM Alger - CS Sfaxien,Africa Confederation Cup: Group D,62,0-1,40,30-49,0,,3,12,5,1,0,1,won,67,,,,
+2026-12-20 20:30,Atalanta - Napoli,Italy Serie A,41,1-1,52,50-64,0,0.83,5,10,2,0,0,1,won,46,,,,
+2026-12-20 20:30,Lens - US Reipertswiller,France Coupe de France,19,1-0,35,30-49,0,,3,5,0,0,0,0,won,29,,,,
+2026-12-20 20:30,Lens - US Reipertswiller,France Coupe de France,24,1-0,33,30-49,0,,3,6,0,1,0,1,won,29,,,,
+2026-12-20 20:35,Deportivo A Coruna - Real Madrid,Spain LaLiga,20,0-1,89,80+,1,0.95,4,6,1,1,0,1,lost,,,,,
+2026-12-20 20:35,PSV Eindhoven - PEC Zwolle,Netherlands Eredivisie,61,1-0,56,50-64,0,,4,13,12,1,0,1,lost,,,,,
+2026-12-20 20:35,Castellon - Granada,Spain LaLiga 2,19,0-0,27,0-29,0,,1,6,2,0,0,0,lost,,,,,
+2026-12-20 20:40,Castellon - Granada,Spain LaLiga 2,24,0-0,41,30-49,0,,2,7,2,0,0,1,lost,,,,,
+2026-12-20 20:45,Deportivo A Coruna - Real Madrid,Spain LaLiga,31,0-1,100,80+,0,2.42,7,10,3,1,0,1,lost,,,,,
+2026-12-20 20:55,Santa Clara - Vitoria de Guimaraes,Portugal Primeira Liga,11,0-0,30,30-49,0,,1,3,1,0,0,0,lost,,,,,
+2026-12-20 21:00,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,49,1-1,35,30-49,0,,4,8,6,2,0,1,lost,,,,,
+2026-12-20 21:00,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,51,1-1,27,0-29,0,,4,8,6,4,0,0,lost,,,,,
+2026-12-20 21:10,Atalanta - Napoli,Italy Serie A,51,1-2,63,50-64,0,1.84,6,11,3,0,0,1,won,65,,,,
+2026-12-20 21:10,Atalanta - Napoli,Italy Serie A,60,1-2,77,65-79,1,2.40,7,14,5,1,0,1,won,65,,,,
+2026-12-20 21:10,Santa Clara - Vitoria de Guimaraes,Portugal Primeira Liga,26,0-0,37,30-49,0,,2,7,2,0,0,1,lost,,,,,
+2026-12-20 21:10,Castellon - Granada,Spain LaLiga 2,34,0-0,44,30-49,0,,2,8,6,1,0,1,lost,,,,,
+2026-12-20 21:10,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,60,1-1,23,0-29,0,,4,8,6,5,0,1,lost,,,,,
+2026-12-20 21:15,Deportivo A Coruna - Real Madrid,Spain LaLiga,40,0-1,95,80+,1,2.47,7,11,4,1,0,1,lost,,,,,
+2026-12-20 21:15,Santa Clara - Vitoria de Guimaraes,Portugal Primeira Liga,31,0-0,23,0-29,0,,2,7,2,1,0,1,lost,,,,,
+2026-12-20 21:17,Castellon - Granada,Spain LaLiga 2,44,0-0,41,30-49,0,,3,10,7,1,0,1,won,60,,,,
+2026-12-20 21:17,Castellon - Granada,Spain LaLiga 2,53,0-0,49,30-49,0,,5,13,7,1,0,1,won,60,,,,
+2026-12-20 21:20,Villarreal B - Sant Andreu,Spain Primera Division RFEF: Group 2,70,1-1,44,30-49,0,,6,13,6,6,0,1,lost,,,,,
+2026-12-20 21:25,Deportivo A Coruna - Real Madrid,Spain LaLiga,52,0-1,90,80+,0,2.99,8,12,5,1,0,1,won,67,,,,
+2026-12-20 21:25,Deportivo A Coruna - Real Madrid,Spain LaLiga,60,0-1,96,80+,1,3.12,9,14,7,1,0,1,won,67,,,,
+2026-12-20 21:35,Atalanta - Napoli,Italy Serie A,70,2-2,66,65-79,0,2.65,8,15,6,1,0,1,lost,,,,,
+2026-12-20 21:35,Castellon - Granada,Spain LaLiga 2,60,1-0,47,30-49,0,,6,14,8,1,0,1,lost,,,,,
+2026-12-20 21:45,Santa Clara - Vitoria de Guimaraes,Portugal Primeira Liga,41,0-0,37,30-49,0,,3,8,4,1,0,1,lost,,,,,
+2026-12-20 21:50,Santa Clara - Vitoria de Guimaraes,Portugal Primeira Liga,54,0-0,35,30-49,0,,3,10,7,2,0,1,won,64,,,,
+2026-12-20 22:05,Santa Clara - Vitoria de Guimaraes,Portugal Primeira Liga,64,0-1,50,50-64,0,,5,13,9,2,0,1,lost,,,,,
+2026-12-21 17:25,Trabzonspor - Kocaelispor,Turkiye Süper Lig,10,0-0,3,0-29,0,,0,1,0,0,0,0,lost,,0,E,,
+2026-12-21 17:25,Wolfsburg W - Union Berlin W,Germany Frauen-Bundesliga,11,0-0,6,0-29,0,,0,2,0,0,0,0,won,25,0,H,H,
+2026-12-21 17:25,Wolfsburg W - Union Berlin W,Germany Frauen-Bundesliga,21,0-0,35,30-49,0,,1,4,2,1,0,1,won,25,0,H,H,
