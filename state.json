@@ -35,7 +35,7 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-21T17:40:37.380535+00:00",
-    "last_seen": "2026-12-21T18:05:29.463031+00:00"
+    "last_seen": "2026-12-21T18:10:37.536392+00:00"
    },
    "fb_1834813|4": {
     "id": "fb_1834813|4",
@@ -68,7 +68,73 @@
     "no_data": false,
     "pressure_side": "H",
     "created": "2026-12-21T17:40:37.600775+00:00",
-    "last_seen": "2026-12-21T18:05:29.463114+00:00"
+    "last_seen": "2026-12-21T18:10:37.698578+00:00"
+   },
+   "fb_1821087|5": {
+    "id": "fb_1821087|5",
+    "mid": "fb_1821087",
+    "match": "Trabzonspor - Kocaelispor",
+    "league": "Turkiye Süper Lig",
+    "minute0": 54,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 39,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 54,
+     "xg": null,
+     "sot": 4,
+     "shots": 7,
+     "sot1": 2,
+     "sot2": 2,
+     "shots1": 4,
+     "shots2": 3,
+     "c1": 7,
+     "c2": 3,
+     "corners": 10,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-21T18:10:37.698500+00:00",
+    "last_seen": "2026-12-21T18:10:37.698514+00:00"
+   },
+   "fb_1834813|5": {
+    "id": "fb_1834813|5",
+    "mid": "fb_1834813",
+    "match": "Wolfsburg W - Union Berlin W",
+    "league": "Germany Frauen-Bundesliga",
+    "minute0": 53,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 47,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 53,
+     "xg": null,
+     "sot": 4,
+     "shots": 14,
+     "sot1": 4,
+     "sot2": 0,
+     "shots1": 12,
+     "shots2": 2,
+     "c1": 8,
+     "c2": 0,
+     "corners": 8,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-21T18:10:37.885235+00:00",
+    "last_seen": "2026-12-21T18:10:37.885250+00:00"
    }
   },
   "last_feat": {
@@ -1343,32 +1409,32 @@
     "rc": 0
    },
    "fb_1821087": {
-    "minute": 40,
+    "minute": 54,
     "xg": null,
     "sot": 4,
-    "shots": 5,
+    "shots": 7,
     "sot1": 2,
     "sot2": 2,
-    "shots1": 2,
+    "shots1": 4,
     "shots2": 3,
-    "c1": 5,
-    "c2": 2,
-    "corners": 7,
+    "c1": 7,
+    "c2": 3,
+    "corners": 10,
     "yc": 1,
     "rc": 0
    },
    "fb_1834813": {
-    "minute": 41,
+    "minute": 53,
     "xg": null,
-    "sot": 3,
-    "shots": 10,
-    "sot1": 3,
+    "sot": 4,
+    "shots": 14,
+    "sot1": 4,
     "sot2": 0,
-    "shots1": 9,
-    "shots2": 1,
-    "c1": 6,
+    "shots1": 12,
+    "shots2": 2,
+    "c1": 8,
     "c2": 0,
-    "corners": 6,
+    "corners": 8,
     "yc": 1,
     "rc": 0
    }
@@ -1501,8 +1567,8 @@
    "fb_1924286": 2,
    "fb_1811222": 6,
    "fb_1816510": 6,
-   "fb_1821087": 4,
-   "fb_1834813": 4
+   "fb_1821087": 5,
+   "fb_1834813": 5
   },
   "meta": {
    "fb_1821085": {
@@ -1736,8 +1802,8 @@
   "seen_ts": {
    "fb_1852946": 1797855644.468513,
    "fb_1852948": 1797868532.0579846,
-   "fb_1821087": 1797876329.4631422,
-   "fb_1834813": 1797876329.4631422
+   "fb_1821087": 1797876637.8852828,
+   "fb_1834813": 1797876637.8852828
   }
  }
 }
