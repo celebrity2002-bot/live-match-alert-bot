@@ -4,39 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1857574|1": {
-    "id": "fb_1857574|1",
-    "mid": "fb_1857574",
-    "match": "Asyut Petroleum - ENPPI",
-    "league": "Egypt Premier League",
-    "minute0": 12,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 42,
-    "band": "30-49",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 12,
-     "xg": null,
-     "sot": 2,
-     "shots": 3,
-     "sot1": 1,
-     "sot2": 1,
-     "shots1": 2,
-     "shots2": 1,
-     "c1": 0,
-     "c2": 1,
-     "corners": 1,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-22T15:10:35.788768+00:00",
-    "last_seen": "2026-12-22T15:20:34.428361+00:00"
-   },
    "fb_1857575|1": {
     "id": "fb_1857575|1",
     "mid": "fb_1857575",
@@ -68,7 +35,7 @@
     "no_data": false,
     "pressure_side": "H",
     "created": "2026-12-22T15:15:35.134934+00:00",
-    "last_seen": "2026-12-22T15:20:34.428307+00:00"
+    "last_seen": "2026-12-22T15:25:29.399278+00:00"
    },
    "fb_1857574|2": {
     "id": "fb_1857574|2",
@@ -101,7 +68,40 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-22T15:20:34.573781+00:00",
-    "last_seen": "2026-12-22T15:20:34.573796+00:00"
+    "last_seen": "2026-12-22T15:25:29.560432+00:00"
+   },
+   "fb_1857575|2": {
+    "id": "fb_1857575|2",
+    "mid": "fb_1857575",
+    "match": "Abo Qir Semad - Wadi Degla FC",
+    "league": "Egypt Premier League",
+    "minute0": 24,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 26,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 24,
+     "xg": null,
+     "sot": 2,
+     "shots": 3,
+     "sot1": 2,
+     "sot2": 0,
+     "shots1": 3,
+     "shots2": 0,
+     "c1": 0,
+     "c2": 0,
+     "corners": 0,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-22T15:25:29.558184+00:00",
+    "last_seen": "2026-12-22T15:25:29.558197+00:00"
    }
   },
   "last_feat": {
@@ -1391,13 +1391,13 @@
     "rc": 0
    },
    "fb_1857575": {
-    "minute": 14,
+    "minute": 24,
     "xg": null,
-    "sot": 1,
-    "shots": 1,
-    "sot1": 1,
+    "sot": 2,
+    "shots": 3,
+    "sot1": 2,
     "sot2": 0,
-    "shots1": 1,
+    "shots1": 3,
     "shots2": 0,
     "c1": 0,
     "c2": 0,
@@ -1535,7 +1535,7 @@
    "fb_1811222": 6,
    "fb_1816510": 6,
    "fb_1857574": 2,
-   "fb_1857575": 1
+   "fb_1857575": 2
   },
   "meta": {
    "fb_1821085": {
@@ -1686,7 +1686,7 @@
      "g": 18
     },
     "30-49": {
-     "n": 320,
+     "n": 321,
      "g": 144
     },
     "50-64": {
@@ -1704,7 +1704,7 @@
    },
    "minute": {
     "1": {
-     "n": 133,
+     "n": 134,
      "g": 50
     },
     "2": {
@@ -1767,9 +1767,9 @@
    "nodata": 0
   },
   "seen_ts": {
-   "fb_1857574": 1797952834.7522533,
-   "fb_1857575": 1797952834.7522533,
-   "fb_1852943": 1797952834.7522533
+   "fb_1857574": 1797953129.7604053,
+   "fb_1857575": 1797953129.7604053,
+   "fb_1852943": 1797953129.7604053
   }
  }
 }
