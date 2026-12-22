@@ -868,3 +868,5 @@ date,match,league,minute0,score0,pressure,band,is_signal,xg,sot,shots,corners,yc
 2026-12-22 19:20,National Bank - Olympic El Qanah FC,Egypt Premier League,41,1-0,28,0-29,0,,2,6,4,1,0,1,lost,,0,H,,
 2026-12-22 19:25,National Bank - Olympic El Qanah FC,Egypt Premier League,50,1-0,46,30-49,0,,3,12,5,1,0,1,lost,,0,E,,
 2026-12-22 19:35,Ghazl Al Mehalla - Al Mokawloon Al Arab,Egypt Premier League,52,0-1,60,50-64,0,,5,13,6,4,0,1,lost,,0,E,,
+2026-12-22 19:40,National Bank - Olympic El Qanah FC,Egypt Premier League,60,1-0,28,0-29,0,,3,15,5,2,0,1,unknown,80,0,E,H,late_obs
+2026-12-22 19:40,National Bank - Olympic El Qanah FC,Egypt Premier League,70,1-0,35,30-49,0,,4,17,6,3,0,1,won,80,0,E,H,
