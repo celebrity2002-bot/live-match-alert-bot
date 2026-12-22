@@ -4,39 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1857592|1": {
-    "id": "fb_1857592|1",
-    "mid": "fb_1857592",
-    "match": "Ghazl Al Mehalla - Al Mokawloon Al Arab",
-    "league": "Egypt Premier League",
-    "minute0": 12,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 11,
-    "band": "0-29",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 12,
-     "xg": null,
-     "sot": 0,
-     "shots": 2,
-     "sot1": 0,
-     "sot2": 0,
-     "shots1": 0,
-     "shots2": 2,
-     "c1": 0,
-     "c2": 1,
-     "corners": 1,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "A",
-    "created": "2026-12-22T18:15:52.936181+00:00",
-    "last_seen": "2026-12-22T18:25:32.529443+00:00"
-   },
    "fb_1857592|2": {
     "id": "fb_1857592|2",
     "mid": "fb_1857592",
@@ -68,7 +35,40 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-22T18:25:32.739556+00:00",
-    "last_seen": "2026-12-22T18:25:32.739599+00:00"
+    "last_seen": "2026-12-22T18:30:48.312748+00:00"
+   },
+   "fb_1857591|3": {
+    "id": "fb_1857591|3",
+    "mid": "fb_1857591",
+    "match": "National Bank - Olympic El Qanah FC",
+    "league": "Egypt Premier League",
+    "minute0": 30,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 27,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 30,
+     "xg": null,
+     "sot": 2,
+     "shots": 3,
+     "sot1": 1,
+     "sot2": 1,
+     "shots1": 2,
+     "shots2": 1,
+     "c1": 2,
+     "c2": 1,
+     "corners": 3,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-22T18:30:48.548284+00:00",
+    "last_seen": "2026-12-22T18:30:48.548301+00:00"
    }
   },
   "last_feat": {
@@ -1373,13 +1373,13 @@
     "rc": 0
    },
    "fb_1857591": {
-    "minute": 20,
+    "minute": 30,
     "xg": null,
-    "sot": 1,
-    "shots": 2,
-    "sot1": 0,
+    "sot": 2,
+    "shots": 3,
+    "sot1": 1,
     "sot2": 1,
-    "shots1": 1,
+    "shots1": 2,
     "shots2": 1,
     "c1": 2,
     "c2": 1,
@@ -1533,7 +1533,7 @@
    "fb_1816510": 6,
    "fb_1857574": 7,
    "fb_1857575": 6,
-   "fb_1857591": 2,
+   "fb_1857591": 3,
    "fb_1857592": 2
   },
   "meta": {
@@ -1693,7 +1693,7 @@
      "g": 54
     },
     "0-29": {
-     "n": 332,
+     "n": 333,
      "g": 112
     },
     "80+": {
@@ -1703,7 +1703,7 @@
    },
    "minute": {
     "1": {
-     "n": 136,
+     "n": 137,
      "g": 51
     },
     "2": {
@@ -1769,9 +1769,9 @@
    "fb_1857574": 1797958531.442433,
    "fb_1857575": 1797958531.442433,
    "fb_1852943": 1797958531.442433,
-   "fb_1857591": 1797963932.9661362,
-   "fb_1857592": 1797963932.9661362,
-   "fb_1816804": 1797963932.9661362
+   "fb_1857591": 1797964248.7899826,
+   "fb_1857592": 1797964248.7899826,
+   "fb_1816804": 1797964248.7899826
   }
  }
 }
