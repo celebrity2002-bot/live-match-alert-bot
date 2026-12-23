@@ -4,71 +4,38 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1857579|1": {
-    "id": "fb_1857579|1",
+   "fb_1857579|3": {
+    "id": "fb_1857579|3",
     "mid": "fb_1857579",
     "match": "Al Masry - El Gounah",
     "league": "Egypt Premier League",
-    "minute0": 16,
-    "total0": 0,
-    "home0": 0,
+    "minute0": 30,
+    "total0": 1,
+    "home0": 1,
     "away0": 0,
-    "pressure": 12,
-    "band": "0-29",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 16,
-     "xg": null,
-     "sot": 1,
-     "shots": 1,
-     "sot1": 1,
-     "sot2": 0,
-     "shots1": 1,
-     "shots2": 0,
-     "c1": 0,
-     "c2": 0,
-     "corners": 0,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-23T15:15:44.038697+00:00",
-    "last_seen": "2026-12-23T15:25:30.110846+00:00"
-   },
-   "fb_1857579|2": {
-    "id": "fb_1857579|2",
-    "mid": "fb_1857579",
-    "match": "Al Masry - El Gounah",
-    "league": "Egypt Premier League",
-    "minute0": 20,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 10,
+    "pressure": 28,
     "band": "0-29",
     "has_delta": true,
     "is_signal": false,
     "feat": {
-     "minute": 20,
+     "minute": 30,
      "xg": null,
-     "sot": 1,
-     "shots": 1,
-     "sot1": 1,
+     "sot": 2,
+     "shots": 3,
+     "sot1": 2,
      "sot2": 0,
-     "shots1": 1,
+     "shots1": 3,
      "shots2": 0,
-     "c1": 0,
+     "c1": 1,
      "c2": 0,
-     "corners": 0,
+     "corners": 1,
      "yc": 1,
      "rc": 0
     },
     "no_data": false,
     "pressure_side": "H",
-    "created": "2026-12-23T15:20:34.899441+00:00",
-    "last_seen": "2026-12-23T15:25:30.110867+00:00"
+    "created": "2026-12-23T15:30:52.008606+00:00",
+    "last_seen": "2026-12-23T15:30:52.008620+00:00"
    }
   },
   "last_feat": {
@@ -1373,17 +1340,17 @@
     "rc": 0
    },
    "fb_1857579": {
-    "minute": 20,
+    "minute": 30,
     "xg": null,
-    "sot": 1,
-    "shots": 1,
-    "sot1": 1,
+    "sot": 2,
+    "shots": 3,
+    "sot1": 2,
     "sot2": 0,
-    "shots1": 1,
+    "shots1": 3,
     "shots2": 0,
-    "c1": 0,
+    "c1": 1,
     "c2": 0,
-    "corners": 0,
+    "corners": 1,
     "yc": 1,
     "rc": 0
    }
@@ -1518,7 +1485,7 @@
    "fb_1816510": 6,
    "fb_1901372": 6,
    "fb_1901368": 6,
-   "fb_1857579": 2
+   "fb_1857579": 3
   },
   "meta": {
    "fb_1821085": {
@@ -1681,8 +1648,8 @@
      "g": 54
     },
     "0-29": {
-     "n": 340,
-     "g": 113
+     "n": 342,
+     "g": 115
     },
     "80+": {
      "n": 27,
@@ -1691,12 +1658,12 @@
    },
    "minute": {
     "1": {
-     "n": 138,
-     "g": 51
+     "n": 139,
+     "g": 52
     },
     "2": {
-     "n": 136,
-     "g": 42
+     "n": 137,
+     "g": 43
     },
     "3": {
      "n": 142,
@@ -1759,7 +1726,7 @@
    "fb_1901372": 1798037135.622145,
    "fb_1901368": 1798037135.622145,
    "fb_1918638": 1798039530.1109223,
-   "fb_1857579": 1798039530.1109223
+   "fb_1857579": 1798039852.0086641
   }
  }
 }
