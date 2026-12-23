@@ -3,7 +3,41 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {},
+  "pending": {
+   "fb_1857579|4": {
+    "id": "fb_1857579|4",
+    "mid": "fb_1857579",
+    "match": "Al Masry - El Gounah",
+    "league": "Egypt Premier League",
+    "minute0": 40,
+    "total0": 2,
+    "home0": 2,
+    "away0": 0,
+    "pressure": 34,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 40,
+     "xg": null,
+     "sot": 3,
+     "shots": 6,
+     "sot1": 3,
+     "sot2": 0,
+     "shots1": 4,
+     "shots2": 2,
+     "c1": 1,
+     "c2": 1,
+     "corners": 2,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-23T15:40:35.265978+00:00",
+    "last_seen": "2026-12-23T15:40:35.265998+00:00"
+   }
+  },
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1306,17 +1340,17 @@
     "rc": 0
    },
    "fb_1857579": {
-    "minute": 30,
+    "minute": 40,
     "xg": null,
-    "sot": 2,
-    "shots": 3,
-    "sot1": 2,
+    "sot": 3,
+    "shots": 6,
+    "sot1": 3,
     "sot2": 0,
-    "shots1": 3,
-    "shots2": 0,
+    "shots1": 4,
+    "shots2": 2,
     "c1": 1,
-    "c2": 0,
-    "corners": 1,
+    "c2": 1,
+    "corners": 2,
     "yc": 1,
     "rc": 0
    }
@@ -1451,7 +1485,7 @@
    "fb_1816510": 6,
    "fb_1901372": 6,
    "fb_1901368": 6,
-   "fb_1857579": 3
+   "fb_1857579": 4
   },
   "meta": {
    "fb_1821085": {
@@ -1692,7 +1726,8 @@
    "fb_1901372": 1798037135.622145,
    "fb_1901368": 1798037135.622145,
    "fb_1918638": 1798039530.1109223,
-   "fb_1857579": 1798040136.4351492
+   "fb_1857579": 1798040435.26606,
+   "fb_1901375": 1798040435.26606
   }
  }
 }
