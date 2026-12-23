@@ -4,72 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1857578|2": {
-    "id": "fb_1857578|2",
-    "mid": "fb_1857578",
-    "match": "Smouha SC - Pyramids FC",
-    "league": "Egypt Premier League",
-    "minute0": 24,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 25,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 24,
-     "xg": null,
-     "sot": 0,
-     "shots": 2,
-     "sot1": 0,
-     "sot2": 0,
-     "shots1": 2,
-     "shots2": 0,
-     "c1": 1,
-     "c2": 2,
-     "corners": 3,
-     "yc": 1,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-23T18:25:30.749164+00:00",
-    "last_seen": "2026-12-23T18:35:30.284958+00:00"
-   },
-   "fb_1857582|3": {
-    "id": "fb_1857582|3",
-    "mid": "fb_1857582",
-    "match": "El Zamalek - El Geish",
-    "league": "Egypt Premier League",
-    "minute0": 30,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 35,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 30,
-     "xg": null,
-     "sot": 2,
-     "shots": 7,
-     "sot1": 2,
-     "sot2": 0,
-     "shots1": 6,
-     "shots2": 1,
-     "c1": 2,
-     "c2": 4,
-     "corners": 6,
-     "yc": 3,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-23T18:30:49.568302+00:00",
-    "last_seen": "2026-12-23T18:35:30.284932+00:00"
-   },
    "fb_1857578|3": {
     "id": "fb_1857578|3",
     "mid": "fb_1857578",
@@ -101,7 +35,40 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-23T18:35:30.493107+00:00",
-    "last_seen": "2026-12-23T18:35:30.493123+00:00"
+    "last_seen": "2026-12-23T18:40:38.514713+00:00"
+   },
+   "fb_1857582|4": {
+    "id": "fb_1857582|4",
+    "mid": "fb_1857582",
+    "match": "El Zamalek - El Geish",
+    "league": "Egypt Premier League",
+    "minute0": 40,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 46,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 40,
+     "xg": null,
+     "sot": 3,
+     "shots": 10,
+     "sot1": 3,
+     "sot2": 0,
+     "shots1": 7,
+     "shots2": 3,
+     "c1": 2,
+     "c2": 5,
+     "corners": 7,
+     "yc": 3,
+     "rc": 1
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-23T18:40:38.512571+00:00",
+    "last_seen": "2026-12-23T18:40:38.512585+00:00"
    }
   },
   "last_feat": {
@@ -1436,19 +1403,19 @@
     "rc": 0
    },
    "fb_1857582": {
-    "minute": 30,
+    "minute": 40,
     "xg": null,
-    "sot": 2,
-    "shots": 7,
-    "sot1": 2,
+    "sot": 3,
+    "shots": 10,
+    "sot1": 3,
     "sot2": 0,
-    "shots1": 6,
-    "shots2": 1,
+    "shots1": 7,
+    "shots2": 3,
     "c1": 2,
-    "c2": 4,
-    "corners": 6,
+    "c2": 5,
+    "corners": 7,
     "yc": 3,
-    "rc": 0
+    "rc": 1
    },
    "fb_1857578": {
     "minute": 34,
@@ -1598,7 +1565,7 @@
    "fb_1901368": 6,
    "fb_1857579": 6,
    "fb_1901375": 6,
-   "fb_1857582": 3,
+   "fb_1857582": 4,
    "fb_1857578": 3
   },
   "meta": {
@@ -1758,15 +1725,15 @@
      "g": 18
     },
     "30-49": {
-     "n": 339,
-     "g": 154
+     "n": 340,
+     "g": 155
     },
     "50-64": {
      "n": 122,
      "g": 55
     },
     "0-29": {
-     "n": 348,
+     "n": 349,
      "g": 119
     },
     "80+": {
@@ -1780,12 +1747,12 @@
      "g": 53
     },
     "2": {
-     "n": 139,
+     "n": 140,
      "g": 43
     },
     "3": {
-     "n": 144,
-     "g": 49
+     "n": 145,
+     "g": 50
     },
     "4": {
      "n": 146,
@@ -1846,9 +1813,9 @@
    "fb_1918638": 1798039530.1109223,
    "fb_1857579": 1798045261.8260033,
    "fb_1901375": 1798047045.9644017,
-   "fb_1816805": 1798050930.743398,
-   "fb_1857582": 1798050930.743398,
-   "fb_1857578": 1798050930.743398
+   "fb_1816805": 1798051238.6275945,
+   "fb_1857582": 1798051238.6275945,
+   "fb_1857578": 1798051238.6275945
   }
  }
 }
