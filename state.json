@@ -3,74 +3,7 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {
-   "fb_1901372|3": {
-    "id": "fb_1901372|3",
-    "mid": "fb_1901372",
-    "match": "Al Ittihad Kalba - Baniyas",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 30,
-    "total0": 1,
-    "home0": 0,
-    "away0": 1,
-    "pressure": 26,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 30,
-     "xg": null,
-     "sot": 1,
-     "shots": 6,
-     "sot1": 0,
-     "sot2": 1,
-     "shots1": 1,
-     "shots2": 5,
-     "c1": 0,
-     "c2": 3,
-     "corners": 3,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "A",
-    "created": "2026-12-23T13:20:36.730087+00:00",
-    "last_seen": "2026-12-23T13:30:50.853897+00:00"
-   },
-   "fb_1901372|4": {
-    "id": "fb_1901372|4",
-    "mid": "fb_1901372",
-    "match": "Al Ittihad Kalba - Baniyas",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 40,
-    "total0": 1,
-    "home0": 0,
-    "away0": 1,
-    "pressure": 34,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 40,
-     "xg": null,
-     "sot": 1,
-     "shots": 8,
-     "sot1": 0,
-     "sot2": 1,
-     "shots1": 3,
-     "shots2": 5,
-     "c1": 3,
-     "c2": 3,
-     "corners": 6,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "A",
-    "created": "2026-12-23T13:30:51.125631+00:00",
-    "last_seen": "2026-12-23T13:30:51.125648+00:00"
-   }
-  },
+  "pending": {},
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1637,16 +1570,16 @@
      "g": 18
     },
     "30-49": {
-     "n": 332,
-     "g": 151
+     "n": 333,
+     "g": 152
     },
     "50-64": {
      "n": 118,
      "g": 54
     },
     "0-29": {
-     "n": 338,
-     "g": 112
+     "n": 339,
+     "g": 113
     },
     "80+": {
      "n": 27,
@@ -1663,12 +1596,12 @@
      "g": 42
     },
     "3": {
-     "n": 141,
-     "g": 47
+     "n": 142,
+     "g": 48
     },
     "4": {
-     "n": 142,
-     "g": 71
+     "n": 143,
+     "g": 72
     },
     "5": {
      "n": 138,
@@ -1719,9 +1652,10 @@
   },
   "seen_ts": {
    "fb_1918637": 1798032651.3804688,
-   "fb_1918633": 1798032651.3804688,
-   "fb_1901372": 1798032651.3804688,
-   "fb_1901368": 1798032651.3804688
+   "fb_1918633": 1798032927.3310494,
+   "fb_1901372": 1798032927.3310494,
+   "fb_1901368": 1798032927.3310494,
+   "fb_1918638": 1798032927.3310494
   }
  }
 }
