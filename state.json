@@ -4,39 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1857578|4": {
-    "id": "fb_1857578|4",
-    "mid": "fb_1857578",
-    "match": "Smouha SC - Pyramids FC",
-    "league": "Egypt Premier League",
-    "minute0": 44,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 20,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 44,
-     "xg": null,
-     "sot": 1,
-     "shots": 5,
-     "sot1": 1,
-     "sot2": 0,
-     "shots1": 4,
-     "shots2": 1,
-     "c1": 1,
-     "c2": 2,
-     "corners": 3,
-     "yc": 2,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-23T18:45:38.682825+00:00",
-    "last_seen": "2026-12-23T19:20:33.305135+00:00"
-   },
    "fb_1857578|5": {
     "id": "fb_1857578|5",
     "mid": "fb_1857578",
@@ -68,7 +35,73 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-23T19:15:37.344946+00:00",
-    "last_seen": "2026-12-23T19:20:33.305141+00:00"
+    "last_seen": "2026-12-23T19:25:31.864701+00:00"
+   },
+   "fb_1857582|6": {
+    "id": "fb_1857582|6",
+    "mid": "fb_1857582",
+    "match": "El Zamalek - El Geish",
+    "league": "Egypt Premier League",
+    "minute0": 63,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 35,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 63,
+     "xg": null,
+     "sot": 4,
+     "shots": 17,
+     "sot1": 3,
+     "sot2": 1,
+     "shots1": 7,
+     "shots2": 10,
+     "c1": 2,
+     "c2": 5,
+     "corners": 7,
+     "yc": 4,
+     "rc": 1
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-23T19:25:31.862444+00:00",
+    "last_seen": "2026-12-23T19:25:31.862467+00:00"
+   },
+   "fb_1857578|6": {
+    "id": "fb_1857578|6",
+    "mid": "fb_1857578",
+    "match": "Smouha SC - Pyramids FC",
+    "league": "Egypt Premier League",
+    "minute0": 62,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 29,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 62,
+     "xg": null,
+     "sot": 1,
+     "shots": 7,
+     "sot1": 1,
+     "sot2": 0,
+     "shots1": 4,
+     "shots2": 3,
+     "c1": 1,
+     "c2": 7,
+     "corners": 8,
+     "yc": 2,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2026-12-23T19:25:32.053861+00:00",
+    "last_seen": "2026-12-23T19:25:32.053877+00:00"
    }
   },
   "last_feat": {
@@ -1403,14 +1436,14 @@
     "rc": 0
    },
    "fb_1857582": {
-    "minute": 53,
+    "minute": 63,
     "xg": null,
-    "sot": 3,
-    "shots": 15,
+    "sot": 4,
+    "shots": 17,
     "sot1": 3,
-    "sot2": 0,
+    "sot2": 1,
     "shots1": 7,
-    "shots2": 8,
+    "shots2": 10,
     "c1": 2,
     "c2": 5,
     "corners": 7,
@@ -1418,17 +1451,17 @@
     "rc": 1
    },
    "fb_1857578": {
-    "minute": 52,
+    "minute": 62,
     "xg": null,
     "sot": 1,
-    "shots": 5,
+    "shots": 7,
     "sot1": 1,
     "sot2": 0,
     "shots1": 4,
-    "shots2": 1,
+    "shots2": 3,
     "c1": 1,
-    "c2": 4,
-    "corners": 5,
+    "c2": 7,
+    "corners": 8,
     "yc": 2,
     "rc": 0
    }
@@ -1565,8 +1598,8 @@
    "fb_1901368": 6,
    "fb_1857579": 6,
    "fb_1901375": 6,
-   "fb_1857582": 5,
-   "fb_1857578": 5
+   "fb_1857582": 6,
+   "fb_1857578": 6
   },
   "meta": {
    "fb_1821085": {
@@ -1733,7 +1766,7 @@
      "g": 55
     },
     "0-29": {
-     "n": 350,
+     "n": 351,
      "g": 119
     },
     "80+": {
@@ -1755,7 +1788,7 @@
      "g": 50
     },
     "4": {
-     "n": 147,
+     "n": 148,
      "g": 75
     },
     "5": {
@@ -1813,9 +1846,9 @@
    "fb_1918638": 1798039530.1109223,
    "fb_1857579": 1798045261.8260033,
    "fb_1901375": 1798047045.9644017,
-   "fb_1816805": 1798053633.5298731,
-   "fb_1857582": 1798053633.5298731,
-   "fb_1857578": 1798053633.5298731
+   "fb_1816805": 1798053932.3185308,
+   "fb_1857582": 1798053932.3185308,
+   "fb_1857578": 1798053932.3185308
   }
  }
 }
