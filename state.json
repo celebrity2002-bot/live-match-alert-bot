@@ -35,7 +35,7 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-24T19:15:36.031139+00:00",
-    "last_seen": "2026-12-24T19:20:34.399912+00:00"
+    "last_seen": "2026-12-24T19:25:30.350406+00:00"
    },
    "fb_1857586|5": {
     "id": "fb_1857586|5",
@@ -68,7 +68,73 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-24T19:15:36.274350+00:00",
-    "last_seen": "2026-12-24T19:20:34.402207+00:00"
+    "last_seen": "2026-12-24T19:25:30.591480+00:00"
+   },
+   "fb_1857584|6": {
+    "id": "fb_1857584|6",
+    "mid": "fb_1857584",
+    "match": "Ceramica Cleopatra - Al Ahly",
+    "league": "Egypt Premier League",
+    "minute0": 64,
+    "total0": 3,
+    "home0": 2,
+    "away0": 1,
+    "pressure": 45,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 64,
+     "xg": null,
+     "sot": 11,
+     "shots": 19,
+     "sot1": 5,
+     "sot2": 6,
+     "shots1": 7,
+     "shots2": 12,
+     "c1": 1,
+     "c2": 2,
+     "corners": 3,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2026-12-24T19:25:30.591432+00:00",
+    "last_seen": "2026-12-24T19:25:30.591446+00:00"
+   },
+   "fb_1857586|6": {
+    "id": "fb_1857586|6",
+    "mid": "fb_1857586",
+    "match": "Petrojet - Modern Sport FC",
+    "league": "Egypt Premier League",
+    "minute0": 60,
+    "total0": 1,
+    "home0": 0,
+    "away0": 1,
+    "pressure": 30,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 60,
+     "xg": null,
+     "sot": 3,
+     "shots": 9,
+     "sot1": 1,
+     "sot2": 2,
+     "shots1": 5,
+     "shots2": 4,
+     "c1": 3,
+     "c2": 1,
+     "corners": 4,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-24T19:25:30.822540+00:00",
+    "last_seen": "2026-12-24T19:25:30.822554+00:00"
    }
   },
   "last_feat": {
@@ -1388,29 +1454,29 @@
     "rc": 0
    },
    "fb_1857586": {
-    "minute": 50,
+    "minute": 60,
     "xg": null,
-    "sot": 2,
-    "shots": 8,
-    "sot1": 0,
+    "sot": 3,
+    "shots": 9,
+    "sot1": 1,
     "sot2": 2,
-    "shots1": 4,
+    "shots1": 5,
     "shots2": 4,
-    "c1": 1,
+    "c1": 3,
     "c2": 1,
-    "corners": 2,
+    "corners": 4,
     "yc": 1,
     "rc": 0
    },
    "fb_1857584": {
-    "minute": 54,
+    "minute": 64,
     "xg": null,
     "sot": 11,
-    "shots": 17,
+    "shots": 19,
     "sot1": 5,
     "sot2": 6,
     "shots1": 7,
-    "shots2": 10,
+    "shots2": 12,
     "c1": 1,
     "c2": 2,
     "corners": 3,
@@ -1549,8 +1615,8 @@
    "fb_1901370": 6,
    "fb_1857583": 6,
    "fb_1901380": 6,
-   "fb_1857586": 5,
-   "fb_1857584": 5
+   "fb_1857586": 6,
+   "fb_1857584": 6
   },
   "meta": {
    "fb_1821085": {
@@ -1787,15 +1853,14 @@
   },
   "seen_ts": {
    "fb_1918632": 1798119329.869073,
-   "fb_1918643": 1798118728.4781575,
    "fb_1901370": 1798123233.9968007,
    "fb_1918634": 1798124461.0197983,
    "fb_1857583": 1798133444.5919514,
    "fb_1901380": 1798133444.5919514,
-   "fb_1857584": 1798140034.4022505,
-   "fb_1857586": 1798140034.4022505
+   "fb_1857584": 1798140330.8225965,
+   "fb_1857586": 1798140330.8225965
   },
-  "last_scan_utc": "2026-12-24T19:20:34.399699+00:00",
+  "last_scan_utc": "2026-12-24T19:25:30.350139+00:00",
   "last_scan_matches": 2
  }
 }
