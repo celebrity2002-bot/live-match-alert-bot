@@ -6,7 +6,9 @@ on:
   push:
     branches: [main]
     paths: ['v8/**', '.github/workflows/v8-observe.yml']
+concurrency: v8-v9-observe
 permissions:
+  actions: read
   contents: read
 jobs:
   observe:
@@ -17,6 +19,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s v8
+      - run: python3 -m unittest discover -s v9
       - run: python3 v8/observe.py | tee -a "$GITHUB_STEP_SUMMARY"
         shell: bash
       - uses: actions/upload-artifact@v6
@@ -26,3 +29,34 @@ jobs:
           path: snapshot.json
           retention-days: 14
           if-no-files-found: error
+      - name: Önceki kayıt ve zamanlama kontrolü
+        if: always() && hashFiles('snapshot.json') != ''
+        id: history
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          api="repos/$GITHUB_REPOSITORY/actions"
+          id=$(gh api "$api/artifacts?name=v9-ledger&per_page=100" --jq '[.artifacts[] | select(.expired==false and .workflow_run.head_branch=="main" and .workflow_run.head_repository_id==.workflow_run.repository_id)] | sort_by(.id) | last | .workflow_run.id // empty')
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+          for wf in bot.yml v7-daily.yml v8-observe.yml; do
+            gh api "$api/workflows/$wf/runs?event=schedule&branch=main&per_page=3" --jq '.workflow_runs[] | [.name,.created_at,.status,.conclusion] | @tsv' | tee -a "$GITHUB_STEP_SUMMARY" || echo "::warning::Takvim sorgusu başarısız $wf"
+          done
+      - uses: actions/download-artifact@v5
+        if: always() && steps.history.outputs.id != ''
+        id: restore
+        with:
+          name: v9-ledger
+          run-id: ${{ steps.history.outputs.id }}
+          github-token: ${{ github.token }}
+          path: previous
+      - name: V9 günlük ve haftalık ölçüm
+        if: always() && steps.history.outcome == 'success' && (steps.restore.outcome == 'success' || steps.history.outputs.id == '')
+        shell: bash
+        run: python3 v9/track.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v6
+        if: always() && hashFiles('ledger.json') != ''
+        with:
+          name: v9-ledger
+          path: ledger.json
+          retention-days: 14
