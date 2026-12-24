@@ -2,7 +2,7 @@ name: Canli Mac Takip Botu
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '3-58/5 * * * *'
     - cron: '0 19 * * *'
   workflow_dispatch:
     inputs:
@@ -30,10 +30,10 @@ jobs:
     timeout-minutes: 4
     steps:
       - name: Kodu Cek
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Python Kur
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
