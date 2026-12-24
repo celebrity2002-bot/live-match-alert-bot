@@ -4,105 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1857586|1": {
-    "id": "fb_1857586|1",
-    "mid": "fb_1857586",
-    "match": "Petrojet - Modern Sport FC",
-    "league": "Egypt Premier League",
-    "minute0": 10,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 20,
-    "band": "0-29",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 10,
-     "xg": null,
-     "sot": 1,
-     "shots": 1,
-     "sot1": 0,
-     "sot2": 1,
-     "shots1": 0,
-     "shots2": 1,
-     "c1": 0,
-     "c2": 0,
-     "corners": 0,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "A",
-    "created": "2026-12-24T18:10:33.761182+00:00",
-    "last_seen": "2026-12-24T18:25:32.417892+00:00"
-   },
-   "fb_1857584|1": {
-    "id": "fb_1857584|1",
-    "mid": "fb_1857584",
-    "match": "Ceramica Cleopatra - Al Ahly",
-    "league": "Egypt Premier League",
-    "minute0": 13,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 18,
-    "band": "0-29",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 13,
-     "xg": null,
-     "sot": 1,
-     "shots": 2,
-     "sot1": 1,
-     "sot2": 0,
-     "shots1": 2,
-     "shots2": 0,
-     "c1": 0,
-     "c2": 0,
-     "corners": 0,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-24T18:15:34.709590+00:00",
-    "last_seen": "2026-12-24T18:25:32.213187+00:00"
-   },
-   "fb_1857584|2": {
-    "id": "fb_1857584|2",
-    "mid": "fb_1857584",
-    "match": "Ceramica Cleopatra - Al Ahly",
-    "league": "Egypt Premier League",
-    "minute0": 23,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 28,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 23,
-     "xg": null,
-     "sot": 2,
-     "shots": 4,
-     "sot1": 1,
-     "sot2": 1,
-     "shots1": 2,
-     "shots2": 2,
-     "c1": 0,
-     "c2": 0,
-     "corners": 0,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-24T18:25:32.417796+00:00",
-    "last_seen": "2026-12-24T18:25:32.417812+00:00"
-   },
    "fb_1857586|2": {
     "id": "fb_1857586|2",
     "mid": "fb_1857586",
@@ -134,7 +35,40 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-24T18:25:32.633531+00:00",
-    "last_seen": "2026-12-24T18:25:32.633552+00:00"
+    "last_seen": "2026-12-24T18:30:50.895036+00:00"
+   },
+   "fb_1857586|3": {
+    "id": "fb_1857586|3",
+    "mid": "fb_1857586",
+    "match": "Petrojet - Modern Sport FC",
+    "league": "Egypt Premier League",
+    "minute0": 30,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 8,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 30,
+     "xg": null,
+     "sot": 1,
+     "shots": 2,
+     "sot1": 0,
+     "sot2": 1,
+     "shots1": 0,
+     "shots2": 2,
+     "c1": 0,
+     "c2": 0,
+     "corners": 0,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2026-12-24T18:30:51.177955+00:00",
+    "last_seen": "2026-12-24T18:30:51.177969+00:00"
    }
   },
   "last_feat": {
@@ -1454,7 +1388,7 @@
     "rc": 0
    },
    "fb_1857586": {
-    "minute": 24,
+    "minute": 30,
     "xg": null,
     "sot": 1,
     "shots": 2,
@@ -1615,7 +1549,7 @@
    "fb_1901370": 6,
    "fb_1857583": 6,
    "fb_1901380": 6,
-   "fb_1857586": 2,
+   "fb_1857586": 3,
    "fb_1857584": 2
   },
   "meta": {
@@ -1775,8 +1709,8 @@
      "g": 55
     },
     "0-29": {
-     "n": 363,
-     "g": 122
+     "n": 366,
+     "g": 124
     },
     "80+": {
      "n": 27,
@@ -1785,12 +1719,12 @@
    },
    "minute": {
     "1": {
-     "n": 145,
-     "g": 53
+     "n": 147,
+     "g": 54
     },
     "2": {
-     "n": 144,
-     "g": 44
+     "n": 145,
+     "g": 45
     },
     "3": {
      "n": 149,
@@ -1854,10 +1788,10 @@
    "fb_1918634": 1798124461.0197983,
    "fb_1857583": 1798133444.5919514,
    "fb_1901380": 1798133444.5919514,
-   "fb_1857584": 1798136732.6336207,
-   "fb_1857586": 1798136732.6336207
+   "fb_1857584": 1798137051.1780105,
+   "fb_1857586": 1798137051.1780105
   },
-  "last_scan_utc": "2026-12-24T18:25:32.212991+00:00",
+  "last_scan_utc": "2026-12-24T18:30:50.889951+00:00",
   "last_scan_matches": 2
  }
 }
