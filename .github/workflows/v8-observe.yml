@@ -1,0 +1,28 @@
+name: V8 veri kontrolü
+on:
+  schedule:
+    - cron: '12,42 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['v8/**', '.github/workflows/v8-observe.yml']
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s v8
+      - run: python3 v8/observe.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: v8-${{ github.run_id }}-${{ github.run_attempt }}
+          path: snapshot.json
+          retention-days: 14
+          if-no-files-found: error
