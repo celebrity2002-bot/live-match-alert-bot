@@ -35,40 +35,73 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-24T18:40:37.899828+00:00",
-    "last_seen": "2026-12-24T19:10:33.869740+00:00"
+    "last_seen": "2026-12-24T19:15:36.031201+00:00"
    },
-   "fb_1857584|4": {
-    "id": "fb_1857584|4",
+   "fb_1857584|5": {
+    "id": "fb_1857584|5",
     "mid": "fb_1857584",
     "match": "Ceramica Cleopatra - Al Ahly",
     "league": "Egypt Premier League",
-    "minute0": 43,
-    "total0": 2,
+    "minute0": 54,
+    "total0": 3,
     "home0": 2,
-    "away0": 0,
-    "pressure": 59,
-    "band": "50-64",
+    "away0": 1,
+    "pressure": 74,
+    "band": "65-79",
     "has_delta": true,
-    "is_signal": false,
+    "is_signal": true,
     "feat": {
-     "minute": 43,
+     "minute": 54,
      "xg": null,
-     "sot": 7,
-     "shots": 12,
+     "sot": 11,
+     "shots": 17,
      "sot1": 5,
-     "sot2": 2,
+     "sot2": 6,
      "shots1": 7,
-     "shots2": 5,
+     "shots2": 10,
      "c1": 1,
-     "c2": 1,
-     "corners": 2,
-     "yc": 0,
+     "c2": 2,
+     "corners": 3,
+     "yc": 1,
      "rc": 0
     },
     "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-24T18:45:34.885354+00:00",
-    "last_seen": "2026-12-24T19:10:33.869722+00:00"
+    "pressure_side": "A",
+    "created": "2026-12-24T19:15:36.031139+00:00",
+    "last_seen": "2026-12-24T19:15:36.031157+00:00"
+   },
+   "fb_1857586|5": {
+    "id": "fb_1857586|5",
+    "mid": "fb_1857586",
+    "match": "Petrojet - Modern Sport FC",
+    "league": "Egypt Premier League",
+    "minute0": 50,
+    "total0": 1,
+    "home0": 0,
+    "away0": 1,
+    "pressure": 26,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 50,
+     "xg": null,
+     "sot": 2,
+     "shots": 8,
+     "sot1": 0,
+     "sot2": 2,
+     "shots1": 4,
+     "shots2": 4,
+     "c1": 1,
+     "c2": 1,
+     "corners": 2,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-24T19:15:36.274350+00:00",
+    "last_seen": "2026-12-24T19:15:36.274368+00:00"
    }
   },
   "last_feat": {
@@ -1388,33 +1421,33 @@
     "rc": 0
    },
    "fb_1857586": {
-    "minute": 40,
+    "minute": 50,
     "xg": null,
-    "sot": 1,
-    "shots": 6,
+    "sot": 2,
+    "shots": 8,
     "sot1": 0,
-    "sot2": 1,
-    "shots1": 3,
-    "shots2": 3,
-    "c1": 0,
+    "sot2": 2,
+    "shots1": 4,
+    "shots2": 4,
+    "c1": 1,
     "c2": 1,
-    "corners": 1,
+    "corners": 2,
     "yc": 1,
     "rc": 0
    },
    "fb_1857584": {
-    "minute": 43,
+    "minute": 54,
     "xg": null,
-    "sot": 7,
-    "shots": 12,
+    "sot": 11,
+    "shots": 17,
     "sot1": 5,
-    "sot2": 2,
+    "sot2": 6,
     "shots1": 7,
-    "shots2": 5,
+    "shots2": 10,
     "c1": 1,
-    "c2": 1,
-    "corners": 2,
-    "yc": 0,
+    "c2": 2,
+    "corners": 3,
+    "yc": 1,
     "rc": 0
    }
   },
@@ -1549,8 +1582,8 @@
    "fb_1901370": 6,
    "fb_1857583": 6,
    "fb_1901380": 6,
-   "fb_1857586": 4,
-   "fb_1857584": 4
+   "fb_1857586": 5,
+   "fb_1857584": 5
   },
   "meta": {
    "fb_1821085": {
@@ -1692,6 +1725,10 @@
     "count": 1,
     "last_min": 60,
     "last_seen": "2026-12-20T21:05:29.339696+00:00"
+   },
+   "fb_1857584": {
+    "count": 1,
+    "last_min": 54
    }
   },
   "stats": {
@@ -1705,8 +1742,8 @@
      "g": 162
     },
     "50-64": {
-     "n": 125,
-     "g": 55
+     "n": 126,
+     "g": 56
     },
     "0-29": {
      "n": 368,
@@ -1731,8 +1768,8 @@
      "g": 53
     },
     "4": {
-     "n": 151,
-     "g": 78
+     "n": 152,
+     "g": 79
     },
     "5": {
      "n": 148,
@@ -1788,10 +1825,10 @@
    "fb_1918634": 1798124461.0197983,
    "fb_1857583": 1798133444.5919514,
    "fb_1901380": 1798133444.5919514,
-   "fb_1857584": 1798139433.869767,
-   "fb_1857586": 1798139433.869767
+   "fb_1857584": 1798139736.2744207,
+   "fb_1857586": 1798139736.2744207
   },
-  "last_scan_utc": "2026-12-24T19:10:33.868121+00:00",
+  "last_scan_utc": "2026-12-24T19:15:35.818389+00:00",
   "last_scan_matches": 2
  }
 }
