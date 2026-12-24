@@ -35,4 +35,10 @@ jobs:
             nba.json
             report.txt
             signal_history_v2.csv
+      - name: Telegram günlük V7 özeti
+        if: github.event_name == 'schedule' && github.run_attempt == '1'
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 v7/daily.py --send
       - run: test -s nba.json
