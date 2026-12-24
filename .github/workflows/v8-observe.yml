@@ -19,6 +19,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s v8
+      - run: python3 -m unittest discover -s v10
       - run: python3 -m unittest discover -s v9
       - run: python3 v8/observe.py | tee -a "$GITHUB_STEP_SUMMARY"
         shell: bash
@@ -39,25 +40,7 @@ jobs:
           api="repos/$GITHUB_REPOSITORY/actions"
           id=$(gh api "$api/artifacts?name=v9-ledger&per_page=100" --jq '[.artifacts[] | select(.expired==false and .workflow_run.head_branch=="main" and .workflow_run.head_repository_id==.workflow_run.repository_id)] | sort_by(.id) | last | .workflow_run.id // empty')
           echo "id=$id" >> "$GITHUB_OUTPUT"
-          for wf in bot.yml v7-daily.yml v8-observe.yml; do
-            times=$(gh api "$api/workflows/$wf/runs?event=schedule&branch=main&per_page=3" --jq '.workflow_runs[] | [.name,.created_at,.status,.conclusion] | @tsv') || { echo "::warning::Takvim sorgusu başarısız $wf"; continue; }
-            echo "$times" | tee -a "$GITHUB_STEP_SUMMARY"
-            if [[ -z "$times" ]]; then
-              echo "::warning::$wf zamanlanmış çalışma geçmişi henüz yok"
-              continue
-            fi
-            case "$wf" in
-              bot.yml) limit=900 ;;
-              v7-daily.yml) limit=90000 ;;
-              *) limit=2700 ;;
-            esac
-            latest=$(head -1 <<< "$times" | cut -f2)
-            age=$(( $(date +%s) - $(date -d "$latest" +%s) ))
-            if (( age > limit )); then
-              echo "::warning::$wf son zamanlanmış başlangıç $((age/60)) dakika önce"
-            fi
-          done
-      - uses: actions/download-artifact@v5
+      - uses: actions/download-artifact@v6
         if: always() && steps.history.outputs.id != ''
         id: restore
         with:
@@ -75,3 +58,9 @@ jobs:
           name: v9-ledger
           path: ledger.json
           retention-days: 14
+      - name: V10 sistem sağlığı
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: python3 v10/health.py | tee -a "$GITHUB_STEP_SUMMARY"
