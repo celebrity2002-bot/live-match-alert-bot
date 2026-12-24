@@ -3,7 +3,41 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {},
+  "pending": {
+   "fb_1857583|1": {
+    "id": "fb_1857583|1",
+    "mid": "fb_1857583",
+    "match": "Al-Ittihad Alexandria - ZED FC",
+    "league": "Egypt Premier League",
+    "minute0": 14,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 0,
+    "band": "0-29",
+    "has_delta": false,
+    "is_signal": false,
+    "feat": {
+     "minute": 14,
+     "xg": null,
+     "sot": 0,
+     "shots": 0,
+     "sot1": 0,
+     "sot2": 0,
+     "shots1": 0,
+     "shots2": 0,
+     "c1": 0,
+     "c2": 0,
+     "corners": 0,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-24T15:15:35.823991+00:00",
+    "last_seen": "2026-12-24T15:15:35.824004+00:00"
+   }
+  },
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1289,6 +1323,21 @@
     "corners": 5,
     "yc": 0,
     "rc": 0
+   },
+   "fb_1857583": {
+    "minute": 14,
+    "xg": null,
+    "sot": 0,
+    "shots": 0,
+    "sot1": 0,
+    "sot2": 0,
+    "shots1": 0,
+    "shots2": 0,
+    "c1": 0,
+    "c2": 0,
+    "corners": 0,
+    "yc": 0,
+    "rc": 0
    }
   },
   "last_bucket": {
@@ -1419,7 +1468,8 @@
    "fb_1924286": 2,
    "fb_1811222": 6,
    "fb_1816510": 6,
-   "fb_1901370": 6
+   "fb_1901370": 6,
+   "fb_1857583": 1
   },
   "meta": {
    "fb_1821085": {
@@ -1655,9 +1705,9 @@
    "fb_1918643": 1798118728.4781575,
    "fb_1901370": 1798123233.9968007,
    "fb_1918634": 1798124461.0197983,
-   "fb_1857583": 1798125034.7198963
+   "fb_1857583": 1798125335.8240259
   },
-  "last_scan_utc": "2026-12-24T15:10:34.719725+00:00",
+  "last_scan_utc": "2026-12-24T15:15:35.594458+00:00",
   "last_scan_matches": 1
  }
 }
