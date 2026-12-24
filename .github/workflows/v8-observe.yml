@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['v8/**', 'v11/**', 'v10/**', 'v9/**', '.github/workflows/v8-observe.yml']
+    paths: ['v8/**', 'v11/**/*.py', 'v10/**', 'v9/**', '.github/workflows/v8-observe.yml']
 concurrency: v8-v9-observe
 permissions:
   actions: read
@@ -33,7 +33,7 @@ jobs:
         with:
           name: v8-${{ github.run_id }}-${{ github.run_attempt }}
           path: snapshot.json
-          retention-days: 5
+          retention-days: 14
           if-no-files-found: error
       - name: Önceki kayıt ve zamanlama kontrolü
         if: always() && hashFiles('snapshot.json') != ''
@@ -64,7 +64,7 @@ jobs:
           path: |
             ledger.json
             panel.md
-          retention-days: 4
+          retention-days: 14
       - name: V10 sistem sağlığı
         if: always()
         env:
