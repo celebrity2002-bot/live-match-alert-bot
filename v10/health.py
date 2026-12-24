@@ -24,7 +24,7 @@ def main():
     lines=['## V10 • Son 24 saat (UTC) '+end.strftime('%Y-%m-%d %H:%M'),
            'İş | Başlangıç | Tam gün planı | Başarısız/iptal | Devam eden | En uzun boşluk (dk)',
            '---|---:|---:|---:|---:|---:']
-    for name,plan,limit in [('bot.yml',289,15),('v7-daily.yml',1,1500),('v8-observe.yml',48,45)]:
+    for name,plan,limit in [('bot.yml',289,15),('v7-daily.yml',1,1500),('v8-observe.yml',144,20)]:
         url=f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/workflows/{name}/runs?branch=main&event=schedule&created=%3E%3D{since}&per_page=100"
         try:
             raw=subprocess.check_output(['gh','api',url,'--paginate','--slurp'],timeout=15)
