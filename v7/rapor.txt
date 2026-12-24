@@ -1,0 +1,8 @@
+FUTBOL | 15 dakika | 906 gözlem
+Sinyal | V6 15/44 | 15 dk içinde gözlenen 14/43 | belirsiz 1
+Diğer | V6 344/844 | 15 dk içinde gözlenen 321/821 | belirsiz 41
+Test başlangıcı 2026-12-22 | eğitim 807 | test 57 | maç adı 10
+Brier (düşük daha iyi) | sabit 0.2293 | lojistik 0.2305
+Tüm uygun gözlemler üzerinden geriye dönük karşılaştırma. Tarihler sonuç kaydıdır.
+NBA | tamamlanmış, dört çeyreği kayıtlı maç 15
+İkinci yarı tahmini = ilk yarı toplamı | ortalama mutlak hata 15.53 sayı | medyan 14.0
