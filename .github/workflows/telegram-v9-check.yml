@@ -1,0 +1,26 @@
+name: V9 Telegram bağlantı testi
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/telegram-v9-check.yml']
+permissions: {}
+jobs:
+  check:
+    if: github.run_attempt == '1' && github.event.head_commit.message == 'V9 tek test 74219'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Telegram API onayı
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+        shell: python
+        run: |
+          import os, urllib.request, urllib.parse, json
+          try:
+              data = urllib.parse.urlencode(dict(chat_id=os.environ['CHAT'],text='V9 bağlantı testi')).encode()
+              with urllib.request.urlopen('https://api.telegram.org/bot'+os.environ['TOKEN']+'/sendMessage',data,timeout=20) as response:
+                  result=json.load(response)
+              assert result['ok'] and result['result']['message_id']
+              print('Telegram API accepted')
+          except Exception:
+              raise SystemExit('Telegram sonucu doğrulanamadı')
