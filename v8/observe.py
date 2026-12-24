@@ -4,7 +4,10 @@ import json
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from time import monotonic
-from urllib.request import urlopen
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from v10.guard import Reader, validate
+urlopen = Reader()
 
 FEEDS = ('basketball/nba', 'soccer/tur.1', 'soccer/eng.1', 'soccer/esp.1',
          'soccer/ger.1', 'soccer/ita.1', 'soccer/fra.1', 'soccer/ned.1',
@@ -64,7 +67,7 @@ def live_ball():
             continue
         for event in stage['Events']:
             try:
-                out[league]['games'].append(ball_game(event))
+                out[league]['games'].append(validate(ball_game(event)))
             except (KeyError, IndexError, TypeError, ValueError, AttributeError):
                 out[league]['invalid'] += 1
     return out
@@ -107,7 +110,7 @@ def snapshot(feed):
     invalid=0
     for event in data['events']:
         try:
-            games.append(parse(event,feed))
+            games.append(validate(parse(event,feed)))
         except (KeyError,IndexError,TypeError,ValueError,AttributeError):
             invalid+=1
     print(feed,'maç',len(games),'canlı',sum(g['state']=='in' for g in games),
