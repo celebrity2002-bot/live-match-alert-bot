@@ -3,7 +3,41 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {},
+  "pending": {
+   "fb_1901370|4": {
+    "id": "fb_1901370|4",
+    "mid": "fb_1901370",
+    "match": "Al-Nasr SC - Khorfakkan",
+    "league": "United Arab Emirates Pro League",
+    "minute0": 41,
+    "total0": 2,
+    "home0": 1,
+    "away0": 1,
+    "pressure": 48,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 41,
+     "xg": null,
+     "sot": 5,
+     "shots": 6,
+     "sot1": 2,
+     "sot2": 3,
+     "shots1": 2,
+     "shots2": 4,
+     "c1": 2,
+     "c2": 3,
+     "corners": 5,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2026-12-24T13:30:48.541944+00:00",
+    "last_seen": "2026-12-24T13:30:48.541960+00:00"
+   }
+  },
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1276,14 +1310,14 @@
     "rc": 0
    },
    "fb_1901370": {
-    "minute": 31,
+    "minute": 41,
     "xg": null,
-    "sot": 3,
-    "shots": 3,
+    "sot": 5,
+    "shots": 6,
     "sot1": 2,
-    "sot2": 1,
+    "sot2": 3,
     "shots1": 2,
-    "shots2": 1,
+    "shots2": 4,
     "c1": 2,
     "c2": 3,
     "corners": 5,
@@ -1419,7 +1453,7 @@
    "fb_1924286": 2,
    "fb_1811222": 6,
    "fb_1816510": 6,
-   "fb_1901370": 3
+   "fb_1901370": 4
   },
   "meta": {
    "fb_1821085": {
@@ -1651,12 +1685,12 @@
    "nodata": 0
   },
   "seen_ts": {
-   "fb_1918632": 1798118728.4781575,
+   "fb_1918632": 1798119048.54197,
    "fb_1918643": 1798118728.4781575,
-   "fb_1901370": 1798118728.4781575,
-   "fb_1918634": 1798118728.4781575
+   "fb_1901370": 1798119048.54197,
+   "fb_1918634": 1798119048.54197
   },
-  "last_scan_utc": "2026-12-24T13:25:28.329151+00:00",
-  "last_scan_matches": 4
+  "last_scan_utc": "2026-12-24T13:30:47.988799+00:00",
+  "last_scan_matches": 3
  }
 }
