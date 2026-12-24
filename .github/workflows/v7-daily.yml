@@ -8,6 +8,7 @@ on:
     paths: ['.github/workflows/v7-daily.yml', 'v7/daily.py']
 permissions:
   contents: read
+  actions: read
 jobs:
   daily:
     runs-on: ubuntu-latest
@@ -42,3 +43,15 @@ jobs:
           CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python3 v7/daily.py --send
       - run: test -s nba.json
+      - name: V10 sistem sağlığı
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: python3 v10/health.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v6
+        if: always() && hashFiles('health.md') != ''
+        with:
+          name: v10-health
+          path: health.md
+          retention-days: 7
