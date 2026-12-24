@@ -1,0 +1,38 @@
+name: V7 günlük araştırma
+on:
+  schedule:
+    - cron: '17 8 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/v7-daily.yml', 'v7/daily.py']
+permissions:
+  contents: read
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: 034f26bae7dc27431a44ce5cf56d56bc78507480
+          path: baseline
+          persist-credentials: false
+          sparse-checkout: v7
+      - run: |
+          cp baseline/v7/research.py v7/research.py
+          python3 -m unittest discover -s baseline/v7
+          python3 v7/daily.py | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - uses: actions/upload-artifact@v6
+        with:
+          name: daily-v7
+          retention-days: 30
+          path: |
+            nba.json
+            report.txt
+            signal_history_v2.csv
+      - run: test -s nba.json
