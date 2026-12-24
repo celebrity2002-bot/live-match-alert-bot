@@ -6,12 +6,68 @@ from pathlib import Path
 from time import monotonic
 from urllib.request import urlopen
 
-FEEDS = ('basketball/nba', 'soccer/tur.1', 'soccer/eng.1', 'soccer/esp.1')
+FEEDS = ('basketball/nba', 'soccer/tur.1', 'soccer/eng.1', 'soccer/esp.1',
+         'soccer/ger.1', 'soccer/ita.1', 'soccer/fra.1', 'soccer/ned.1',
+         'soccer/por.1', 'soccer/uefa.champions', 'soccer/uefa.europa',
+         'soccer/uefa.europa.conf')
 BASE = 'https://site.api.espn.com/apis/site/v2/sports/'
 
 
 def now():
     return datetime.now(timezone.utc)
+
+
+BALL = ('EuroLeague', 'EuroCup', 'BSL', 'Liga ACB')
+LIVE = 'https://prod-public-api.livescore.com/v1/api/app/live/basketball/1?MD=1'
+
+
+def ball_league(stage):
+    country = stage.get('Cnm')
+    if country in ('EuroLeague', 'EuroCup'):
+        return country
+    if country in ('Turkiye', 'Turkey', 'Türkiye') and stage.get('Scd') == 'bsl':
+        return 'BSL'
+    if country == 'Spain' and stage.get('Scd') == 'liga-acb':
+        return 'Liga ACB'
+
+
+def ball_game(event):
+    phase = event.get('Eps', '')
+    game = dict(id=str(event['Eid']), start_raw=event.get('Esd'), state='in',
+                period=phase, clock=event.get('EprTime'))
+    if phase in ('FT', 'AOT', 'Ended'):
+        game['state'] = 'post'
+    for i, side in enumerate(('home','away'),1):
+        key = f'Tr{i}'
+        score = event.get(key)
+        periods = [(q,int(event[f'{key}Q{q}'])) for q in range(1,5)
+                   if str(event.get(f'{key}Q{q}')).isdigit()]
+        game[side] = dict(name=event[f'T{i}'][0]['Nm'],
+                          score=int(score) if str(score).isdigit() else None,
+                          periods=periods, stats={})
+    game['missing_score'] = any(game[s]['score'] is None for s in ('home','away'))
+    game['missing_stats'] = True
+    return game
+
+
+def live_ball():
+    start = monotonic()
+    with urlopen(LIVE, timeout=10) as response:
+        data = json.load(response)
+    stamp = now().isoformat()
+    elapsed = round((monotonic()-start)*1000)
+    out = {name:dict(received_utc=stamp, request_ms=elapsed, games=[], invalid=0)
+           for name in BALL}
+    for stage in data['Stages']:
+        league = ball_league(stage)
+        if not league:
+            continue
+        for event in stage['Events']:
+            try:
+                out[league]['games'].append(ball_game(event))
+            except (KeyError, IndexError, TypeError, ValueError, AttributeError):
+                out[league]['invalid'] += 1
+    return out
 
 
 def parse(event, feed):
@@ -42,7 +98,7 @@ def parse(event, feed):
 
 def snapshot(feed):
     start = monotonic()
-    with urlopen(BASE+feed+'/scoreboard', timeout=12) as response:
+    with urlopen(BASE+feed+'/scoreboard', timeout=8) as response:
         data=json.load(response)
     received=now()
     if not isinstance(data['events'], list):
@@ -88,6 +144,16 @@ def main():
             failed.append(feed)
             report['feeds'][feed]={'error':type(exc).__name__}
             print(feed,'erişim veya biçim hatası',type(exc).__name__)
+    try:
+        for league, data in live_ball().items():
+            key = 'livescore/' + league
+            report['feeds'][key] = data
+            print(key, 'maç', len(data['games']), 'bozuk', data['invalid'])
+            if data['invalid']:
+                failed.append(key)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+        report['feeds']['livescore'] = {'error':type(exc).__name__}
+        failed.append('livescore')
     with open('signal_history_v2.csv',encoding='utf-8-sig',newline='') as f:
         rows=list(csv.DictReader(f))
     end=now()
