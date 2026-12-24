@@ -12,12 +12,16 @@ permissions:
   contents: read
 jobs:
   observe:
+    outputs:
+      due: ${{ steps.fresh.outputs.due }}
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+      - id: fresh
+        run: python3 v10/fresh.py
       - run: python3 -m unittest discover -s v8
       - run: python3 -m unittest discover -s v10
       - run: python3 -m unittest discover -s v9
@@ -64,3 +68,54 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: python3 v10/health.py | tee -a "$GITHUB_STEP_SUMMARY"
+  backup:
+    needs: observe
+    if: always() && !cancelled() && github.ref == 'refs/heads/main' && needs.observe.outputs.due == 'true' && (vars.BOT_MODE == '' || vars.BOT_MODE == 'shadow')
+    permissions:
+      contents: write
+    concurrency:
+      group: sinyal-botu
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - id: recheck
+        run: python3 v10/fresh.py
+      - uses: actions/setup-python@v6
+        if: steps.recheck.outputs.due == 'true'
+        with:
+          python-version: '3.11'
+      - name: Yedek sessiz tarama
+        if: steps.recheck.outputs.due == 'true'
+        env:
+          BOT_MODE: shadow
+          WINDOW_MIN: ${{ vars.WINDOW_MIN || '15' }}
+          OBS_TOLERANCE_MIN: ${{ vars.OBS_TOLERANCE_MIN || '3' }}
+          SAMPLE_MIN: ${{ vars.SAMPLE_MIN || '10' }}
+          SAMPLE_MAX: ${{ vars.SAMPLE_MAX || '70' }}
+          SIGNAL_MIN_SCORE: ${{ vars.SIGNAL_MIN_SCORE || '65' }}
+          MAX_GOAL_DIFF: ${{ vars.MAX_GOAL_DIFF || '2' }}
+          SIGNAL_GAP_MIN: ${{ vars.SIGNAL_GAP_MIN || '20' }}
+          MAX_SIGNALS_PER_MATCH: ${{ vars.MAX_SIGNALS_PER_MATCH || '3' }}
+          MAX_SIGNALS_PER_RUN: ${{ vars.MAX_SIGNALS_PER_RUN || '3' }}
+          MAX_STATS_PER_RUN: ${{ vars.MAX_STATS_PER_RUN || '30' }}
+          MISSING_MIN: ${{ vars.MISSING_MIN || '25' }}
+          SEND_RESULTS: 'off'
+          ALLOWED_FOOTBALL_KEYWORDS: ${{ vars.ALLOWED_FOOTBALL_KEYWORDS || '' }}
+          BLOCKED_FOOTBALL_KEYWORDS: ${{ vars.BLOCKED_FOOTBALL_KEYWORDS || '' }}
+        shell: bash
+        run: |
+          python -m pip install -q requests
+          python sinyal_botu.py run
+          git config user.name "sinyal-botu"
+          git config user.email "bot@users.noreply.github.com"
+          git add state.json signal_history_v2.csv
+          if ! git diff --cached --quiet; then
+            git commit -m "V6 sessiz yedek tarama"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          python3 v10/fresh.py
