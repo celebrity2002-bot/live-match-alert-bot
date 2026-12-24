@@ -1,0 +1,29 @@
+name: V7 araştırma
+on:
+  workflow_dispatch:
+  push:
+    branches: [research-v7]
+    paths:
+      - 'v7/**'
+      - '.github/workflows/research-v7.yml'
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r v7/requirements.txt
+      - run: python -m unittest discover -s v7
+      - run: python v7/research.py --football signal_history_v2.csv | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - run: python v7/research.py --download nba.json | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nba-snapshot
+          path: nba.json
