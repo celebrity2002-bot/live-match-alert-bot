@@ -1,0 +1,55 @@
+name: Spor botu otomatik kontrol
+on:
+  workflow_run:
+    workflows: ['Canli Mac Takip Botu']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sports-health.yml']
+permissions:
+  actions: write
+  contents: read
+concurrency: sports-health
+jobs:
+  guard:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule')
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: V7 ve V8 kontrolü
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import os, json, subprocess
+          from datetime import datetime, timezone, timedelta
+          now = datetime.now(timezone.utc)
+          api = 'repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/workflows/'
+          def stamp(r):
+              return datetime.fromisoformat(r['created_at'].replace('Z','+00:00'))
+          def check(name, cutoff, cooldown):
+              url = api+name
+              payload = subprocess.check_output(['gh','api',url+'/runs?branch=main&per_page=50'])
+              rows = json.loads(payload)['workflow_runs']
+              if any(r['status'] != 'completed' for r in rows):
+                  return 'kuyrukta veya çalışıyor'
+              if any(r['conclusion']=='success' and stamp(r)>=cutoff for r in rows):
+                  return 'başarılı kayıt var'
+              if any(r['event']=='workflow_dispatch' and stamp(r)>=cooldown for r in rows):
+                  return 'tekrar sınırı'
+              subprocess.run(['gh','api','-X','POST',url+'/dispatches','-f','ref=main'],check=True)
+              return 'yedek çalışma istendi'
+          due=now.replace(hour=8,minute=17,second=0,microsecond=0)
+          failed=[]
+          for name,cutoff,limit in [('v8-observe.yml',now-timedelta(minutes=20),now-timedelta(minutes=60)),('v7-daily.yml',due,due)]:
+              if name.startswith('v7') and now<due+timedelta(minutes=60):
+                  continue
+              try:
+                  print('Kontrol',name,check(name,cutoff,limit))
+              except Exception as exc:
+                  print('::warning::',name,type(exc).__name__)
+                  failed.append(name)
+          if failed:
+              raise SystemExit(', '.join(failed))
