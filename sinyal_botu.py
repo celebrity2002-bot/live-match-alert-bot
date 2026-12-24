@@ -125,7 +125,7 @@ def load_state():
             if isinstance(d, dict):
                 state = d
         except Exception as exc:
-            log(f"state.json okunamadı: {exc}")
+            raise SystemExit(f"state.json okunamadı: {exc}")
     v = state.get("v6")
     if not isinstance(v, dict):
         v = new_v6()
@@ -419,8 +419,10 @@ def process(state):
     v = state["v6"]
     data = fetch_live()
     if data is None:
-        log("canlı veri alınamadı")
-        return
+        raise SystemExit("Canlı veri alınamadı")
+    if not isinstance(data, dict) or not isinstance(data.get("Stages"), list):
+        raise SystemExit("Canlı veri biçimi geçersiz")
+    fetched = now_utc().isoformat()
     seen, candidates, stats_calls, new_samples, capped = set(), [], 0, 0, 0
     t0 = time.time()
     for league, ev in iter_events(data):
@@ -477,6 +479,8 @@ def process(state):
     for mid in [k for k, t in v["seen_ts"].items() if t < now_ts - 6 * 3600]:
         for key in ("seen_ts", "last_feat", "last_bucket", "meta"):
             v[key].pop(mid, None)
+    v["last_scan_utc"] = fetched
+    v["last_scan_matches"] = len(seen)
     log(f"örnek={new_samples} sinyal={sent} bekleyen={len(v['pending'])} stat_istek={stats_calls} atlanan_limit={capped}")
 
 
