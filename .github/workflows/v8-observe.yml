@@ -122,3 +122,37 @@ jobs:
             git push origin HEAD:main
           fi
           python3 v10/fresh.py
+
+  heartbeat:
+    needs: [observe, backup]
+    if: always() && github.ref == 'refs/heads/main' && needs.observe.result == 'success' && (needs.backup.result == 'success' || needs.backup.result == 'skipped')
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: V6 ve V8 güncellik kontrolü
+        env:
+          HC: ${{ secrets.HC_SPORTS_URL }}
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import os, json, subprocess, re
+          from datetime import datetime, timezone
+          api = 'repos/'+os.environ['GITHUB_REPOSITORY']+'/contents/state.json?ref=main'
+          raw = subprocess.check_output(['gh','api',api,'-H','Accept: application/vnd.github.raw+json'])
+          last = datetime.fromisoformat(json.loads(raw)['v6']['last_scan_utc'])
+          age = (datetime.now(timezone.utc)-last).total_seconds()
+          print('V6 yaş (sn)',round(age))
+          if not -60 <= age <= 900:
+              raise SystemExit('V6 güncel değil, durum sinyali gönderilmedi')
+          url = os.environ.get('HC','')
+          if not url:
+              print('Healthchecks yapılandırılmadı')
+          elif not re.fullmatch(r'https://hc-ping[.]com/[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}',url):
+              raise SystemExit('Geçersiz Healthchecks adresi')
+          else:
+              r = subprocess.run(['curl','-fs','--max-time','8','--retry','1','-o','/dev/null','-w','%{http_code}',url],capture_output=True)
+              if r.returncode or r.stdout != b'200':
+                  raise SystemExit('Durum sinyali doğrulanamadı')
+              print('Healthchecks kabul etti')
