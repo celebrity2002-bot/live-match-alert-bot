@@ -14,7 +14,7 @@ permissions:
 concurrency: sports-health
 jobs:
   guard:
-    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'schedule')
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.head_repository.full_name == github.repository && contains(fromJSON('["schedule","workflow_dispatch"]'), github.event.workflow_run.event)))
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
@@ -37,7 +37,7 @@ jobs:
                   return 'kuyrukta veya çalışıyor'
               if any(r['conclusion']=='success' and stamp(r)>=cutoff for r in rows):
                   return 'başarılı kayıt var'
-              if any(r['event']=='workflow_dispatch' and stamp(r)>=cooldown for r in rows):
+              if any(r['event']=='workflow_dispatch' and (name.startswith('v7') or r['conclusion']!='success') and stamp(r)>=cooldown for r in rows):
                   return 'tekrar sınırı'
               subprocess.run(['gh','api','-X','POST',url+'/dispatches','-f','ref=main'],check=True)
               return 'yedek çalışma istendi'
