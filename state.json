@@ -3,74 +3,7 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {
-   "fb_1901367|1": {
-    "id": "fb_1901367|1",
-    "mid": "fb_1901367",
-    "match": "Al-Jazira - Al-Dhafra",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 11,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 9,
-    "band": "0-29",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 11,
-     "xg": null,
-     "sot": 0,
-     "shots": 3,
-     "sot1": 0,
-     "sot2": 0,
-     "shots1": 3,
-     "shots2": 0,
-     "c1": 0,
-     "c2": 0,
-     "corners": 0,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-25T13:00:55.972402+00:00",
-    "last_seen": "2026-12-25T13:10:40.653727+00:00"
-   },
-   "fb_1901367|2": {
-    "id": "fb_1901367|2",
-    "mid": "fb_1901367",
-    "match": "Al-Jazira - Al-Dhafra",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 21,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 56,
-    "band": "50-64",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 21,
-     "xg": null,
-     "sot": 1,
-     "shots": 7,
-     "sot1": 0,
-     "sot2": 1,
-     "shots1": 6,
-     "shots2": 1,
-     "c1": 4,
-     "c2": 0,
-     "corners": 4,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-25T13:10:40.904832+00:00",
-    "last_seen": "2026-12-25T13:10:40.904849+00:00"
-   }
-  },
+  "pending": {},
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1641,12 +1574,12 @@
      "g": 163
     },
     "50-64": {
-     "n": 126,
-     "g": 56
+     "n": 127,
+     "g": 57
     },
     "0-29": {
-     "n": 371,
-     "g": 126
+     "n": 372,
+     "g": 127
     },
     "80+": {
      "n": 27,
@@ -1655,12 +1588,12 @@
    },
    "minute": {
     "1": {
-     "n": 147,
-     "g": 54
+     "n": 148,
+     "g": 55
     },
     "2": {
-     "n": 146,
-     "g": 46
+     "n": 147,
+     "g": 47
     },
     "3": {
      "n": 151,
@@ -1718,11 +1651,11 @@
    "nodata": 0
   },
   "seen_ts": {
-   "fb_1918644": 1798204240.9048717,
-   "fb_1918636": 1798204240.9048717,
-   "fb_1901367": 1798204240.9048717
+   "fb_1918644": 1798204535.194957,
+   "fb_1918636": 1798204535.194957,
+   "fb_1901367": 1798204535.194957
   },
-  "last_scan_utc": "2026-12-25T13:10:40.225231+00:00",
+  "last_scan_utc": "2026-12-25T13:15:34.941533+00:00",
   "last_scan_matches": 3
  }
 }
