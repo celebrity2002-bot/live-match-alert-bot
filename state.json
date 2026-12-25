@@ -3,7 +3,41 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {},
+  "pending": {
+   "fb_1901367|5": {
+    "id": "fb_1901367|5",
+    "mid": "fb_1901367",
+    "match": "Al-Jazira - Al-Dhafra",
+    "league": "United Arab Emirates Pro League",
+    "minute0": 53,
+    "total0": 2,
+    "home0": 2,
+    "away0": 0,
+    "pressure": 40,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 53,
+     "xg": null,
+     "sot": 4,
+     "shots": 14,
+     "sot1": 3,
+     "sot2": 1,
+     "shots1": 11,
+     "shots2": 3,
+     "c1": 4,
+     "c2": 0,
+     "corners": 4,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-25T14:00:55.682674+00:00",
+    "last_seen": "2026-12-25T14:00:55.682687+00:00"
+   }
+  },
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1276,14 +1310,14 @@
     "rc": 0
    },
    "fb_1901367": {
-    "minute": 41,
+    "minute": 53,
     "xg": null,
-    "sot": 2,
-    "shots": 10,
-    "sot1": 1,
+    "sot": 4,
+    "shots": 14,
+    "sot1": 3,
     "sot2": 1,
-    "shots1": 8,
-    "shots2": 2,
+    "shots1": 11,
+    "shots2": 3,
     "c1": 4,
     "c2": 0,
     "corners": 4,
@@ -1419,7 +1453,7 @@
    "fb_1924286": 2,
    "fb_1811222": 6,
    "fb_1816510": 6,
-   "fb_1901367": 4
+   "fb_1901367": 5
   },
   "meta": {
    "fb_1821085": {
@@ -1652,11 +1686,11 @@
   },
   "seen_ts": {
    "fb_1918644": 1798206036.7770233,
-   "fb_1918636": 1798206929.5965414,
-   "fb_1901367": 1798206929.5965414,
-   "fb_1918640": 1798206929.5965414
+   "fb_1918636": 1798207255.6827075,
+   "fb_1901367": 1798207255.6827075,
+   "fb_1918640": 1798207255.6827075
   },
-  "last_scan_utc": "2026-12-25T13:55:29.117111+00:00",
+  "last_scan_utc": "2026-12-25T14:00:55.029514+00:00",
   "last_scan_matches": 3
  }
 }
