@@ -492,7 +492,7 @@ def summary(state):
     st = v["stats"]
     tot_n = sum(e["n"] for e in st["band"].values())
     tot_g = sum(e["g"] for e in st["band"].values())
-    lines = [f"📊 BASKI ÖZETİ (v{VERSION} | pencere {WINDOW} dk)", ""]
+    lines = [f"📊 BİRİKİMLİ BASKI ÖZETİ (v{VERSION} | pencere {WINDOW} dk)", ""]
     if tot_n == 0:
         lines.append("Henüz sonuçlanmış örnek yok.")
         send_telegram("\n".join(lines))
@@ -514,7 +514,7 @@ def summary(state):
         exp_n = sum(e["n"] * (st["minute"][k]["g"] / st["minute"][k]["n"]) for k, e in st["signal_min"].items() if k in st["minute"] and st["minute"][k]["n"])
         exp = 100 * exp_n / sg["n"]
         lines.append(f"🎯 Sinyaller: {sg['g']}✅/{sg['n'] - sg['g']}❌ (%{r:.0f} ±{ci:.0f})")
-        lines.append(f"Aynı dakikalarda sıradan örnek oranı: %{exp:.0f}")
+        lines.append(f"Aynı dakika gruplarında tüm gözlemler (sinyaller dahil): %{exp:.0f}")
         diff = r - exp
         lines.append(f"Fark: {diff:+.0f} puan")
         if sg["n"] < 100:
@@ -522,9 +522,9 @@ def summary(state):
         elif abs(diff) <= ci:
             lines.append("➡️ Fark hata payı içinde: üstünlük kanıtlanmadı.")
         elif diff > 0:
-            lines.append("➡️ Sinyal sıradan anlardan anlamlı yüksek. Sıradaki test: oran bu farkı zaten fiyatlıyor mu?")
+            lines.append("➡️ Gözlenen fark pozitif. Bağımsız doğrulama gerekli.")
         else:
-            lines.append("➡️ Sinyal sıradan anlardan DÜŞÜK: skor formülü işe yaramıyor.")
+            lines.append("➡️ Gözlenen fark negatif. Bağımsız doğrulama gerekli.")
     else:
         lines.append("Henüz sonuçlanmış sinyal yok.")
     lines.append(f"\nİptal {st['void']} | Doğrulanamadı {st['unknown']} | Veri yok (hariç) {st['nodata']} | Bekleyen {len(v['pending'])}")
