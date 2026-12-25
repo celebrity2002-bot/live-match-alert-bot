@@ -130,6 +130,30 @@ def recover(book,now):
             print('::warning::V11 sonuç doğrulama kaynağı okunamadı',source,date)
 
 
+def compare(book,snap,now):
+    lines=['### Futbol • Sonuç kayıt zamanına göre (UTC)',
+           'Dönem | V6 gol / bilinen sinyal | V6 belirsiz | V11 gol / sonuç | V11 ortalama olasılık | V11 Brier | Referans Brier',
+           '---|---:|---:|---:|---:|---:|---:']
+    for days in (1,7):
+        start=now-timedelta(days=days)
+        a=snap[str(days)]
+        rows=[v for v in book.values() if v['sport']=='Futbol' and 'result' in v and v.get('settled')
+              and start<=datetime.fromisoformat(v['settled'])<now]
+        def rate(w,n):
+            return f'{w}/{n} ({w/n:.1%})' if n else '—'
+        values=[f'{days} gün',rate(a['wins'],a['known']),str(a['unknown']),
+                rate(sum(v['result'] for v in rows),len(rows))]
+        if rows:
+            values.append(f"{mean(v['model'] for v in rows):.1%}")
+            for k in ('model','base'):
+                values.append(f"{mean((v[k]-v['result'])**2 for v in rows):.4f}")
+        else:
+            values.extend(['—']*3)
+        lines.append(' | '.join(values))
+    lines+=['','V6 seçilmiş sinyalleri, V11 ayrı maç gözlemlerini ölçer. V11 gol oranı isabet değildir. Brier düşükse olasılık hatası daha küçüktür. Çizgi, sonuç bulunmadığını gösterir. Bu turda tamamlananlar sonraki döneme girer.','']
+    return lines
+
+
 def dashboard(book,snap,now):
     lines=['## V11 • Gözlem ve tahmin denetimi',snap['created'],'',
            'Kaynak | Maç | Canlı | Eksik skor | Eksik istatistik | Hatalı | İstek ms',
@@ -142,8 +166,9 @@ def dashboard(book,snap,now):
         cells=[len(games),sum(g['state']=='in' for g in games),sum(bool(g.get('missing_score')) for g in games),
                sum(bool(g.get('missing_stats')) for g in games),d['invalid'],d['request_ms']]
         lines.append(feed+' | '+' | '.join(map(str,cells)))
+    lines+=['']+compare(book,snap,now)
     for days in (1,7):
-        lines+=['',f'### Son {days} gün','Branş | Tahmin | Sonuç | 6 saati aşan açık kayıt | Model | Referans',
+        lines+=['',f'### V11 • Tahmin zamanına göre son {days} gün','Branş | Tahmin | Sonuç | 6 saati aşan açık kayıt | Model | Referans',
                 '---|---:|---:|---:|---:|---:']
         for sport in SPORTS:
             rows=[v for v in book.values() if v['sport']==sport and now-datetime.fromisoformat(v['at'])<timedelta(days=days)]
