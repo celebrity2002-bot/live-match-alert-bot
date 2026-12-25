@@ -3,7 +3,41 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {},
+  "pending": {
+   "fb_1901373|1": {
+    "id": "fb_1901373|1",
+    "mid": "fb_1901373",
+    "match": "Shabab Al-Ahli Dubai FC - Al-Wahda",
+    "league": "United Arab Emirates Pro League",
+    "minute0": 14,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 10,
+    "band": "0-29",
+    "has_delta": false,
+    "is_signal": false,
+    "feat": {
+     "minute": 14,
+     "xg": null,
+     "sot": 0,
+     "shots": 0,
+     "sot1": 0,
+     "sot2": 0,
+     "shots1": 0,
+     "shots2": 0,
+     "c1": 1,
+     "c2": 1,
+     "corners": 2,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-25T15:50:40.290632+00:00",
+    "last_seen": "2026-12-25T15:50:40.290648+00:00"
+   }
+  },
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1289,6 +1323,21 @@
     "corners": 5,
     "yc": 2,
     "rc": 0
+   },
+   "fb_1901373": {
+    "minute": 14,
+    "xg": null,
+    "sot": 0,
+    "shots": 0,
+    "sot1": 0,
+    "sot2": 0,
+    "shots1": 0,
+    "shots2": 0,
+    "c1": 1,
+    "c2": 1,
+    "corners": 2,
+    "yc": 0,
+    "rc": 0
    }
   },
   "last_bucket": {
@@ -1419,7 +1468,8 @@
    "fb_1924286": 2,
    "fb_1811222": 6,
    "fb_1816510": 6,
-   "fb_1901367": 6
+   "fb_1901367": 6,
+   "fb_1901373": 1
   },
   "meta": {
    "fb_1821085": {
@@ -1655,9 +1705,9 @@
    "fb_1918636": 1798209330.8850367,
    "fb_1901367": 1798209644.102291,
    "fb_1918640": 1798212326.686605,
-   "fb_1901373": 1798213533.131603
+   "fb_1901373": 1798213840.2906606
   },
-  "last_scan_utc": "2026-12-25T15:45:33.131412+00:00",
+  "last_scan_utc": "2026-12-25T15:50:40.124729+00:00",
   "last_scan_matches": 1
  }
 }
