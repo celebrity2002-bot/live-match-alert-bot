@@ -1,5 +1,7 @@
 name: Spor botu otomatik kontrol
 on:
+  schedule:
+    - cron: '9,39 * * * *'
   workflow_run:
     workflows: ['Canli Mac Takip Botu']
     types: [completed]
