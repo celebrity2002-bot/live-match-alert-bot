@@ -8,6 +8,7 @@ from math import exp
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from v9.track import minute, half
 from v8 import observe
+from v11 import trials
 
 LEAGUES=('NBA',)+observe.BALL
 SPORTS=('Futbol',)+LEAGUES
@@ -75,9 +76,11 @@ def update(book,snap):
             stamp=data['received_utc']
             old=book.get(key)
             if old:
+                trials.capture(g, old, stamp)
                 if 'result' not in old and stamp>old['at']:
                     outcome=result(g,old)
                     if outcome is not None:
+                        trials.validate_half(g, old)
                         old.update(result=outcome,settled=stamp)
                 continue
             row=new_row(g,sport)
@@ -91,6 +94,7 @@ def update(book,snap):
                 prediction=max(.01,min(.99,prediction))
             row.update(at=stamp,sport=sport,raw=raw,model=round(prediction,6),
                        trained=len(train),version=11,teams=[g[s].get('name') for s in SIDES])
+            trials.capture(g, row, stamp)
             book[key]=row
 
 
@@ -125,6 +129,7 @@ def recover(book,now):
                     continue
                 y=result(observe.validate(g),book[key])
                 if y is not None:
+                    trials.validate_half(g, book[key])
                     book[key].update(result=y,settled=observe.now().isoformat(),recovered=True)
         except (ValueError,OSError,AttributeError,IndexError,KeyError,TypeError):
             print('::warning::V11 sonuç doğrulama kaynağı okunamadı',source,date)
@@ -211,8 +216,13 @@ def run():
     recover(book,now)
     Path('ledger.json').write_text(json.dumps(dict(last=snap['created'],book=book),ensure_ascii=False))
     report=dashboard(book,snap,now)
+    try:
+        report += '\n\n' + trials.panel(book)
+    except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
+        print('::warning::Deney raporu hazırlanamadı', type(exc).__name__)
     Path('panel.md').write_text(report,encoding='utf8')
     print(report)
 
 if __name__=='__main__':
     run()
+
