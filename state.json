@@ -4,105 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1798219|5": {
-    "id": "fb_1798219|5",
-    "mid": "fb_1798219",
-    "match": "Raal La Louviere - SK Beveren",
-    "league": "Belgium Belgian Pro League",
-    "minute0": 54,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 26,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 54,
-     "xg": null,
-     "sot": 3,
-     "shots": 8,
-     "sot1": 1,
-     "sot2": 2,
-     "shots1": 4,
-     "shots2": 4,
-     "c1": 2,
-     "c2": 4,
-     "corners": 6,
-     "yc": 1,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-26T20:55:30.503830+00:00",
-    "last_seen": "2026-12-26T21:05:28.858303+00:00"
-   },
-   "fb_1798222|5": {
-    "id": "fb_1798222|5",
-    "mid": "fb_1798222",
-    "match": "Standard Liege - Union St.Gilloise",
-    "league": "Belgium Belgian Pro League",
-    "minute0": 53,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 42,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 53,
-     "xg": null,
-     "sot": 3,
-     "shots": 10,
-     "sot1": 0,
-     "sot2": 3,
-     "shots1": 1,
-     "shots2": 9,
-     "c1": 1,
-     "c2": 6,
-     "corners": 7,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "A",
-    "created": "2026-12-26T20:55:30.732491+00:00",
-    "last_seen": "2026-12-26T21:05:29.095917+00:00"
-   },
-   "fb_1798219|6": {
-    "id": "fb_1798219|6",
-    "mid": "fb_1798219",
-    "match": "Raal La Louviere - SK Beveren",
-    "league": "Belgium Belgian Pro League",
-    "minute0": 64,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 29,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 64,
-     "xg": null,
-     "sot": 3,
-     "shots": 9,
-     "sot1": 1,
-     "sot2": 2,
-     "shots1": 5,
-     "shots2": 4,
-     "c1": 4,
-     "c2": 4,
-     "corners": 8,
-     "yc": 1,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-26T21:05:29.095856+00:00",
-    "last_seen": "2026-12-26T21:05:29.095872+00:00"
-   },
    "fb_1798222|6": {
     "id": "fb_1798222|6",
     "mid": "fb_1798222",
@@ -134,7 +35,40 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-26T21:05:29.297068+00:00",
-    "last_seen": "2026-12-26T21:05:29.297086+00:00"
+    "last_seen": "2026-12-26T21:10:38.063003+00:00"
+   },
+   "fb_1793717|5": {
+    "id": "fb_1793717|5",
+    "mid": "fb_1793717",
+    "match": "Newcastle United - Manchester City",
+    "league": "England Premier League",
+    "minute0": 51,
+    "total0": 3,
+    "home0": 1,
+    "away0": 2,
+    "pressure": 72,
+    "band": "65-79",
+    "has_delta": true,
+    "is_signal": true,
+    "feat": {
+     "minute": 51,
+     "xg": 1.2,
+     "sot": 7,
+     "shots": 9,
+     "sot1": 3,
+     "sot2": 4,
+     "shots1": 5,
+     "shots2": 4,
+     "c1": 3,
+     "c2": 2,
+     "corners": 5,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-26T21:10:38.056446+00:00",
+    "last_seen": "2026-12-26T21:10:38.056461+00:00"
    }
   },
   "last_feat": {
@@ -1544,17 +1478,17 @@
     "rc": 0
    },
    "fb_1793717": {
-    "minute": 41,
-    "xg": 1.1,
-    "sot": 4,
-    "shots": 6,
-    "sot1": 1,
-    "sot2": 3,
-    "shots1": 3,
-    "shots2": 3,
-    "c1": 1,
-    "c2": 1,
-    "corners": 2,
+    "minute": 51,
+    "xg": 1.2,
+    "sot": 7,
+    "shots": 9,
+    "sot1": 3,
+    "sot2": 4,
+    "shots1": 5,
+    "shots2": 4,
+    "c1": 3,
+    "c2": 2,
+    "corners": 5,
     "yc": 0,
     "rc": 0
    }
@@ -1696,7 +1630,7 @@
    "fb_1793714": 6,
    "fb_1798219": 6,
    "fb_1798222": 6,
-   "fb_1793717": 4
+   "fb_1793717": 5
   },
   "meta": {
    "fb_1821085": {
@@ -1856,8 +1790,8 @@
     "last_min": 53
    },
    "fb_1793717": {
-    "count": 1,
-    "last_min": 20
+    "count": 2,
+    "last_min": 51
    }
   },
   "stats": {
@@ -1867,7 +1801,7 @@
      "g": 21
     },
     "30-49": {
-     "n": 380,
+     "n": 381,
      "g": 169
     },
     "50-64": {
@@ -1875,8 +1809,8 @@
      "g": 62
     },
     "0-29": {
-     "n": 396,
-     "g": 133
+     "n": 398,
+     "g": 135
     },
     "80+": {
      "n": 34,
@@ -1901,12 +1835,12 @@
      "g": 85
     },
     "5": {
-     "n": 161,
-     "g": 72
+     "n": 163,
+     "g": 73
     },
     "6": {
-     "n": 157,
-     "g": 64
+     "n": 158,
+     "g": 65
     },
     "7": {
      "n": 28,
@@ -1964,11 +1898,11 @@
    "fb_1854222": 1798311656.8584783,
    "fb_1798221": 1798311930.613671,
    "fb_1793714": 1798312832.407732,
-   "fb_1798219": 1798319129.2971263,
-   "fb_1798222": 1798319129.2971263,
-   "fb_1793717": 1798319129.2971263
+   "fb_1798219": 1798319438.0630376,
+   "fb_1798222": 1798319438.0630376,
+   "fb_1793717": 1798319438.0630376
   },
-  "last_scan_utc": "2026-12-26T21:05:28.858074+00:00",
+  "last_scan_utc": "2026-12-26T21:10:37.842264+00:00",
   "last_scan_matches": 3
  }
 }
