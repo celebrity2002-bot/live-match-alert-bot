@@ -134,6 +134,66 @@ def audit(rows, days, end):
                 unknown=len(signals)-len(known),missing_xg=sum(not r['xg'] for r in selected))
 
 
+# Fixed before the forward sample. CSV date is settlement UTC, not prediction time.
+SHADOW_START = datetime(2026, 12, 26, 3, tzinfo=timezone.utc)
+
+
+def shadow_audit(rows, start=SHADOW_START):
+    """First eligible minute per fixture and rule, including unresolved first picks."""
+    fixtures = {}
+    invalid = 0
+    for row in sorted(rows, key=lambda r: r.get('date') or ''):
+        try:
+            stamp = datetime.strptime(row['date'], '%Y-%m-%d %H:%M').replace(tzinfo=timezone.utc)
+            key = (row['league'].strip(), row['match'].strip())
+            minute = int(row['minute0'])
+            if not key[1] or minute < 0:
+                raise ValueError
+        except (KeyError, AttributeError, TypeError, ValueError):
+            invalid += 1
+            continue
+        # No fixture ID in V6 history. Keep midnight crossings together.
+        groups = fixtures.setdefault(key, [])
+        if not groups or stamp - groups[-1][0] > timedelta(hours=6):
+            groups.append((stamp, []))
+        groups[-1][1].append((minute, row))
+
+    counts = {name: dict(wins=0, losses=0, unknown=0) for name in ('candidate', 'v6')}
+    for groups in fixtures.values():
+        for first, samples in groups:
+            if first < start:
+                continue
+            picked = set()
+            for minute, row in sorted(samples, key=lambda x: x[0]):
+                if row.get('no_data') == '1':
+                    continue
+                try:
+                    pressure, sot, shots = (int(row[k]) for k in ('pressure', 'sot', 'shots'))
+                    candidate = 30 <= pressure < 50 and 3 <= sot <= shots and 5*sot >= 2*shots
+                except (KeyError, TypeError, ValueError):
+                    invalid += 1
+                    candidate = False
+                for name, eligible in [('candidate', candidate), ('v6', row.get('is_signal') == '1')]:
+                    if not eligible or name in picked:
+                        continue
+                    picked.add(name)
+                    outcome = 'unknown'
+                    if row.get('result') == 'lost':
+                        outcome = 'losses'
+                    elif row.get('result') == 'won':
+                        try:
+                            if 0 < int(row['goal_obs_min']) - minute <= 15:
+                                outcome = 'wins'
+                        except (KeyError, ValueError, TypeError):
+                            pass
+                    counts[name][outcome] += 1
+    for stats in counts.values():
+        n = stats['wins'] + stats['losses']
+        stats['resolved'] = n
+        stats['rate_pct'] = round(100 * stats['wins'] / n, 1) if n else None
+    return dict(start_utc=start.isoformat(), invalid=invalid, **counts)
+
+
 def main():
     report={'created':now().isoformat(),'feeds':{}}
     failed=[]
@@ -159,6 +219,13 @@ def main():
         failed.append('livescore')
     with open('signal_history_v2.csv',encoding='utf-8-sig',newline='') as f:
         rows=list(csv.DictReader(f))
+    shadow = report['football_shadow'] = shadow_audit(rows)
+    print('### Futbol sessiz test ·', shadow['start_utc'], '· 15 dk')
+    for key, label in [('candidate', 'Baskı 30–49, isabet ≥3 ve ≥%40'), ('v6', 'V6')]:
+        s = shadow[key]
+        rate = '—' if s['rate_pct'] is None else f"%{s['rate_pct']}"
+        print(f"- {label} | {s['wins']}/{s['resolved']} ({rate}) | belirsiz {s['unknown']}")
+    print('İlk inceleme hedefi 100 sonuçlanmış aday maç. Geçersiz satır:', shadow['invalid'])
     end=now()
     for days in (1,7):
         report[str(days)]=audit(rows,days,end)
