@@ -3,7 +3,41 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {},
+  "pending": {
+   "fb_1798215|1": {
+    "id": "fb_1798215|1",
+    "mid": "fb_1798215",
+    "match": "Anderlecht - St.Truiden",
+    "league": "Belgium Belgian Pro League",
+    "minute0": 14,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 38,
+    "band": "30-49",
+    "has_delta": false,
+    "is_signal": false,
+    "feat": {
+     "minute": 14,
+     "xg": null,
+     "sot": 2,
+     "shots": 4,
+     "sot1": 2,
+     "sot2": 0,
+     "shots1": 2,
+     "shots2": 2,
+     "c1": 1,
+     "c2": 0,
+     "corners": 1,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-27T12:45:38.180761+00:00",
+    "last_seen": "2026-12-27T12:45:38.180776+00:00"
+   }
+  },
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1274,6 +1308,21 @@
     "corners": 9,
     "yc": 2,
     "rc": 0
+   },
+   "fb_1798215": {
+    "minute": 14,
+    "xg": null,
+    "sot": 2,
+    "shots": 4,
+    "sot1": 2,
+    "sot2": 0,
+    "shots1": 2,
+    "shots2": 2,
+    "c1": 1,
+    "c2": 0,
+    "corners": 1,
+    "yc": 0,
+    "rc": 0
    }
   },
   "last_bucket": {
@@ -1403,7 +1452,8 @@
    "fb_1810799": 6,
    "fb_1924286": 2,
    "fb_1811222": 6,
-   "fb_1816510": 6
+   "fb_1816510": 6,
+   "fb_1798215": 1
   },
   "meta": {
    "fb_1821085": {
@@ -1635,10 +1685,10 @@
    "nodata": 0
   },
   "seen_ts": {
-   "fb_1816798": 1798375232.4346128,
-   "fb_1798215": 1798375232.4346128
+   "fb_1816798": 1798375538.1808612,
+   "fb_1798215": 1798375538.1808612
   },
-  "last_scan_utc": "2026-12-27T12:40:32.434391+00:00",
+  "last_scan_utc": "2026-12-27T12:45:37.996819+00:00",
   "last_scan_matches": 2
  }
 }
