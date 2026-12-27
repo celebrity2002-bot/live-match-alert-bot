@@ -3,74 +3,7 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {
-   "fb_1798215|1": {
-    "id": "fb_1798215|1",
-    "mid": "fb_1798215",
-    "match": "Anderlecht - St.Truiden",
-    "league": "Belgium Belgian Pro League",
-    "minute0": 14,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 38,
-    "band": "30-49",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 14,
-     "xg": null,
-     "sot": 2,
-     "shots": 4,
-     "sot1": 2,
-     "sot2": 0,
-     "shots1": 2,
-     "shots2": 2,
-     "c1": 1,
-     "c2": 0,
-     "corners": 1,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-27T12:45:38.180761+00:00",
-    "last_seen": "2026-12-27T12:55:40.230789+00:00"
-   },
-   "fb_1798215|2": {
-    "id": "fb_1798215|2",
-    "mid": "fb_1798215",
-    "match": "Anderlecht - St.Truiden",
-    "league": "Belgium Belgian Pro League",
-    "minute0": 24,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 74,
-    "band": "65-79",
-    "has_delta": true,
-    "is_signal": true,
-    "feat": {
-     "minute": 24,
-     "xg": null,
-     "sot": 5,
-     "shots": 8,
-     "sot1": 3,
-     "sot2": 2,
-     "shots1": 4,
-     "shots2": 4,
-     "c1": 1,
-     "c2": 1,
-     "corners": 2,
-     "yc": 1,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-27T12:55:40.426033+00:00",
-    "last_seen": "2026-12-27T12:55:40.426049+00:00"
-   }
-  },
+  "pending": {},
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1637,12 +1570,12 @@
   "stats": {
    "band": {
     "65-79": {
-     "n": 52,
-     "g": 21
+     "n": 53,
+     "g": 22
     },
     "30-49": {
-     "n": 381,
-     "g": 169
+     "n": 382,
+     "g": 170
     },
     "50-64": {
      "n": 138,
@@ -1659,12 +1592,12 @@
    },
    "minute": {
     "1": {
-     "n": 161,
-     "g": 58
+     "n": 162,
+     "g": 59
     },
     "2": {
-     "n": 160,
-     "g": 48
+     "n": 161,
+     "g": 49
     },
     "3": {
      "n": 164,
@@ -1688,8 +1621,8 @@
     }
    },
    "signal": {
-    "n": 55,
-    "g": 19
+    "n": 56,
+    "g": 20
    },
    "signal_min": {
     "1": {
@@ -1701,8 +1634,8 @@
      "g": 5
     },
     "2": {
-     "n": 11,
-     "g": 1
+     "n": 12,
+     "g": 2
     },
     "4": {
      "n": 10,
@@ -1723,9 +1656,9 @@
   },
   "seen_ts": {
    "fb_1816798": 1798376140.426132,
-   "fb_1798215": 1798376140.426132
+   "fb_1798215": 1798376453.1611114
   },
-  "last_scan_utc": "2026-12-27T12:55:40.230610+00:00",
-  "last_scan_matches": 2
+  "last_scan_utc": "2026-12-27T13:00:53.158286+00:00",
+  "last_scan_matches": 1
  }
 }
