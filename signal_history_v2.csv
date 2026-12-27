@@ -1071,3 +1071,6 @@ date,match,league,minute0,score0,pressure,band,is_signal,xg,sot,shots,corners,yc
 2026-12-27 18:55,KV Mechelen - Zulte Waregem,Belgium Belgian Pro League,24,0-0,3,0-29,0,,0,0,1,1,0,1,lost,,1,E,,
 2026-12-27 19:05,Gent - Royal Antwerp,Belgium Belgian Pro League,60,1-0,31,30-49,0,,5,14,0,1,0,1,won,75,0,E,H,
 2026-12-27 19:05,Gent - Royal Antwerp,Belgium Belgian Pro League,70,1-0,35,30-49,0,,5,16,3,0,1,1,won,75,0,H,H,
+2026-12-27 19:25,KV Mechelen - Zulte Waregem,Belgium Belgian Pro League,34,0-0,41,30-49,0,,1,5,4,1,0,1,unknown,53,0,H,H,late_obs
+2026-12-27 19:25,KV Mechelen - Zulte Waregem,Belgium Belgian Pro League,45,0-0,28,0-29,0,,2,6,5,1,0,1,won,53,0,E,H,
+2026-12-27 19:25,Pyramids FC - El Zamalek,Egypt Premier League,44,1-0,46,30-49,0,,4,6,7,1,0,1,lost,,0,E,,
