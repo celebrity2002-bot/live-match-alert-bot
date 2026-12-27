@@ -220,17 +220,25 @@ def run():
         history, comparison = form.advance(history,book,snap,now)
     except Exception as exc:
         comparison = '::warning::V12 geçmiş analizi eksik ' + type(exc).__name__
-    Path('ledger.json').write_text(json.dumps(dict(last=snap['created'],book=book,history12=history),ensure_ascii=False))
+    tickets = state.get('paper14', {})
+    try:
+        from v11 import simulation
+        tickets, research = simulation.run(state,book,snap,now,history.get('games',{}))
+    except Exception as exc:
+        research = '::warning::V13/V14 raporu eksik ' + type(exc).__name__
+    ledger = dict(last=snap['created'],book=book,history12=history,paper14=tickets)
+    Path('ledger.json').write_text(json.dumps(ledger,ensure_ascii=False))
     report=dashboard(book,snap,now)
     try:
         report += '\n\n' + trials.panel(book)
     except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
         print('::warning::Deney raporu hazırlanamadı', type(exc).__name__)
-    report += '\n\n' + comparison
+    report += '\n\n' + comparison + '\n\n' + research
     Path('panel.md').write_text(report,encoding='utf8')
     print(report)
 
 if __name__=='__main__':
     run()
+
 
 
