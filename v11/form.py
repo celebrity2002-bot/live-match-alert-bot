@@ -41,24 +41,30 @@ def archive(cache, feed, game, day, now):
 
 
 def refresh(state, now):
-    """One bounded request per run. Range per ESPN league, single dates for LiveScore."""
+    """One date per run, rotating feeds. Retry failed dates the next day."""
     cache = state['games']
     checked = state.setdefault('checked', {})
     today = now.date()
-    feeds = sorted(observe.FEEDS, key=lambda f: (f not in ('basketball/nba','soccer/eng.1','soccer/tur.1'), f))
-    feed = next((f for f in feeds if checked.get(f) != str(today)), None)
-    if feed:
-        days = 23 if feed == 'basketball/nba' else 110
-        url = (observe.BASE + feed + '/scoreboard?limit=500&dates=' +
-               (today-timedelta(days=days)).strftime('%Y%m%d')+'-'+today.strftime('%Y%m%d'))
-        job = feed
+    feeds = ['basketball/nba','soccer/eng.1','soccer/tur.1', 'live']
+    feeds.extend(f for f in observe.FEEDS if f not in feeds)
+    for i in range(1,111):
+        day = today-timedelta(days=i)
+        for feed in feeds:
+            if (feed=='basketball/nba' and i>32) or (feed=='live' and i>90):
+                continue
+            job = feed+' '+str(day)
+            if job not in checked:
+                break
+        else:
+            continue
+        break
     else:
-        day = next((today-timedelta(days=i) for i in range(1,91)
-                    if str(today-timedelta(days=i)) not in checked), None)
-        if not day:
-            return 'Arşiv taraması tamamlandı'
-        job = str(day)
-        url = observe.LIVE.replace('/live/basketball/', '/date/basketball/'+day.strftime('%Y%m%d')+'/')
+        return 'Arşiv taraması tamamlandı'
+    if feed=='live':
+        feed = None
+        url = observe.LIVE.replace('/live/basketball/',f'/date/basketball/{day:%Y%m%d}/')
+    else:
+        url = observe.BASE + feed + f'/scoreboard?dates={day:%Y%m%d}'
     before = len(cache)
     try:
         with urlopen(url, timeout=6) as response:
@@ -75,11 +81,11 @@ def refresh(state, now):
                 archive(cache, league, observe.validate(g), date, now)
             except (ValueError,KeyError,TypeError,IndexError,AttributeError):
                 continue
+        checked[job] = str(today)
         return f'{job} · yeni kayıt {len(cache)-before}'
     except (OSError,ValueError,TypeError,KeyError,AttributeError) as exc:
-        return f'{job} · erişim/veri sorunu {type(exc).__name__}'
-    finally:
-        checked[job] = str(today)
+        checked[job] = 'retry:'+str(today)
+        return f"{job} · erişim/veri sorunu {type(exc).__name__} {getattr(exc,'code','')}" 
 
 
 def forecast(cache, key, game, row, now):
@@ -126,9 +132,16 @@ def advance(previous, book, snap, now):
     cache = {k:v for k,v in previous.get('games',{}).items()
              if v['day'] >= str(now.date()-timedelta(days=120))}
     state = dict(games=cache, checked={k:v for k,v in previous.get('checked',{}).items()
-                                       if v>=str(now.date()-timedelta(days=120))})
+                                       if (v=='retry:'+str(now.date()) or (not v.startswith('retry:') and v>=str(now.date()-timedelta(days=120))))})
     for feed,data in snap['feeds'].items():
         for g in data.get('games',[]):
+            if g.get('state')=='post':
+                try:
+                    day = datetime.fromisoformat(g['start'].replace('Z','+00:00')).date() if g.get('start') else now.date()
+                    archive(cache, feed, g, day, now)
+                except (TypeError, KeyError, ValueError, AttributeError):
+                    pass
+                continue
             key = feed+'/'+str(g['id'])
             row = book.get(key)
             if not row or 'form12' in row or 'result' in row or g['state']!='in':
