@@ -28,6 +28,27 @@ jobs:
           python3 -m unittest discover -s baseline/v7
           python3 v7/daily.py | tee -a "$GITHUB_STEP_SUMMARY"
         shell: bash
+      - name: Son V8 araştırma kaydını bul
+        id: history
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          api="repos/$GITHUB_REPOSITORY/actions"
+          id=$(gh api "$api/artifacts?name=v9-ledger&per_page=100" --jq '[.artifacts[] | select(.expired==false and .workflow_run.head_branch=="main" and .workflow_run.head_repository_id==.workflow_run.repository_id)] | sort_by(.id) | last | .workflow_run.id // empty')
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v6
+        if: steps.history.outputs.id != ''
+        continue-on-error: true
+        with:
+          name: v9-ledger
+          run-id: ${{ steps.history.outputs.id }}
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Günlük özete sessiz testleri ekle
+        shell: bash
+        run: |
+          python3 -m v7.model_summary | tee -a "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v6
         with:
           name: daily-v7
