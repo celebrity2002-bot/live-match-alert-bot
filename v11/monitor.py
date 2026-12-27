@@ -214,15 +214,23 @@ def run():
     book={k:v for k,v in state.get('book',{}).items() if now-datetime.fromisoformat(v['at'])<timedelta(days=30)}
     update(book,snap)
     recover(book,now)
-    Path('ledger.json').write_text(json.dumps(dict(last=snap['created'],book=book),ensure_ascii=False))
+    history = state.get('history12', {})
+    try:
+        from v11 import form
+        history, comparison = form.advance(history,book,snap,now)
+    except Exception as exc:
+        comparison = '::warning::V12 geçmiş analizi eksik ' + type(exc).__name__
+    Path('ledger.json').write_text(json.dumps(dict(last=snap['created'],book=book,history12=history),ensure_ascii=False))
     report=dashboard(book,snap,now)
     try:
         report += '\n\n' + trials.panel(book)
     except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
         print('::warning::Deney raporu hazırlanamadı', type(exc).__name__)
+    report += '\n\n' + comparison
     Path('panel.md').write_text(report,encoding='utf8')
     print(report)
 
 if __name__=='__main__':
     run()
+
 
