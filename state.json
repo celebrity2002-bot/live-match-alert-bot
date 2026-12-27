@@ -35,7 +35,7 @@
     "no_data": false,
     "pressure_side": "H",
     "created": "2026-12-27T15:35:30.377128+00:00",
-    "last_seen": "2026-12-27T15:40:35.687101+00:00"
+    "last_seen": "2026-12-27T15:45:37.129292+00:00"
    },
    "fb_1857588|3": {
     "id": "fb_1857588|3",
@@ -68,7 +68,73 @@
     "no_data": false,
     "pressure_side": "H",
     "created": "2026-12-27T15:35:30.593647+00:00",
-    "last_seen": "2026-12-27T15:40:35.688260+00:00"
+    "last_seen": "2026-12-27T15:45:37.354940+00:00"
+   },
+   "fb_1798214|4": {
+    "id": "fb_1798214|4",
+    "mid": "fb_1798214",
+    "match": "Genk - Lommel",
+    "league": "Belgium Belgian Pro League",
+    "minute0": 43,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 38,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 43,
+     "xg": null,
+     "sot": 2,
+     "shots": 3,
+     "sot1": 2,
+     "sot2": 0,
+     "shots1": 3,
+     "shots2": 0,
+     "c1": 8,
+     "c2": 0,
+     "corners": 8,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-27T15:45:37.354901+00:00",
+    "last_seen": "2026-12-27T15:45:37.354907+00:00"
+   },
+   "fb_1857588|4": {
+    "id": "fb_1857588|4",
+    "mid": "fb_1857588",
+    "match": "ENPPI - National Bank",
+    "league": "Egypt Premier League",
+    "minute0": 42,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 17,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 42,
+     "xg": null,
+     "sot": 2,
+     "shots": 3,
+     "sot1": 2,
+     "sot2": 0,
+     "shots1": 2,
+     "shots2": 1,
+     "c1": 1,
+     "c2": 1,
+     "corners": 2,
+     "yc": 1,
+     "rc": 1
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-27T15:45:37.652027+00:00",
+    "last_seen": "2026-12-27T15:45:37.652034+00:00"
    }
   },
   "last_feat": {
@@ -1373,22 +1439,22 @@
     "rc": 0
    },
    "fb_1798214": {
-    "minute": 33,
+    "minute": 43,
     "xg": null,
-    "sot": 1,
-    "shots": 2,
-    "sot1": 1,
+    "sot": 2,
+    "shots": 3,
+    "sot1": 2,
     "sot2": 0,
-    "shots1": 2,
+    "shots1": 3,
     "shots2": 0,
-    "c1": 5,
+    "c1": 8,
     "c2": 0,
-    "corners": 5,
+    "corners": 8,
     "yc": 0,
     "rc": 0
    },
    "fb_1857588": {
-    "minute": 32,
+    "minute": 42,
     "xg": null,
     "sot": 2,
     "shots": 3,
@@ -1397,10 +1463,10 @@
     "shots1": 2,
     "shots2": 1,
     "c1": 1,
-    "c2": 0,
-    "corners": 1,
-    "yc": 2,
-    "rc": 0
+    "c2": 1,
+    "corners": 2,
+    "yc": 1,
+    "rc": 1
    }
   },
   "last_bucket": {
@@ -1533,8 +1599,8 @@
    "fb_1816510": 6,
    "fb_1798215": 7,
    "fb_1793703": 6,
-   "fb_1798214": 3,
-   "fb_1857588": 3
+   "fb_1798214": 4,
+   "fb_1857588": 4
   },
   "meta": {
    "fb_1821085": {
@@ -1776,12 +1842,12 @@
   "seen_ts": {
    "fb_1816798": 1798376140.426132,
    "fb_1798215": 1798381237.8606136,
-   "fb_1793703": 1798386035.6882882,
-   "fb_1816783": 1798386035.6882882,
-   "fb_1857588": 1798386035.6882882,
-   "fb_1798214": 1798386035.6882882
+   "fb_1793703": 1798386337.6520708,
+   "fb_1816783": 1798386337.6520708,
+   "fb_1857588": 1798386337.6520708,
+   "fb_1798214": 1798386337.6520708
   },
-  "last_scan_utc": "2026-12-27T15:40:35.685158+00:00",
+  "last_scan_utc": "2026-12-27T15:45:37.129139+00:00",
   "last_scan_matches": 4
  }
 }
