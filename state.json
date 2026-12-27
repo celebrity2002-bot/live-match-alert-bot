@@ -4,39 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1798216|3": {
-    "id": "fb_1798216|3",
-    "mid": "fb_1798216",
-    "match": "Gent - Royal Antwerp",
-    "league": "Belgium Belgian Pro League",
-    "minute0": 33,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 26,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 33,
-     "xg": null,
-     "sot": 4,
-     "shots": 6,
-     "sot1": 4,
-     "sot2": 0,
-     "shots1": 6,
-     "shots2": 0,
-     "c1": 0,
-     "c2": 0,
-     "corners": 0,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-27T18:05:30.713170+00:00",
-    "last_seen": "2026-12-27T18:35:29.924415+00:00"
-   },
    "fb_1798216|4": {
     "id": "fb_1798216|4",
     "mid": "fb_1798216",
@@ -68,40 +35,7 @@
     "no_data": false,
     "pressure_side": "H",
     "created": "2026-12-27T18:15:36.129607+00:00",
-    "last_seen": "2026-12-27T18:35:29.924419+00:00"
-   },
-   "fb_1857599|2": {
-    "id": "fb_1857599|2",
-    "mid": "fb_1857599",
-    "match": "Pyramids FC - El Zamalek",
-    "league": "Egypt Premier League",
-    "minute0": 23,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 30,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 23,
-     "xg": null,
-     "sot": 2,
-     "shots": 4,
-     "sot1": 1,
-     "sot2": 1,
-     "shots1": 3,
-     "shots2": 1,
-     "c1": 1,
-     "c2": 0,
-     "corners": 1,
-     "yc": 1,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-27T18:25:28.112939+00:00",
-    "last_seen": "2026-12-27T18:35:29.924458+00:00"
+    "last_seen": "2026-12-27T18:40:36.434272+00:00"
    },
    "fb_1798217|1": {
     "id": "fb_1798217|1",
@@ -134,7 +68,7 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-27T18:30:58.376324+00:00",
-    "last_seen": "2026-12-27T18:35:29.924436+00:00"
+    "last_seen": "2026-12-27T18:40:36.632261+00:00"
    },
    "fb_1857599|3": {
     "id": "fb_1857599|3",
@@ -167,7 +101,73 @@
     "no_data": false,
     "pressure_side": "H",
     "created": "2026-12-27T18:35:30.099313+00:00",
-    "last_seen": "2026-12-27T18:35:30.099330+00:00"
+    "last_seen": "2026-12-27T18:40:36.759655+00:00"
+   },
+   "fb_1798216|5": {
+    "id": "fb_1798216|5",
+    "mid": "fb_1798216",
+    "match": "Gent - Royal Antwerp",
+    "league": "Belgium Belgian Pro League",
+    "minute0": 50,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 20,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 50,
+     "xg": null,
+     "sot": 4,
+     "shots": 11,
+     "sot1": 4,
+     "sot2": 0,
+     "shots1": 7,
+     "shots2": 4,
+     "c1": 0,
+     "c2": 0,
+     "corners": 0,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-27T18:40:36.632207+00:00",
+    "last_seen": "2026-12-27T18:40:36.632221+00:00"
+   },
+   "fb_1798217|2": {
+    "id": "fb_1798217|2",
+    "mid": "fb_1798217",
+    "match": "KV Mechelen - Zulte Waregem",
+    "league": "Belgium Belgian Pro League",
+    "minute0": 24,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 3,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 24,
+     "xg": null,
+     "sot": 0,
+     "shots": 0,
+     "sot1": 0,
+     "sot2": 0,
+     "shots1": 0,
+     "shots2": 0,
+     "c1": 0,
+     "c2": 1,
+     "corners": 1,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": true,
+    "pressure_side": "E",
+    "created": "2026-12-27T18:40:36.757397+00:00",
+    "last_seen": "2026-12-27T18:40:36.757412+00:00"
    }
   },
   "last_feat": {
@@ -1532,7 +1532,7 @@
     "rc": 0
    },
    "fb_1798216": {
-    "minute": 42,
+    "minute": 50,
     "xg": null,
     "sot": 4,
     "shots": 11,
@@ -1562,7 +1562,7 @@
     "rc": 0
    },
    "fb_1798217": {
-    "minute": 15,
+    "minute": 24,
     "xg": null,
     "sot": 0,
     "shots": 0,
@@ -1573,7 +1573,7 @@
     "c1": 0,
     "c2": 1,
     "corners": 1,
-    "yc": 0,
+    "yc": 1,
     "rc": 0
    }
   },
@@ -1711,9 +1711,9 @@
    "fb_1857588": 6,
    "fb_1873572": 6,
    "fb_1793716": 6,
-   "fb_1798216": 4,
+   "fb_1798216": 5,
    "fb_1857599": 3,
-   "fb_1798217": 1
+   "fb_1798217": 2
   },
   "meta": {
    "fb_1821085": {
@@ -1872,7 +1872,7 @@
      "g": 22
     },
     "30-49": {
-     "n": 398,
+     "n": 399,
      "g": 175
     },
     "50-64": {
@@ -1880,7 +1880,7 @@
      "g": 64
     },
     "0-29": {
-     "n": 410,
+     "n": 411,
      "g": 138
     },
     "80+": {
@@ -1894,11 +1894,11 @@
      "g": 61
     },
     "2": {
-     "n": 167,
+     "n": 168,
      "g": 49
     },
     "3": {
-     "n": 170,
+     "n": 171,
      "g": 58
     },
     "4": {
@@ -1961,12 +1961,12 @@
    "fb_1798214": 1798390532.9216485,
    "fb_1873572": 1798394130.7804012,
    "fb_1793716": 1798395636.4433808,
-   "fb_1798216": 1798396530.279404,
-   "fb_1816787": 1798396530.279404,
-   "fb_1857599": 1798396530.279404,
-   "fb_1798217": 1798396530.279404
+   "fb_1798216": 1798396836.861592,
+   "fb_1816787": 1798396836.861592,
+   "fb_1857599": 1798396836.861592,
+   "fb_1798217": 1798396836.861592
   },
-  "last_scan_utc": "2026-12-27T18:35:29.924230+00:00",
+  "last_scan_utc": "2026-12-27T18:40:36.431183+00:00",
   "last_scan_matches": 4
  }
 }
