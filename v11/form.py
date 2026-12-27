@@ -1,0 +1,156 @@
+"""V12: paired forward evaluation. Team history is separate from V11 picks."""
+from datetime import datetime, timedelta, timezone
+from math import exp
+from statistics import mean
+from collections import defaultdict
+import json
+from urllib.request import urlopen
+from v8 import observe
+from v9.track import minute
+
+SIDES = ('home', 'away')
+
+
+def archive(cache, feed, game, day, now):
+    if game['state'] != 'post' or game.get('missing_score'):
+        return
+    key = feed + '/' + str(game['id'])
+    if key in cache or not now.date()-timedelta(days=120) <= day <= now.date():
+        return
+    names = [game[s]['name'] for s in SIDES]
+    if not all(names) or names[0] == names[1]:
+        return
+    row = dict(day=day.isoformat(), teams=names, seen=now.isoformat())
+    if feed.startswith('soccer/'):
+        if game.get('period') not in (2, '2'):
+            return
+        row['score'] = [game[s]['score'] for s in SIDES]
+        if None in row['score']:
+            return
+        if game.get('verified_count'):
+            times = [minute(t) for t in game['goals']]
+            if None not in times and all(0 < t <= 91 for t in times):
+                row['times'] = times
+    else:
+        q = [[dict(game[s]['periods']).get(i) for i in range(1,5)] for s in SIDES]
+        if not all(isinstance(x,(int,float)) and 0 < x < 100 for team in q for x in team):
+            return
+        row['quarters'] = [sum(pair) for pair in zip(*q)]
+        row['score'] = [sum(team[2:]) for team in q]
+    cache[key] = row
+
+
+def refresh(state, now):
+    """One bounded request per run. Range per ESPN league, single dates for LiveScore."""
+    cache = state['games']
+    checked = state.setdefault('checked', {})
+    today = now.date()
+    feeds = sorted(observe.FEEDS, key=lambda f: (f not in ('basketball/nba','soccer/eng.1','soccer/tur.1'), f))
+    feed = next((f for f in feeds if checked.get(f) != str(today)), None)
+    if feed:
+        days = 23 if feed == 'basketball/nba' else 110
+        url = (observe.BASE + feed + '/scoreboard?limit=500&dates=' +
+               (today-timedelta(days=days)).strftime('%Y%m%d')+'-'+today.strftime('%Y%m%d'))
+        job = feed
+    else:
+        day = next((today-timedelta(days=i) for i in range(1,91)
+                    if str(today-timedelta(days=i)) not in checked), None)
+        if not day:
+            return 'Arşiv taraması tamamlandı'
+        job = str(day)
+        url = observe.LIVE.replace('/live/basketball/', '/date/basketball/'+day.strftime('%Y%m%d')+'/')
+    before = len(cache)
+    try:
+        with urlopen(url, timeout=6) as response:
+            obj = json.loads(response.read(12000000))
+        if feed:
+            events = [(feed, e) for e in obj['events'] if e.get('status',{}).get('type',{}).get('completed')]
+        else:
+            events = [('livescore/'+league,e) for stage in obj['Stages']
+                      if (league := observe.ball_league(stage)) for e in stage['Events']]
+        for league,e in events:
+            try:
+                g = observe.parse(e,league) if feed else observe.ball_game(e)
+                date = datetime.fromisoformat(g['start'].replace('Z','+00:00')).date() if feed else day
+                archive(cache, league, observe.validate(g), date, now)
+            except (ValueError,KeyError,TypeError,IndexError,AttributeError):
+                continue
+        return f'{job} · yeni kayıt {len(cache)-before}'
+    except (OSError,ValueError,TypeError,KeyError,AttributeError) as exc:
+        return f'{job} · erişim/veri sorunu {type(exc).__name__}'
+    finally:
+        checked[job] = str(today)
+
+
+def forecast(cache, key, game, row, now):
+    feed = key.rsplit('/',1)[0]
+    soccer = row['sport']=='Futbol'
+    stamp = row['at'] if soccer else row['trial']['at']
+    # Do not infer timezone of a LiveScore start. Exclude recent games conservatively.
+    cutoff = datetime.fromisoformat(game['start'].replace('Z','+00:00')) if game.get('start') else now-timedelta(hours=6)
+    history = [v for k,v in cache.items() if k!=key and k.rsplit('/',1)[0]==feed
+               and v['day'] < cutoff.date().isoformat() and datetime.fromisoformat(v['seen']) < cutoff]
+    history.sort(key=lambda v:v['day'], reverse=True)
+    profiles = []
+    for side,team in enumerate(row['teams']):
+        games = [v for v in history if team in v['teams']][:10]
+        if len(games)<3:
+            return
+        def avg(idx):
+            scores = [v['score'][v['teams'].index(team)^idx] for v in games]
+            venue = [s for s,v in zip(scores,games) if v['teams'][side]==team]
+            return (sum(venue)+4*mean(scores))/(4+len(venue))
+        profile = dict(n=len(games), attack=avg(0), conceded=avg(1))
+        if soccer:
+            m = row['minute']
+            slots = [int(any(m<t<=m+15 for t in v['times'])) for v in games if 'times' in v]
+            profile.update(slots=len(slots), hits=sum(slots))
+        else:
+            profile['quarters'] = list(map(mean,zip(*(v['quarters'] for v in games))))
+        profiles.append(profile)
+    expected = sum(p['attack']+p['conceded'] for p in profiles)/2
+    if soccer:
+        ref = row['model']
+        prior = 1-exp(-expected/6)
+        rate = (12*prior+sum(p['hits'] for p in profiles))/(12+sum(p['slots'] for p in profiles))
+        prediction = .6*ref+.4*rate
+    else:
+        ref = row['trial']['pred']
+        q = [mean(pair) for pair in zip(*(p['quarters'] for p in profiles))]
+        pace = row['trial']['first']-sum(q[:2])
+        prediction = .5*ref+.5*(expected+.2*pace)
+    return dict(at=stamp, reference=ref, prediction=round(prediction,6), profiles=profiles)
+
+
+def advance(previous, book, snap, now):
+    cache = {k:v for k,v in previous.get('games',{}).items()
+             if v['day'] >= str(now.date()-timedelta(days=120))}
+    state = dict(games=cache, checked={k:v for k,v in previous.get('checked',{}).items()
+                                       if v>=str(now.date()-timedelta(days=120))})
+    for feed,data in snap['feeds'].items():
+        for g in data.get('games',[]):
+            key = feed+'/'+str(g['id'])
+            row = book.get(key)
+            if not row or 'form12' in row or 'result' in row or g['state']!='in':
+                continue
+            stamp = row['at'] if row['sport']=='Futbol' else row.get('trial',{}).get('at')
+            if stamp and stamp==data['received_utc']:
+                row['form12'] = forecast(cache,key,g,row,now)
+    status = refresh(state, now)
+    lines = ['### V12 · Takım geçmişi · son 30 gün', f'Arşiv {len(cache)} maç · {status}']
+    groups = defaultdict(list)
+    for row in book.values():
+        if 'form12' in row:
+            groups[row['sport']].append(row)
+    for sport, rows in sorted(groups.items()):
+        soccer = sport=='Futbol'
+        errors = []
+        for row in rows:
+            f = row['form12']
+            if f and 'result' in row and (soccer or row['trial'].get('verified')):
+                errors.append([abs(f[k]-row['result'])**(2 if soccer else 1)
+                               for k in ('prediction','reference')])
+        pair = ' / '.join(f'{mean(col):.4f}' for col in zip(*errors)) or '—'
+        metric = 'Brier V12 / V11' if soccer else 'MAE V12 / devre modeli'
+        lines.append(f"- {sport} · tahmin {sum(bool(r['form12']) for r in rows)}/{len(rows)} · sonuç {len(errors)} · {metric} {pair}")
+    return state, '\n'.join(lines)
