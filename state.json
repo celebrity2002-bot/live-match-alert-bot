@@ -4,39 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1798215|4": {
-    "id": "fb_1798215|4",
-    "mid": "fb_1798215",
-    "match": "Anderlecht - St.Truiden",
-    "league": "Belgium Belgian Pro League",
-    "minute0": 44,
-    "total0": 3,
-    "home0": 2,
-    "away0": 1,
-    "pressure": 64,
-    "band": "50-64",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 44,
-     "xg": null,
-     "sot": 7,
-     "shots": 13,
-     "sot1": 5,
-     "sot2": 2,
-     "shots1": 7,
-     "shots2": 6,
-     "c1": 2,
-     "c2": 2,
-     "corners": 4,
-     "yc": 1,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-27T13:15:37.726930+00:00",
-    "last_seen": "2026-12-27T13:45:50.633388+00:00"
-   },
    "fb_1798215|5": {
     "id": "fb_1798215|5",
     "mid": "fb_1798215",
@@ -68,7 +35,40 @@
     "no_data": false,
     "pressure_side": "H",
     "created": "2026-12-27T13:40:34.651709+00:00",
-    "last_seen": "2026-12-27T13:45:50.633393+00:00"
+    "last_seen": "2026-12-27T13:50:32.096106+00:00"
+   },
+   "fb_1798215|6": {
+    "id": "fb_1798215|6",
+    "mid": "fb_1798215",
+    "match": "Anderlecht - St.Truiden",
+    "league": "Belgium Belgian Pro League",
+    "minute0": 60,
+    "total0": 3,
+    "home0": 2,
+    "away0": 1,
+    "pressure": 42,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 60,
+     "xg": null,
+     "sot": 8,
+     "shots": 16,
+     "sot1": 6,
+     "sot2": 2,
+     "shots1": 8,
+     "shots2": 8,
+     "c1": 2,
+     "c2": 3,
+     "corners": 5,
+     "yc": 2,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-27T13:50:32.335147+00:00",
+    "last_seen": "2026-12-27T13:50:32.335159+00:00"
    }
   },
   "last_feat": {
@@ -1343,18 +1343,18 @@
     "rc": 0
    },
    "fb_1798215": {
-    "minute": 50,
+    "minute": 60,
     "xg": null,
     "sot": 8,
-    "shots": 15,
+    "shots": 16,
     "sot1": 6,
     "sot2": 2,
     "shots1": 8,
-    "shots2": 7,
+    "shots2": 8,
     "c1": 2,
-    "c2": 2,
-    "corners": 4,
-    "yc": 1,
+    "c2": 3,
+    "corners": 5,
+    "yc": 2,
     "rc": 0
    }
   },
@@ -1486,7 +1486,7 @@
    "fb_1924286": 2,
    "fb_1811222": 6,
    "fb_1816510": 6,
-   "fb_1798215": 5
+   "fb_1798215": 6
   },
   "meta": {
    "fb_1821085": {
@@ -1645,7 +1645,7 @@
      "g": 171
     },
     "50-64": {
-     "n": 138,
+     "n": 139,
      "g": 62
     },
     "0-29": {
@@ -1671,7 +1671,7 @@
      "g": 58
     },
     "4": {
-     "n": 167,
+     "n": 168,
      "g": 85
     },
     "5": {
@@ -1723,9 +1723,9 @@
   },
   "seen_ts": {
    "fb_1816798": 1798376140.426132,
-   "fb_1798215": 1798379150.6334267
+   "fb_1798215": 1798379432.3352153
   },
-  "last_scan_utc": "2026-12-27T13:45:50.633203+00:00",
+  "last_scan_utc": "2026-12-27T13:50:32.094402+00:00",
   "last_scan_matches": 1
  }
 }
