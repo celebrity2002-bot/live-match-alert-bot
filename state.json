@@ -4,39 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1857598|4": {
-    "id": "fb_1857598|4",
-    "mid": "fb_1857598",
-    "match": "Al Ahly - Al-Ittihad Alexandria",
-    "league": "Egypt Premier League",
-    "minute0": 40,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 21,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 40,
-     "xg": null,
-     "sot": 0,
-     "shots": 6,
-     "sot1": 0,
-     "sot2": 0,
-     "shots1": 4,
-     "shots2": 2,
-     "c1": 4,
-     "c2": 2,
-     "corners": 6,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-28T18:40:35.904606+00:00",
-    "last_seen": "2026-12-28T18:45:35.345616+00:00"
-   },
    "fb_1857593|4": {
     "id": "fb_1857593|4",
     "mid": "fb_1857593",
@@ -68,7 +35,73 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-28T18:40:36.142601+00:00",
-    "last_seen": "2026-12-28T18:45:35.347002+00:00"
+    "last_seen": "2026-12-28T18:50:37.020477+00:00"
+   },
+   "fb_1857598|5": {
+    "id": "fb_1857598|5",
+    "mid": "fb_1857598",
+    "match": "Al Ahly - Al-Ittihad Alexandria",
+    "league": "Egypt Premier League",
+    "minute0": 50,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 32,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 50,
+     "xg": null,
+     "sot": 2,
+     "shots": 8,
+     "sot1": 2,
+     "sot2": 0,
+     "shots1": 6,
+     "shots2": 2,
+     "c1": 4,
+     "c2": 2,
+     "corners": 6,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-28T18:50:37.020432+00:00",
+    "last_seen": "2026-12-28T18:50:37.020447+00:00"
+   },
+   "fb_1857593|5": {
+    "id": "fb_1857593|5",
+    "mid": "fb_1857593",
+    "match": "Olympic El Qanah FC - Petrojet",
+    "league": "Egypt Premier League",
+    "minute0": 50,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 26,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 50,
+     "xg": null,
+     "sot": 3,
+     "shots": 6,
+     "sot1": 0,
+     "sot2": 3,
+     "shots1": 0,
+     "shots2": 6,
+     "c1": 1,
+     "c2": 3,
+     "corners": 4,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2026-12-28T18:50:37.269804+00:00",
+    "last_seen": "2026-12-28T18:50:37.269822+00:00"
    }
   },
   "last_feat": {
@@ -1373,13 +1406,13 @@
     "rc": 0
    },
    "fb_1857598": {
-    "minute": 40,
+    "minute": 50,
     "xg": null,
-    "sot": 0,
-    "shots": 6,
-    "sot1": 0,
+    "sot": 2,
+    "shots": 8,
+    "sot1": 2,
     "sot2": 0,
-    "shots1": 4,
+    "shots1": 6,
     "shots2": 2,
     "c1": 4,
     "c2": 2,
@@ -1388,7 +1421,7 @@
     "rc": 0
    },
    "fb_1857593": {
-    "minute": 40,
+    "minute": 50,
     "xg": null,
     "sot": 3,
     "shots": 6,
@@ -1396,10 +1429,10 @@
     "sot2": 3,
     "shots1": 0,
     "shots2": 6,
-    "c1": 0,
-    "c2": 2,
-    "corners": 2,
-    "yc": 0,
+    "c1": 1,
+    "c2": 3,
+    "corners": 4,
+    "yc": 1,
     "rc": 0
    }
   },
@@ -1533,8 +1566,8 @@
    "fb_1816510": 6,
    "fb_1857596": 6,
    "fb_1857590": 6,
-   "fb_1857598": 4,
-   "fb_1857593": 4
+   "fb_1857598": 5,
+   "fb_1857593": 5
   },
   "meta": {
    "fb_1821085": {
@@ -1693,8 +1726,8 @@
      "g": 64
     },
     "0-29": {
-     "n": 430,
-     "g": 141
+     "n": 431,
+     "g": 142
     },
     "80+": {
      "n": 35,
@@ -1715,8 +1748,8 @@
      "g": 59
     },
     "4": {
-     "n": 179,
-     "g": 88
+     "n": 180,
+     "g": 89
     },
     "5": {
      "n": 176,
@@ -1768,10 +1801,10 @@
   "seen_ts": {
    "fb_1857590": 1798476931.7149594,
    "fb_1857596": 1798476931.7149594,
-   "fb_1857593": 1798483535.3470314,
-   "fb_1857598": 1798483535.3470314
+   "fb_1857593": 1798483837.269848,
+   "fb_1857598": 1798483837.269848
   },
-  "last_scan_utc": "2026-12-28T18:45:35.343573+00:00",
+  "last_scan_utc": "2026-12-28T18:50:36.770761+00:00",
   "last_scan_matches": 2
  }
 }
