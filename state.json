@@ -4,72 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1857596|2": {
-    "id": "fb_1857596|2",
-    "mid": "fb_1857596",
-    "match": "Al Mokawloon Al Arab - Abo Qir Semad",
-    "league": "Egypt Premier League",
-    "minute0": 20,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 42,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 20,
-     "xg": null,
-     "sot": 0,
-     "shots": 5,
-     "sot1": 0,
-     "sot2": 0,
-     "shots1": 4,
-     "shots2": 1,
-     "c1": 0,
-     "c2": 4,
-     "corners": 4,
-     "yc": 1,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-28T15:20:34.175964+00:00",
-    "last_seen": "2026-12-28T15:30:50.976779+00:00"
-   },
-   "fb_1857590|2": {
-    "id": "fb_1857590|2",
-    "mid": "fb_1857590",
-    "match": "El Gounah - Ghazl Al Mehalla",
-    "league": "Egypt Premier League",
-    "minute0": 20,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 2,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 20,
-     "xg": null,
-     "sot": 0,
-     "shots": 1,
-     "sot1": 0,
-     "sot2": 0,
-     "shots1": 1,
-     "shots2": 0,
-     "c1": 0,
-     "c2": 0,
-     "corners": 0,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-28T15:20:34.350157+00:00",
-    "last_seen": "2026-12-28T15:30:51.189968+00:00"
-   },
    "fb_1857596|3": {
     "id": "fb_1857596|3",
     "mid": "fb_1857596",
@@ -101,7 +35,7 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-28T15:30:51.187162+00:00",
-    "last_seen": "2026-12-28T15:30:51.187176+00:00"
+    "last_seen": "2026-12-28T15:35:31.382641+00:00"
    },
    "fb_1857590|3": {
     "id": "fb_1857590|3",
@@ -134,7 +68,7 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-28T15:30:51.425804+00:00",
-    "last_seen": "2026-12-28T15:30:51.425817+00:00"
+    "last_seen": "2026-12-28T15:35:31.384721+00:00"
    }
   },
   "last_feat": {
@@ -1719,7 +1653,7 @@
      "g": 22
     },
     "30-49": {
-     "n": 409,
+     "n": 410,
      "g": 179
     },
     "50-64": {
@@ -1727,7 +1661,7 @@
      "g": 64
     },
     "0-29": {
-     "n": 420,
+     "n": 421,
      "g": 139
     },
     "80+": {
@@ -1741,7 +1675,7 @@
      "g": 61
     },
     "2": {
-     "n": 169,
+     "n": 171,
      "g": 49
     },
     "3": {
@@ -1800,10 +1734,10 @@
    "nodata": 1
   },
   "seen_ts": {
-   "fb_1857590": 1798471851.425867,
-   "fb_1857596": 1798471851.425867
+   "fb_1857590": 1798472131.3847744,
+   "fb_1857596": 1798472131.3847744
   },
-  "last_scan_utc": "2026-12-28T15:30:50.976586+00:00",
+  "last_scan_utc": "2026-12-28T15:35:31.379708+00:00",
   "last_scan_matches": 2
  }
 }
