@@ -226,7 +226,16 @@ def run():
         tickets, research = simulation.run(state,book,snap,now,history.get('games',{}))
     except Exception as exc:
         research = '::warning::V13/V14 raporu eksik ' + type(exc).__name__
-    ledger = dict(last=snap['created'],book=book,history12=history,paper14=tickets)
+    prem = state.get('prematch15', {})
+    try:
+        from v11 import prematch
+        prem = prematch.advance(prem,snap['feeds'],history.get('games',{}),now)
+        scheduled = [g for data in snap['feeds'].values() for g in data.get('games',[]) if g.get('scheduled')]
+        coverage = f"Planlı maç {len(scheduled)} · tam oran {sum(bool(g.get('prices15')) for g in scheduled)}"
+        research += '\n\n### ' + prematch.report(prem) + '\n' + coverage + '\n' + prematch.audit(prem)
+    except Exception as exc:
+        research += '\n::warning::V15 eksik ' + type(exc).__name__
+    ledger = dict(prematch15=prem,last=snap['created'],book=book,history12=history,paper14=tickets)
     Path('ledger.json').write_text(json.dumps(ledger,ensure_ascii=False))
     report=dashboard(book,snap,now)
     try:
@@ -239,6 +248,7 @@ def run():
 
 if __name__=='__main__':
     run()
+
 
 
 
