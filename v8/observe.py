@@ -96,6 +96,16 @@ def parse(event, feed):
                  if d.get('scoringPlay') and not d.get('shootout')]
         result['goals'] = goals
         result['verified_count'] = (None not in scores and len(goals)==sum(scores) and all(goals))
+    if feed.startswith('soccer/') or feed == 'basketball/nba':
+        from v11.prematch import prices
+        kind = status['type']
+        result['scheduled'] = state=='pre' and kind.get('name')=='STATUS_SCHEDULED'
+        result['cancelled'] = kind.get('name') in ('STATUS_POSTPONED','STATUS_CANCELED','STATUS_CANCELLED','STATUS_ABANDONED')
+        result['final'] = (state=='post' and kind.get('completed') is True
+                           and not result['cancelled'] and
+                           (feed=='basketball/nba' or str(result['period'])=='2'))
+        if result['scheduled']:
+            result['prices15'] = prices(comp, feed.startswith('soccer/'))
     return result
 
 
@@ -239,3 +249,4 @@ def main():
 
 if __name__=='__main__':
     main()
+
