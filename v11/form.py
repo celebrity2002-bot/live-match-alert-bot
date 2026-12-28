@@ -40,12 +40,8 @@ def archive(cache, feed, game, day, now):
     cache[key] = row
 
 
-def refresh(state, now):
-    """One date per run, rotating feeds. Retry failed dates the next day."""
-    cache = state['games']
-    checked = state.setdefault('checked', {})
-    today = now.date()
-    feeds = ['basketball/nba','soccer/eng.1','soccer/tur.1', 'live']
+def pending(today, checked):
+    feeds = ['basketball/nba','soccer/eng.1','soccer/tur.1','live']
     feeds.extend(f for f in observe.FEEDS if f not in feeds)
     for i in range(1,111):
         day = today-timedelta(days=i)
@@ -54,12 +50,36 @@ def refresh(state, now):
                 continue
             job = feed+' '+str(day)
             if job not in checked:
+                yield feed, day, job
+
+
+def refresh(state, now):
+    """Two recent slots, NBA, LiveScore and weekend football. No parallel bursts."""
+    from time import monotonic
+    today = now.date()
+    checked = state.setdefault('checked', {})
+    deadline = monotonic()+14
+    messages = []
+    for lane in ('recent','recent','basketball/nba','live','weekend'):
+        if monotonic() >= deadline:
+            break
+        for feed,day,job in pending(today,checked):
+            if lane == 'recent' or feed == lane or (
+                    lane == 'weekend' and feed.startswith('soccer/') and day.weekday() >= 5):
                 break
         else:
             continue
-        break
-    else:
-        return 'Arşiv taraması tamamlandı'
+        message, stop = fetch_day(state, now, feed, day, job)
+        messages.append(message)
+        if stop:
+            break
+    return ' | '.join(messages) or 'Arşiv taraması tamamlandı'
+
+
+def fetch_day(state, now, feed, day, job):
+    cache = state['games']
+    checked = state['checked']
+    today = now.date()
     if feed=='live':
         feed = None
         url = observe.LIVE.replace('/live/basketball/',f'/date/basketball/{day:%Y%m%d}/')
@@ -67,7 +87,7 @@ def refresh(state, now):
         url = observe.BASE + feed + f'/scoreboard?dates={day:%Y%m%d}'
     before = len(cache)
     try:
-        with urlopen(url, timeout=6) as response:
+        with urlopen(url, timeout=4) as response:
             obj = json.loads(response.read(12000000))
         if feed:
             events = [(feed, e) for e in obj['events'] if e.get('status',{}).get('type',{}).get('completed')]
@@ -82,10 +102,11 @@ def refresh(state, now):
             except (ValueError,KeyError,TypeError,IndexError,AttributeError):
                 continue
         checked[job] = str(today)
-        return f'{job} · yeni kayıt {len(cache)-before}'
+        return f'{job} · yeni kayıt {len(cache)-before}', False
     except (OSError,ValueError,TypeError,KeyError,AttributeError) as exc:
         checked[job] = 'retry:'+str(today)
-        return f"{job} · erişim/veri sorunu {type(exc).__name__} {getattr(exc,'code','')}" 
+        code = getattr(exc,'code','')
+        return f"{job} · erişim/veri sorunu {type(exc).__name__} {code}", code in (403,429,503)
 
 
 def forecast(cache, key, game, row, now):
