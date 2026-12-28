@@ -235,7 +235,14 @@ def run():
         research += '\n\n### ' + prematch.report(prem) + '\n' + coverage + '\n' + prematch.audit(prem)
     except Exception as exc:
         research += '\n::warning::V15 eksik ' + type(exc).__name__
-    ledger = dict(prematch15=prem,last=snap['created'],book=book,history12=history,paper14=tickets)
+    v16 = state.get('v16', {})
+    try:
+        from v11 import markets
+        v16 = markets.advance(v16,snap['feeds'],history.get('games',{}),now)
+        research += '\n\n### ' + markets.report(v16)
+    except Exception as exc:
+        research += '\n::warning::V16 eksik ' + type(exc).__name__
+    ledger = dict(v16=v16,prematch15=prem,last=snap['created'],book=book,history12=history,paper14=tickets)
     Path('ledger.json').write_text(json.dumps(ledger,ensure_ascii=False))
     report=dashboard(book,snap,now)
     try:
@@ -248,6 +255,7 @@ def run():
 
 if __name__=='__main__':
     run()
+
 
 
 
