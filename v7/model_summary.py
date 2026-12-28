@@ -37,6 +37,12 @@ def summary(now, ledger=Path('previous/ledger.json')):
             out.append(f'Kayıt {saved:%d.%m %H:%M} UTC')
         elif line.startswith('- ') or line.startswith('Devre arası'):
             out.append(line.replace('MAE model / ilk yarı', 'model / ilk yarı'))
+    if not note and 'prematch15' in data:
+        try:
+            from v11.prematch import report
+            out.extend(['',report(data['prematch15'])])
+        except (ImportError,KeyError,TypeError,ValueError):
+            out.append('V15 özeti eksik.')
     out.append('Brier ve sayı hatasında düşük değer daha iyi. Az maçla karar verilmez.')
     return '\n'.join(out)
 
@@ -56,3 +62,4 @@ def append_report(path):
 
 if __name__ == '__main__':
     append_report(Path('report.txt'))
+
