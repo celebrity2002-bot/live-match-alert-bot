@@ -106,6 +106,8 @@ def parse(event, feed):
                            (feed=='basketball/nba' or str(result['period'])=='2'))
         if result['scheduled']:
             result['prices15'] = prices(comp, feed.startswith('soccer/'))
+            from v11.markets import extra_prices
+            result['markets16'] = extra_prices(comp, feed.startswith('soccer/'))
     return result
 
 
@@ -249,4 +251,5 @@ def main():
 
 if __name__=='__main__':
     main()
+
 
