@@ -3,7 +3,74 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {},
+  "pending": {
+   "fb_1857598|1": {
+    "id": "fb_1857598|1",
+    "mid": "fb_1857598",
+    "match": "Al Ahly - Al-Ittihad Alexandria",
+    "league": "Egypt Premier League",
+    "minute0": 10,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 14,
+    "band": "0-29",
+    "has_delta": false,
+    "is_signal": false,
+    "feat": {
+     "minute": 10,
+     "xg": null,
+     "sot": 0,
+     "shots": 2,
+     "sot1": 0,
+     "sot2": 0,
+     "shots1": 1,
+     "shots2": 1,
+     "c1": 0,
+     "c2": 1,
+     "corners": 1,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-28T18:10:37.469702+00:00",
+    "last_seen": "2026-12-28T18:10:37.469719+00:00"
+   },
+   "fb_1857593|1": {
+    "id": "fb_1857593|1",
+    "mid": "fb_1857593",
+    "match": "Olympic El Qanah FC - Petrojet",
+    "league": "Egypt Premier League",
+    "minute0": 10,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 23,
+    "band": "0-29",
+    "has_delta": false,
+    "is_signal": false,
+    "feat": {
+     "minute": 10,
+     "xg": null,
+     "sot": 1,
+     "shots": 2,
+     "sot1": 0,
+     "sot2": 1,
+     "shots1": 0,
+     "shots2": 2,
+     "c1": 0,
+     "c2": 0,
+     "corners": 0,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2026-12-28T18:10:37.762145+00:00",
+    "last_seen": "2026-12-28T18:10:37.762161+00:00"
+   }
+  },
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1304,6 +1371,36 @@
     "corners": 2,
     "yc": 1,
     "rc": 0
+   },
+   "fb_1857598": {
+    "minute": 10,
+    "xg": null,
+    "sot": 0,
+    "shots": 2,
+    "sot1": 0,
+    "sot2": 0,
+    "shots1": 1,
+    "shots2": 1,
+    "c1": 0,
+    "c2": 1,
+    "corners": 1,
+    "yc": 0,
+    "rc": 0
+   },
+   "fb_1857593": {
+    "minute": 10,
+    "xg": null,
+    "sot": 1,
+    "shots": 2,
+    "sot1": 0,
+    "sot2": 1,
+    "shots1": 0,
+    "shots2": 2,
+    "c1": 0,
+    "c2": 0,
+    "corners": 0,
+    "yc": 0,
+    "rc": 0
    }
   },
   "last_bucket": {
@@ -1435,7 +1532,9 @@
    "fb_1811222": 6,
    "fb_1816510": 6,
    "fb_1857596": 6,
-   "fb_1857590": 6
+   "fb_1857590": 6,
+   "fb_1857598": 1,
+   "fb_1857593": 1
   },
   "meta": {
    "fb_1821085": {
@@ -1669,10 +1768,10 @@
   "seen_ts": {
    "fb_1857590": 1798476931.7149594,
    "fb_1857596": 1798476931.7149594,
-   "fb_1857593": 1798481128.443603,
-   "fb_1857598": 1798481128.443603
+   "fb_1857593": 1798481437.76219,
+   "fb_1857598": 1798481437.76219
   },
-  "last_scan_utc": "2026-12-28T18:05:28.443313+00:00",
+  "last_scan_utc": "2026-12-28T18:10:37.194956+00:00",
   "last_scan_matches": 2
  }
 }
