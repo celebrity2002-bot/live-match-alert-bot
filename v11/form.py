@@ -37,6 +37,8 @@ def archive(cache, feed, game, day, now):
             return
         row['quarters'] = [sum(pair) for pair in zip(*q)]
         row['score'] = [sum(team[2:]) for team in q]
+    if game.get('final'):
+        row['final15'] = [game[s]['score'] for s in SIDES]
     cache[key] = row
 
 
@@ -188,3 +190,4 @@ def advance(previous, book, snap, now):
         metric = 'Brier V12 / V11' if soccer else 'MAE V12 / devre modeli'
         lines.append(f"- {sport} · tahmin {sum(bool(r['form12']) for r in rows)}/{len(rows)} · sonuç {len(errors)} · {metric} {pair}")
     return state, '\n'.join(lines)
+
