@@ -43,6 +43,12 @@ def summary(now, ledger=Path('previous/ledger.json')):
             out.extend(['',report(data['prematch15'])])
         except (ImportError,KeyError,TypeError,ValueError):
             out.append('V15 özeti eksik.')
+    if not note and 'v16' in data:
+        try:
+            from v11 import markets
+            out.extend(['',markets.report(data['v16'],compact=True)])
+        except (ImportError,KeyError,TypeError,ValueError):
+            out.append('V16 özeti eksik.')
     out.append('Brier ve sayı hatasında düşük değer daha iyi. Az maçla karar verilmez.')
     return '\n'.join(out)
 
@@ -62,4 +68,5 @@ def append_report(path):
 
 if __name__ == '__main__':
     append_report(Path('report.txt'))
+
 
