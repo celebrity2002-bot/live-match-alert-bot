@@ -35,7 +35,7 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-28T15:10:33.630346+00:00",
-    "last_seen": "2026-12-28T15:15:55.772725+00:00"
+    "last_seen": "2026-12-28T15:20:33.926081+00:00"
    },
    "fb_1857590|1": {
     "id": "fb_1857590|1",
@@ -68,7 +68,73 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-28T15:10:33.894832+00:00",
-    "last_seen": "2026-12-28T15:15:55.772750+00:00"
+    "last_seen": "2026-12-28T15:20:34.176012+00:00"
+   },
+   "fb_1857596|2": {
+    "id": "fb_1857596|2",
+    "mid": "fb_1857596",
+    "match": "Al Mokawloon Al Arab - Abo Qir Semad",
+    "league": "Egypt Premier League",
+    "minute0": 20,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 42,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 20,
+     "xg": null,
+     "sot": 0,
+     "shots": 5,
+     "sot1": 0,
+     "sot2": 0,
+     "shots1": 4,
+     "shots2": 1,
+     "c1": 0,
+     "c2": 4,
+     "corners": 4,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-28T15:20:34.175964+00:00",
+    "last_seen": "2026-12-28T15:20:34.175980+00:00"
+   },
+   "fb_1857590|2": {
+    "id": "fb_1857590|2",
+    "mid": "fb_1857590",
+    "match": "El Gounah - Ghazl Al Mehalla",
+    "league": "Egypt Premier League",
+    "minute0": 20,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 2,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 20,
+     "xg": null,
+     "sot": 0,
+     "shots": 1,
+     "sot1": 0,
+     "sot2": 0,
+     "shots1": 1,
+     "shots2": 0,
+     "c1": 0,
+     "c2": 0,
+     "corners": 0,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-28T15:20:34.350157+00:00",
+    "last_seen": "2026-12-28T15:20:34.350176+00:00"
    }
   },
   "last_feat": {
@@ -1343,22 +1409,22 @@
     "rc": 0
    },
    "fb_1857596": {
-    "minute": 10,
+    "minute": 20,
     "xg": null,
     "sot": 0,
-    "shots": 1,
+    "shots": 5,
     "sot1": 0,
     "sot2": 0,
-    "shots1": 1,
-    "shots2": 0,
+    "shots1": 4,
+    "shots2": 1,
     "c1": 0,
-    "c2": 0,
-    "corners": 0,
+    "c2": 4,
+    "corners": 4,
     "yc": 1,
     "rc": 0
    },
    "fb_1857590": {
-    "minute": 10,
+    "minute": 20,
     "xg": null,
     "sot": 0,
     "shots": 1,
@@ -1501,8 +1567,8 @@
    "fb_1924286": 2,
    "fb_1811222": 6,
    "fb_1816510": 6,
-   "fb_1857596": 1,
-   "fb_1857590": 1
+   "fb_1857596": 2,
+   "fb_1857590": 2
   },
   "meta": {
    "fb_1821085": {
@@ -1734,10 +1800,10 @@
    "nodata": 1
   },
   "seen_ts": {
-   "fb_1857590": 1798470955.7727935,
-   "fb_1857596": 1798470955.7727935
+   "fb_1857590": 1798471234.3502212,
+   "fb_1857596": 1798471234.3502212
   },
-  "last_scan_utc": "2026-12-28T15:15:55.772505+00:00",
+  "last_scan_utc": "2026-12-28T15:20:33.925902+00:00",
   "last_scan_matches": 2
  }
 }
