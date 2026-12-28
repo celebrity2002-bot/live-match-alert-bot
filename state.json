@@ -4,39 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1857598|2": {
-    "id": "fb_1857598|2",
-    "mid": "fb_1857598",
-    "match": "Al Ahly - Al-Ittihad Alexandria",
-    "league": "Egypt Premier League",
-    "minute0": 20,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 13,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 20,
-     "xg": null,
-     "sot": 0,
-     "shots": 2,
-     "sot1": 0,
-     "sot2": 0,
-     "shots1": 1,
-     "shots2": 1,
-     "c1": 1,
-     "c2": 1,
-     "corners": 2,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-28T18:20:38.570549+00:00",
-    "last_seen": "2026-12-28T18:35:28.041667+00:00"
-   },
    "fb_1857598|3": {
     "id": "fb_1857598|3",
     "mid": "fb_1857598",
@@ -68,7 +35,7 @@
     "no_data": false,
     "pressure_side": "H",
     "created": "2026-12-28T18:30:53.367651+00:00",
-    "last_seen": "2026-12-28T18:35:28.041671+00:00"
+    "last_seen": "2026-12-28T18:40:35.671847+00:00"
    },
    "fb_1857593|3": {
     "id": "fb_1857593|3",
@@ -101,7 +68,73 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-28T18:30:53.628414+00:00",
-    "last_seen": "2026-12-28T18:35:28.043444+00:00"
+    "last_seen": "2026-12-28T18:40:35.904657+00:00"
+   },
+   "fb_1857598|4": {
+    "id": "fb_1857598|4",
+    "mid": "fb_1857598",
+    "match": "Al Ahly - Al-Ittihad Alexandria",
+    "league": "Egypt Premier League",
+    "minute0": 40,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 21,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 40,
+     "xg": null,
+     "sot": 0,
+     "shots": 6,
+     "sot1": 0,
+     "sot2": 0,
+     "shots1": 4,
+     "shots2": 2,
+     "c1": 4,
+     "c2": 2,
+     "corners": 6,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-28T18:40:35.904606+00:00",
+    "last_seen": "2026-12-28T18:40:35.904623+00:00"
+   },
+   "fb_1857593|4": {
+    "id": "fb_1857593|4",
+    "mid": "fb_1857593",
+    "match": "Olympic El Qanah FC - Petrojet",
+    "league": "Egypt Premier League",
+    "minute0": 40,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 26,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 40,
+     "xg": null,
+     "sot": 3,
+     "shots": 6,
+     "sot1": 0,
+     "sot2": 3,
+     "shots1": 0,
+     "shots2": 6,
+     "c1": 0,
+     "c2": 2,
+     "corners": 2,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2026-12-28T18:40:36.142601+00:00",
+    "last_seen": "2026-12-28T18:40:36.142617+00:00"
    }
   },
   "last_feat": {
@@ -1406,32 +1439,32 @@
     "rc": 0
    },
    "fb_1857598": {
-    "minute": 30,
+    "minute": 40,
     "xg": null,
     "sot": 0,
-    "shots": 5,
+    "shots": 6,
     "sot1": 0,
     "sot2": 0,
     "shots1": 4,
-    "shots2": 1,
+    "shots2": 2,
     "c1": 4,
-    "c2": 1,
-    "corners": 5,
+    "c2": 2,
+    "corners": 6,
     "yc": 0,
     "rc": 0
    },
    "fb_1857593": {
-    "minute": 30,
+    "minute": 40,
     "xg": null,
     "sot": 3,
-    "shots": 5,
+    "shots": 6,
     "sot1": 0,
     "sot2": 3,
     "shots1": 0,
-    "shots2": 5,
+    "shots2": 6,
     "c1": 0,
-    "c2": 1,
-    "corners": 1,
+    "c2": 2,
+    "corners": 2,
     "yc": 0,
     "rc": 0
    }
@@ -1566,8 +1599,8 @@
    "fb_1816510": 6,
    "fb_1857596": 6,
    "fb_1857590": 6,
-   "fb_1857598": 3,
-   "fb_1857593": 3
+   "fb_1857598": 4,
+   "fb_1857593": 4
   },
   "meta": {
    "fb_1821085": {
@@ -1726,7 +1759,7 @@
      "g": 64
     },
     "0-29": {
-     "n": 429,
+     "n": 430,
      "g": 141
     },
     "80+": {
@@ -1740,7 +1773,7 @@
      "g": 62
     },
     "2": {
-     "n": 172,
+     "n": 173,
      "g": 49
     },
     "3": {
@@ -1801,10 +1834,10 @@
   "seen_ts": {
    "fb_1857590": 1798476931.7149594,
    "fb_1857596": 1798476931.7149594,
-   "fb_1857593": 1798482928.0434568,
-   "fb_1857598": 1798482928.0434568
+   "fb_1857593": 1798483236.1426425,
+   "fb_1857598": 1798483236.1426425
   },
-  "last_scan_utc": "2026-12-28T18:35:28.041469+00:00",
+  "last_scan_utc": "2026-12-28T18:40:35.669869+00:00",
   "last_scan_matches": 2
  }
 }
