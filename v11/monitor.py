@@ -242,7 +242,14 @@ def run():
         research += '\n\n### ' + markets.report(v16)
     except Exception as exc:
         research += '\n::warning::V16 eksik ' + type(exc).__name__
-    ledger = dict(v16=v16,prematch15=prem,last=snap['created'],book=book,history12=history,paper14=tickets)
+    v17 = state.get('v17', {})
+    try:
+        from v11 import context17
+        v17 = context17.advance(v17,snap['feeds'],history.get('games',{}),now)
+        research += '\n\n### ' + context17.report(v17)
+    except Exception as exc:
+        research += '\n::warning::V17 eksik ' + type(exc).__name__
+    ledger = dict(v17=v17,v16=v16,prematch15=prem,last=snap['created'],book=book,history12=history,paper14=tickets)
     Path('ledger.json').write_text(json.dumps(ledger,ensure_ascii=False))
     report=dashboard(book,snap,now)
     try:
@@ -255,6 +262,7 @@ def run():
 
 if __name__=='__main__':
     run()
+
 
 
 
