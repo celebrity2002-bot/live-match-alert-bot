@@ -35,40 +35,7 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-28T19:10:35.614537+00:00",
-    "last_seen": "2026-12-28T19:15:35.707956+00:00"
-   },
-   "fb_1857598|5": {
-    "id": "fb_1857598|5",
-    "mid": "fb_1857598",
-    "match": "Al Ahly - Al-Ittihad Alexandria",
-    "league": "Egypt Premier League",
-    "minute0": 51,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 20,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 51,
-     "xg": null,
-     "sot": 2,
-     "shots": 8,
-     "sot1": 2,
-     "sot2": 0,
-     "shots1": 6,
-     "shots2": 2,
-     "c1": 4,
-     "c2": 2,
-     "corners": 6,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-28T19:15:35.707905+00:00",
-    "last_seen": "2026-12-28T19:15:35.707918+00:00"
+    "last_seen": "2026-12-28T19:20:38.809043+00:00"
    },
    "fb_1857593|5": {
     "id": "fb_1857593|5",
@@ -101,40 +68,7 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-28T19:15:35.918363+00:00",
-    "last_seen": "2026-12-28T19:15:35.918376+00:00"
-   },
-   "fb_1857598|4": {
-    "id": "fb_1857598|4",
-    "mid": "fb_1857598",
-    "match": "Al Ahly - Al-Ittihad Alexandria",
-    "league": "Egypt Premier League",
-    "minute0": 46,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 22,
-    "band": "0-29",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 46,
-     "xg": null,
-     "sot": 2,
-     "shots": 8,
-     "sot1": 2,
-     "sot2": 0,
-     "shots1": 6,
-     "shots2": 2,
-     "c1": 4,
-     "c2": 2,
-     "corners": 6,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-28T19:10:35.465385+00:00",
-    "last_seen": "2026-12-28T19:15:35.527876+00:00"
+    "last_seen": "2026-12-28T19:20:38.809048+00:00"
    }
   },
   "last_feat": {
@@ -1759,8 +1693,8 @@
      "g": 64
     },
     "0-29": {
-     "n": 431,
-     "g": 142
+     "n": 433,
+     "g": 144
     },
     "80+": {
      "n": 35,
@@ -1781,12 +1715,12 @@
      "g": 59
     },
     "4": {
-     "n": 180,
-     "g": 89
+     "n": 181,
+     "g": 90
     },
     "5": {
-     "n": 176,
-     "g": 75
+     "n": 177,
+     "g": 76
     },
     "6": {
      "n": 172,
@@ -1834,10 +1768,10 @@
   "seen_ts": {
    "fb_1857590": 1798476931.7149594,
    "fb_1857596": 1798476931.7149594,
-   "fb_1857593": 1798485335.918404,
-   "fb_1857598": 1798485335.918404
+   "fb_1857593": 1798485638.8090708,
+   "fb_1857598": 1798485638.8090708
   },
-  "last_scan_utc": "2026-12-28T19:15:35.527644+00:00",
+  "last_scan_utc": "2026-12-28T19:20:38.803631+00:00",
   "last_scan_matches": 2
  }
 }
