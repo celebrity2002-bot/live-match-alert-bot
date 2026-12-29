@@ -47,7 +47,9 @@ def report(now):
     data=json.loads(Path('previous/ledger.json').read_text())
     s=data['final18']
     final=now>=END
-    if not timedelta(0)<=now-parse(s['seen'])<=timedelta(hours=2) or final!=s['closed']:
+    seen=parse(s['seen'])
+    if (final!=s['closed'] or seen>now or (final and seen<END)
+            or (not final and now-seen>timedelta(hours=2))):
         raise ValueError('stale')
     lines=['V18 · SANAL · '+('SONUÇ' if final else f"Gün {(now-START).days+1}/30"),
            'ESPN/DraftKings · 1,60–2,00 · tek maç']

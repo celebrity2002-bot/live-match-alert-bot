@@ -79,7 +79,14 @@ if __name__ == '__main__':
     except Exception as exc:
         print('::warning::V18',type(exc).__name__)
         message = 'V18 · Güncel kayıt doğrulanamadı. Sonuç çıkarılamaz.'
-    Path('report.txt').write_text(message,encoding='utf8')
+    archive=message
+    if message and Path('previous/ledger.json').exists():
+        try:
+            trial=json.loads(Path('previous/ledger.json').read_text())['final18']
+            archive += '\n--- V18 JSON ---\n'+json.dumps(trial,ensure_ascii=False,indent=2)
+        except (ValueError, KeyError, OSError, TypeError):
+            print('::warning::V18 arşivi eksik')
+    Path('report.txt').write_text(archive,encoding='utf8')
     print(message or 'V18 dönem dışında')
 
 

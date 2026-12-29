@@ -51,8 +51,9 @@ def send(message):
 if __name__ == '__main__':
     import sys
     if sys.argv[1:] == ['--send']:
-        message=Path('report.txt').read_text().strip()
-        if message.startswith('V18'):
+        message=Path('report.txt').read_text().partition('\n--- V18 JSON ---\n')[0].strip()
+        if (datetime.now(timezone.utc).strftime('%Y-%m-%d') == '2027-01-29'
+                and message.startswith(('V18 · SANAL · SONUÇ', 'V18 · Güncel kayıt doğrulanamadı'))):
             send(message)
     else:
         day = (datetime.now(timezone.utc).date()-timedelta(days=1)).isoformat()

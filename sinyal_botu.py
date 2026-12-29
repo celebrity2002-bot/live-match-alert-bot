@@ -47,6 +47,8 @@ def env_num(name, default, cast=float):
 
 
 MODE = (os.getenv("BOT_MODE", "shadow") or "shadow").strip().lower()
+if os.getenv("GITHUB_EVENT_NAME") == "schedule":
+    MODE = "shadow"  # Scheduled Telegram delivery belongs to V7 only.
 WINDOW = env_num("WINDOW_MIN", 15, int)              # sonuç penceresi (dk)
 TOL = env_num("OBS_TOLERANCE_MIN", 3, int)           # gözlem gecikmesi toleransı (dk)
 SAMPLE_MIN = env_num("SAMPLE_MIN", 10, int)
