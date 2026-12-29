@@ -35,73 +35,7 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-29T15:40:52.562237+00:00",
-    "last_seen": "2026-12-29T16:05:32.213856+00:00"
-   },
-   "fb_1857594|4": {
-    "id": "fb_1857594|4",
-    "mid": "fb_1857594",
-    "match": "Wadi Degla FC - Asyut Petroleum",
-    "league": "Egypt Premier League",
-    "minute0": 40,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 26,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 40,
-     "xg": null,
-     "sot": 3,
-     "shots": 5,
-     "sot1": 2,
-     "sot2": 1,
-     "shots1": 3,
-     "shots2": 2,
-     "c1": 1,
-     "c2": 0,
-     "corners": 1,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-29T15:40:52.755493+00:00",
-    "last_seen": "2026-12-29T16:05:32.213877+00:00"
-   },
-   "fb_1901298|1": {
-    "id": "fb_1901298|1",
-    "mid": "fb_1901298",
-    "match": "Al-Ain - Ajman",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 11,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 26,
-    "band": "0-29",
-    "has_delta": false,
-    "is_signal": false,
-    "feat": {
-     "minute": 11,
-     "xg": null,
-     "sot": 0,
-     "shots": 2,
-     "sot1": 0,
-     "sot2": 0,
-     "shots1": 1,
-     "shots2": 1,
-     "c1": 2,
-     "c2": 1,
-     "corners": 3,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-29T15:55:29.058662+00:00",
-    "last_seen": "2026-12-29T16:05:32.213908+00:00"
+    "last_seen": "2026-12-29T16:10:59.496619+00:00"
    },
    "fb_1901298|2": {
     "id": "fb_1901298|2",
@@ -134,7 +68,40 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-29T16:05:32.434376+00:00",
-    "last_seen": "2026-12-29T16:05:32.434383+00:00"
+    "last_seen": "2026-12-29T16:10:59.683718+00:00"
+   },
+   "fb_1857594|5": {
+    "id": "fb_1857594|5",
+    "mid": "fb_1857594",
+    "match": "Wadi Degla FC - Asyut Petroleum",
+    "league": "Egypt Premier League",
+    "minute0": 50,
+    "total0": 2,
+    "home0": 1,
+    "away0": 1,
+    "pressure": 27,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 50,
+     "xg": null,
+     "sot": 4,
+     "shots": 7,
+     "sot1": 2,
+     "sot2": 2,
+     "shots1": 3,
+     "shots2": 4,
+     "c1": 1,
+     "c2": 0,
+     "corners": 1,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-29T16:10:59.682075+00:00",
+    "last_seen": "2026-12-29T16:10:59.682090+00:00"
    }
   },
   "last_feat": {
@@ -1454,18 +1421,18 @@
     "rc": 0
    },
    "fb_1857594": {
-    "minute": 40,
+    "minute": 50,
     "xg": null,
-    "sot": 3,
-    "shots": 5,
+    "sot": 4,
+    "shots": 7,
     "sot1": 2,
-    "sot2": 1,
+    "sot2": 2,
     "shots1": 3,
-    "shots2": 2,
+    "shots2": 4,
     "c1": 1,
     "c2": 0,
     "corners": 1,
-    "yc": 0,
+    "yc": 1,
     "rc": 0
    },
    "fb_1901298": {
@@ -1615,7 +1582,7 @@
    "fb_1901349": 6,
    "fb_1901295": 7,
    "fb_1857595": 4,
-   "fb_1857594": 4,
+   "fb_1857594": 5,
    "fb_1901298": 2
   },
   "meta": {
@@ -1775,8 +1742,8 @@
      "g": 65
     },
     "0-29": {
-     "n": 447,
-     "g": 147
+     "n": 449,
+     "g": 148
     },
     "80+": {
      "n": 35,
@@ -1785,7 +1752,7 @@
    },
    "minute": {
     "1": {
-     "n": 179,
+     "n": 180,
      "g": 63
     },
     "2": {
@@ -1797,8 +1764,8 @@
      "g": 60
     },
     "4": {
-     "n": 184,
-     "g": 92
+     "n": 185,
+     "g": 93
     },
     "5": {
      "n": 180,
@@ -1852,11 +1819,11 @@
    "fb_1918604": 1798554930.2212644,
    "fb_1901349": 1798555541.1128583,
    "fb_1901295": 1798555840.615854,
-   "fb_1857595": 1798560332.4343965,
-   "fb_1857594": 1798560332.4343965,
-   "fb_1901298": 1798560332.4343965
+   "fb_1857595": 1798560659.6837378,
+   "fb_1857594": 1798560659.6837378,
+   "fb_1901298": 1798560659.6837378
   },
-  "last_scan_utc": "2026-12-29T16:05:32.213660+00:00",
+  "last_scan_utc": "2026-12-29T16:10:59.496428+00:00",
   "last_scan_matches": 3
  }
 }
