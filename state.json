@@ -4,72 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1857595|6": {
-    "id": "fb_1857595|6",
-    "mid": "fb_1857595",
-    "match": "El Geish - Ceramica Cleopatra",
-    "league": "Egypt Premier League",
-    "minute0": 63,
-    "total0": 2,
-    "home0": 1,
-    "away0": 1,
-    "pressure": 13,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 63,
-     "xg": null,
-     "sot": 2,
-     "shots": 7,
-     "sot1": 1,
-     "sot2": 1,
-     "shots1": 3,
-     "shots2": 4,
-     "c1": 1,
-     "c2": 3,
-     "corners": 4,
-     "yc": 2,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "A",
-    "created": "2026-12-29T16:25:30.488159+00:00",
-    "last_seen": "2026-12-29T16:35:41.151383+00:00"
-   },
-   "fb_1857594|6": {
-    "id": "fb_1857594|6",
-    "mid": "fb_1857594",
-    "match": "Wadi Degla FC - Asyut Petroleum",
-    "league": "Egypt Premier League",
-    "minute0": 64,
-    "total0": 2,
-    "home0": 1,
-    "away0": 1,
-    "pressure": 15,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 64,
-     "xg": null,
-     "sot": 4,
-     "shots": 7,
-     "sot1": 2,
-     "sot2": 2,
-     "shots1": 3,
-     "shots2": 4,
-     "c1": 1,
-     "c2": 0,
-     "corners": 1,
-     "yc": 1,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-29T16:25:30.651112+00:00",
-    "last_seen": "2026-12-29T16:35:41.151398+00:00"
-   },
    "fb_1901298|4": {
     "id": "fb_1901298|4",
     "mid": "fb_1901298",
@@ -101,7 +35,7 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-29T16:25:30.780151+00:00",
-    "last_seen": "2026-12-29T16:35:41.151419+00:00"
+    "last_seen": "2026-12-29T16:40:33.710088+00:00"
    }
   },
   "last_feat": {
@@ -1742,7 +1676,7 @@
      "g": 65
     },
     "0-29": {
-     "n": 453,
+     "n": 455,
      "g": 149
     },
     "80+": {
@@ -1772,7 +1706,7 @@
      "g": 78
     },
     "6": {
-     "n": 176,
+     "n": 178,
      "g": 71
     },
     "7": {
@@ -1819,11 +1753,11 @@
    "fb_1918604": 1798554930.2212644,
    "fb_1901349": 1798555541.1128583,
    "fb_1901295": 1798555840.615854,
-   "fb_1857595": 1798562141.1514285,
-   "fb_1857594": 1798562141.1514285,
-   "fb_1901298": 1798562141.1514285
+   "fb_1857595": 1798562433.7100987,
+   "fb_1857594": 1798562433.7100987,
+   "fb_1901298": 1798562433.7100987
   },
-  "last_scan_utc": "2026-12-29T16:35:41.151210+00:00",
+  "last_scan_utc": "2026-12-29T16:40:33.706578+00:00",
   "last_scan_matches": 3
  }
 }
