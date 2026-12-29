@@ -1634,8 +1634,10 @@
    "void": 0,
    "nodata": 1
   },
-  "seen_ts": {},
-  "last_scan_utc": "2026-12-29T11:55:26.463695+00:00",
-  "last_scan_matches": 0
+  "seen_ts": {
+   "fb_1918597": 1798545654.2081943
+  },
+  "last_scan_utc": "2026-12-29T12:00:54.208011+00:00",
+  "last_scan_matches": 1
  }
 }
