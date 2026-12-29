@@ -4,39 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1901349|2": {
-    "id": "fb_1901349|2",
-    "mid": "fb_1901349",
-    "match": "Sharjah Cultural Club - Al-Nasr SC",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 21,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 31,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 21,
-     "xg": null,
-     "sot": 2,
-     "shots": 2,
-     "sot1": 1,
-     "sot2": 1,
-     "shots1": 1,
-     "shots2": 1,
-     "c1": 0,
-     "c2": 1,
-     "corners": 1,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-29T13:15:39.555662+00:00",
-    "last_seen": "2026-12-29T13:25:40.458559+00:00"
-   },
    "fb_1901295|2": {
     "id": "fb_1901295|2",
     "mid": "fb_1901295",
@@ -68,7 +35,7 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-29T13:20:38.058891+00:00",
-    "last_seen": "2026-12-29T13:25:40.660928+00:00"
+    "last_seen": "2026-12-29T13:30:53.538572+00:00"
    },
    "fb_1901349|3": {
     "id": "fb_1901349|3",
@@ -101,7 +68,40 @@
     "no_data": false,
     "pressure_side": "H",
     "created": "2026-12-29T13:25:40.659037+00:00",
-    "last_seen": "2026-12-29T13:25:40.659055+00:00"
+    "last_seen": "2026-12-29T13:30:53.538541+00:00"
+   },
+   "fb_1901295|3": {
+    "id": "fb_1901295|3",
+    "mid": "fb_1901295",
+    "match": "United FC - Khorfakkan",
+    "league": "United Arab Emirates Pro League",
+    "minute0": 35,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 29,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 35,
+     "xg": null,
+     "sot": 2,
+     "shots": 4,
+     "sot1": 2,
+     "sot2": 0,
+     "shots1": 3,
+     "shots2": 1,
+     "c1": 2,
+     "c2": 1,
+     "corners": 3,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2026-12-29T13:30:53.768493+00:00",
+    "last_seen": "2026-12-29T13:30:53.768507+00:00"
    }
   },
   "last_feat": {
@@ -1391,17 +1391,17 @@
     "rc": 0
    },
    "fb_1901295": {
-    "minute": 24,
+    "minute": 35,
     "xg": null,
-    "sot": 1,
-    "shots": 2,
-    "sot1": 1,
+    "sot": 2,
+    "shots": 4,
+    "sot1": 2,
     "sot2": 0,
-    "shots1": 1,
+    "shots1": 3,
     "shots2": 1,
-    "c1": 1,
+    "c1": 2,
     "c2": 1,
-    "corners": 2,
+    "corners": 3,
     "yc": 0,
     "rc": 0
    }
@@ -1535,7 +1535,7 @@
    "fb_1811222": 6,
    "fb_1816510": 6,
    "fb_1901349": 3,
-   "fb_1901295": 2
+   "fb_1901295": 3
   },
   "meta": {
    "fb_1821085": {
@@ -1686,7 +1686,7 @@
      "g": 22
     },
     "30-49": {
-     "n": 416,
+     "n": 417,
      "g": 179
     },
     "50-64": {
@@ -1708,7 +1708,7 @@
      "g": 63
     },
     "2": {
-     "n": 173,
+     "n": 174,
      "g": 49
     },
     "3": {
@@ -1767,12 +1767,12 @@
    "nodata": 1
   },
   "seen_ts": {
-   "fb_1918597": 1798550740.660947,
-   "fb_1918604": 1798550740.660947,
-   "fb_1901349": 1798550740.660947,
-   "fb_1901295": 1798550740.660947
+   "fb_1918597": 1798551053.7685223,
+   "fb_1918604": 1798551053.7685223,
+   "fb_1901349": 1798551053.7685223,
+   "fb_1901295": 1798551053.7685223
   },
-  "last_scan_utc": "2026-12-29T13:25:40.084020+00:00",
+  "last_scan_utc": "2026-12-29T13:30:53.090269+00:00",
   "last_scan_matches": 4
  }
 }
