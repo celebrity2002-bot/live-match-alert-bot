@@ -250,6 +250,12 @@ def run():
     except Exception as exc:
         research += '\n::warning::V17 eksik ' + type(exc).__name__
     ledger = dict(v17=v17,v16=v16,prematch15=prem,last=snap['created'],book=book,history12=history,paper14=tickets)
+    try:
+        from v11.final18 import advance as final_advance
+        ledger['final18']=final_advance(state.get('final18',{}),ledger,now)
+    except Exception as exc:
+        ledger['final18']=state.get('final18',{})
+        print('::warning::V18 eksik',type(exc).__name__)
     Path('ledger.json').write_text(json.dumps(ledger,ensure_ascii=False))
     report=dashboard(book,snap,now)
     try:

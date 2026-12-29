@@ -51,7 +51,9 @@ def send(message):
 if __name__ == '__main__':
     import sys
     if sys.argv[1:] == ['--send']:
-        send(Path('report.txt').read_text())
+        message=Path('report.txt').read_text().strip()
+        if message.startswith('V18'):
+            send(message)
     else:
         day = (datetime.now(timezone.utc).date()-timedelta(days=1)).isoformat()
         try:

@@ -534,6 +534,8 @@ def summary(state):
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "run"
     state = load_state()
+    if cmd == "summary" and os.getenv("GITHUB_EVENT_NAME") == "schedule":
+        return  # Daily summary handled by V7 only
     if cmd == "summary":
         summary(state)
     elif cmd == "test":

@@ -73,7 +73,14 @@ def append_report(path):
 
 
 if __name__ == '__main__':
-    append_report(Path('report.txt'))
+    from v11.final18 import report
+    try:
+        message = report(datetime.now(timezone.utc))
+    except Exception as exc:
+        print('::warning::V18',type(exc).__name__)
+        message = 'V18 · Güncel kayıt doğrulanamadı. Sonuç çıkarılamaz.'
+    Path('report.txt').write_text(message,encoding='utf8')
+    print(message or 'V18 dönem dışında')
 
 
 
