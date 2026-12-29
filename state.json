@@ -35,40 +35,7 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-29T16:10:59.682075+00:00",
-    "last_seen": "2026-12-29T16:20:35.871594+00:00"
-   },
-   "fb_1857595|5": {
-    "id": "fb_1857595|5",
-    "mid": "fb_1857595",
-    "match": "El Geish - Ceramica Cleopatra",
-    "league": "Egypt Premier League",
-    "minute0": 53,
-    "total0": 1,
-    "home0": 1,
-    "away0": 0,
-    "pressure": 36,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 53,
-     "xg": null,
-     "sot": 4,
-     "shots": 9,
-     "sot1": 2,
-     "sot2": 2,
-     "shots1": 4,
-     "shots2": 5,
-     "c1": 1,
-     "c2": 3,
-     "corners": 4,
-     "yc": 2,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-29T16:15:35.681175+00:00",
-    "last_seen": "2026-12-29T16:20:35.871572+00:00"
+    "last_seen": "2026-12-29T16:25:30.488207+00:00"
    },
    "fb_1901298|3": {
     "id": "fb_1901298|3",
@@ -101,7 +68,106 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2026-12-29T16:15:35.900556+00:00",
-    "last_seen": "2026-12-29T16:20:35.874396+00:00"
+    "last_seen": "2026-12-29T16:25:30.651178+00:00"
+   },
+   "fb_1857595|6": {
+    "id": "fb_1857595|6",
+    "mid": "fb_1857595",
+    "match": "El Geish - Ceramica Cleopatra",
+    "league": "Egypt Premier League",
+    "minute0": 63,
+    "total0": 2,
+    "home0": 1,
+    "away0": 1,
+    "pressure": 13,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 63,
+     "xg": null,
+     "sot": 2,
+     "shots": 7,
+     "sot1": 1,
+     "sot2": 1,
+     "shots1": 3,
+     "shots2": 4,
+     "c1": 1,
+     "c2": 3,
+     "corners": 4,
+     "yc": 2,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2026-12-29T16:25:30.488159+00:00",
+    "last_seen": "2026-12-29T16:25:30.488172+00:00"
+   },
+   "fb_1857594|6": {
+    "id": "fb_1857594|6",
+    "mid": "fb_1857594",
+    "match": "Wadi Degla FC - Asyut Petroleum",
+    "league": "Egypt Premier League",
+    "minute0": 64,
+    "total0": 2,
+    "home0": 1,
+    "away0": 1,
+    "pressure": 15,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 64,
+     "xg": null,
+     "sot": 4,
+     "shots": 7,
+     "sot1": 2,
+     "sot2": 2,
+     "shots1": 3,
+     "shots2": 4,
+     "c1": 1,
+     "c2": 0,
+     "corners": 1,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-29T16:25:30.651112+00:00",
+    "last_seen": "2026-12-29T16:25:30.651126+00:00"
+   },
+   "fb_1901298|4": {
+    "id": "fb_1901298|4",
+    "mid": "fb_1901298",
+    "match": "Al-Ain - Ajman",
+    "league": "United Arab Emirates Pro League",
+    "minute0": 41,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 28,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 41,
+     "xg": null,
+     "sot": 0,
+     "shots": 7,
+     "sot1": 0,
+     "sot2": 0,
+     "shots1": 1,
+     "shots2": 6,
+     "c1": 3,
+     "c2": 4,
+     "corners": 7,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2026-12-29T16:25:30.780151+00:00",
+    "last_seen": "2026-12-29T16:25:30.780163+00:00"
    }
   },
   "last_feat": {
@@ -1406,14 +1472,14 @@
     "rc": 0
    },
    "fb_1857595": {
-    "minute": 53,
+    "minute": 63,
     "xg": null,
-    "sot": 4,
-    "shots": 9,
-    "sot1": 2,
-    "sot2": 2,
-    "shots1": 4,
-    "shots2": 5,
+    "sot": 2,
+    "shots": 7,
+    "sot1": 1,
+    "sot2": 1,
+    "shots1": 3,
+    "shots2": 4,
     "c1": 1,
     "c2": 3,
     "corners": 4,
@@ -1421,7 +1487,7 @@
     "rc": 0
    },
    "fb_1857594": {
-    "minute": 50,
+    "minute": 64,
     "xg": null,
     "sot": 4,
     "shots": 7,
@@ -1436,17 +1502,17 @@
     "rc": 0
    },
    "fb_1901298": {
-    "minute": 32,
+    "minute": 41,
     "xg": null,
     "sot": 0,
-    "shots": 4,
+    "shots": 7,
     "sot1": 0,
     "sot2": 0,
     "shots1": 1,
-    "shots2": 3,
-    "c1": 2,
+    "shots2": 6,
+    "c1": 3,
     "c2": 4,
-    "corners": 6,
+    "corners": 7,
     "yc": 1,
     "rc": 0
    }
@@ -1581,9 +1647,9 @@
    "fb_1816510": 6,
    "fb_1901349": 6,
    "fb_1901295": 7,
-   "fb_1857595": 5,
-   "fb_1857594": 5,
-   "fb_1901298": 3
+   "fb_1857595": 6,
+   "fb_1857594": 6,
+   "fb_1901298": 4
   },
   "meta": {
    "fb_1821085": {
@@ -1734,8 +1800,8 @@
      "g": 22
     },
     "30-49": {
-     "n": 422,
-     "g": 182
+     "n": 423,
+     "g": 183
     },
     "50-64": {
      "n": 148,
@@ -1768,8 +1834,8 @@
      "g": 94
     },
     "5": {
-     "n": 180,
-     "g": 77
+     "n": 181,
+     "g": 78
     },
     "6": {
      "n": 176,
@@ -1819,11 +1885,11 @@
    "fb_1918604": 1798554930.2212644,
    "fb_1901349": 1798555541.1128583,
    "fb_1901295": 1798555840.615854,
-   "fb_1857595": 1798561235.8744144,
-   "fb_1857594": 1798561235.8744144,
-   "fb_1901298": 1798561235.8744144
+   "fb_1857595": 1798561530.7801793,
+   "fb_1857594": 1798561530.7801793,
+   "fb_1901298": 1798561530.7801793
   },
-  "last_scan_utc": "2026-12-29T16:20:35.871387+00:00",
+  "last_scan_utc": "2026-12-29T16:25:30.299033+00:00",
   "last_scan_matches": 3
  }
 }
