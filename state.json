@@ -4,39 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1857595|4": {
-    "id": "fb_1857595|4",
-    "mid": "fb_1857595",
-    "match": "El Geish - Ceramica Cleopatra",
-    "league": "Egypt Premier League",
-    "minute0": 41,
-    "total0": 0,
-    "home0": 0,
-    "away0": 0,
-    "pressure": 25,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 41,
-     "xg": null,
-     "sot": 2,
-     "shots": 7,
-     "sot1": 1,
-     "sot2": 1,
-     "shots1": 3,
-     "shots2": 4,
-     "c1": 1,
-     "c2": 2,
-     "corners": 3,
-     "yc": 2,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-29T15:40:52.562237+00:00",
-    "last_seen": "2026-12-29T16:10:59.496619+00:00"
-   },
    "fb_1901298|2": {
     "id": "fb_1901298|2",
     "mid": "fb_1901298",
@@ -68,7 +35,7 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-29T16:05:32.434376+00:00",
-    "last_seen": "2026-12-29T16:10:59.683718+00:00"
+    "last_seen": "2026-12-29T16:15:35.681252+00:00"
    },
    "fb_1857594|5": {
     "id": "fb_1857594|5",
@@ -101,7 +68,73 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2026-12-29T16:10:59.682075+00:00",
-    "last_seen": "2026-12-29T16:10:59.682090+00:00"
+    "last_seen": "2026-12-29T16:15:35.681218+00:00"
+   },
+   "fb_1857595|5": {
+    "id": "fb_1857595|5",
+    "mid": "fb_1857595",
+    "match": "El Geish - Ceramica Cleopatra",
+    "league": "Egypt Premier League",
+    "minute0": 53,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 36,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 53,
+     "xg": null,
+     "sot": 4,
+     "shots": 9,
+     "sot1": 2,
+     "sot2": 2,
+     "shots1": 4,
+     "shots2": 5,
+     "c1": 1,
+     "c2": 3,
+     "corners": 4,
+     "yc": 2,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "E",
+    "created": "2026-12-29T16:15:35.681175+00:00",
+    "last_seen": "2026-12-29T16:15:35.681188+00:00"
+   },
+   "fb_1901298|3": {
+    "id": "fb_1901298|3",
+    "mid": "fb_1901298",
+    "match": "Al-Ain - Ajman",
+    "league": "United Arab Emirates Pro League",
+    "minute0": 32,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 27,
+    "band": "0-29",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 32,
+     "xg": null,
+     "sot": 0,
+     "shots": 4,
+     "sot1": 0,
+     "sot2": 0,
+     "shots1": 1,
+     "shots2": 3,
+     "c1": 2,
+     "c2": 4,
+     "corners": 6,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2026-12-29T16:15:35.900556+00:00",
+    "last_seen": "2026-12-29T16:15:35.900571+00:00"
    }
   },
   "last_feat": {
@@ -1406,17 +1439,17 @@
     "rc": 0
    },
    "fb_1857595": {
-    "minute": 41,
+    "minute": 53,
     "xg": null,
-    "sot": 2,
-    "shots": 7,
-    "sot1": 1,
-    "sot2": 1,
-    "shots1": 3,
-    "shots2": 4,
+    "sot": 4,
+    "shots": 9,
+    "sot1": 2,
+    "sot2": 2,
+    "shots1": 4,
+    "shots2": 5,
     "c1": 1,
-    "c2": 2,
-    "corners": 3,
+    "c2": 3,
+    "corners": 4,
     "yc": 2,
     "rc": 0
    },
@@ -1436,17 +1469,17 @@
     "rc": 0
    },
    "fb_1901298": {
-    "minute": 21,
+    "minute": 32,
     "xg": null,
     "sot": 0,
-    "shots": 2,
+    "shots": 4,
     "sot1": 0,
     "sot2": 0,
     "shots1": 1,
-    "shots2": 1,
+    "shots2": 3,
     "c1": 2,
-    "c2": 2,
-    "corners": 4,
+    "c2": 4,
+    "corners": 6,
     "yc": 1,
     "rc": 0
    }
@@ -1581,9 +1614,9 @@
    "fb_1816510": 6,
    "fb_1901349": 6,
    "fb_1901295": 7,
-   "fb_1857595": 4,
+   "fb_1857595": 5,
    "fb_1857594": 5,
-   "fb_1901298": 2
+   "fb_1901298": 3
   },
   "meta": {
    "fb_1821085": {
@@ -1742,8 +1775,8 @@
      "g": 65
     },
     "0-29": {
-     "n": 449,
-     "g": 148
+     "n": 450,
+     "g": 149
     },
     "80+": {
      "n": 35,
@@ -1764,8 +1797,8 @@
      "g": 60
     },
     "4": {
-     "n": 185,
-     "g": 93
+     "n": 186,
+     "g": 94
     },
     "5": {
      "n": 180,
@@ -1819,11 +1852,11 @@
    "fb_1918604": 1798554930.2212644,
    "fb_1901349": 1798555541.1128583,
    "fb_1901295": 1798555840.615854,
-   "fb_1857595": 1798560659.6837378,
-   "fb_1857594": 1798560659.6837378,
-   "fb_1901298": 1798560659.6837378
+   "fb_1857595": 1798560935.900587,
+   "fb_1857594": 1798560935.900587,
+   "fb_1901298": 1798560935.900587
   },
-  "last_scan_utc": "2026-12-29T16:10:59.496428+00:00",
+  "last_scan_utc": "2026-12-29T16:15:35.501852+00:00",
   "last_scan_matches": 3
  }
 }
