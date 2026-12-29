@@ -10,7 +10,7 @@ parse = datetime.fromisoformat
 def advance(previous, state, now):
     if now < START or previous.get('closed'):
         return previous
-    rows = previous.get('rows', {})
+    rows = {k:dict(v) for k,v in previous.get('rows', {}).items()}
     gap = previous.get('gap', False) or (not previous and now > START + timedelta(hours=2))
     if previous and now - parse(previous['seen']) > timedelta(hours=2):
         gap = True
@@ -28,7 +28,8 @@ def advance(previous, state, now):
         if uid not in rows:
             if now>=END or now>=parse(t['start']) or 'result' in t or t.get('void'):
                 continue
-            rows[uid]=dict(key=key,src=src,at=t['at'],start=t['start'],teams=t['teams'],
+            quote=t.get('quotes',{}).get(t.get('kind'))
+            rows[uid]=dict(recorded=now.isoformat(),line=quote[0] if quote else None,key=key,src=src,at=t['at'],start=t['start'],teams=t['teams'],
                 price=t['price'],pick=t['pick'],kind=t.get('kind','ML'))
         r=rows[uid]
         if (src,key)!=(r['src'],r['key']) or 'win' in r or r.get('void'):
@@ -38,7 +39,7 @@ def advance(previous, state, now):
         elif t.get('void'):
             r['void']=True
         elif now<END and now>parse(r['start']) and t.get('result') is not None:
-            r['win']=t['pick']==t['result']
+            r.update(win=t['pick']==t['result'],result=t['result'],settled=now.isoformat())
     return dict(rows=rows,seen=now.isoformat(),gap=gap,closed=now>=END)
 
 def report(now):

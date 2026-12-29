@@ -252,7 +252,10 @@ def run():
     ledger = dict(v17=v17,v16=v16,prematch15=prem,last=snap['created'],book=book,history12=history,paper14=tickets)
     try:
         from v11.final18 import advance as final_advance
-        ledger['final18']=final_advance(state.get('final18',{}),ledger,now)
+        # Snapshot creation precedes the individual price receipts.
+        from datetime import timezone
+        recorded=datetime.now(timezone.utc)
+        ledger['final18']=final_advance(state.get('final18',{}),ledger,recorded)
     except Exception as exc:
         ledger['final18']=state.get('final18',{})
         print('::warning::V18 eksik',type(exc).__name__)
