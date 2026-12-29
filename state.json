@@ -3,41 +3,7 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {
-   "fb_1901295|7": {
-    "id": "fb_1901295|7",
-    "mid": "fb_1901295",
-    "match": "United FC - Khorfakkan",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 70,
-    "total0": 1,
-    "home0": 0,
-    "away0": 1,
-    "pressure": 26,
-    "band": "0-29",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 70,
-     "xg": null,
-     "sot": 3,
-     "shots": 9,
-     "sot1": 2,
-     "sot2": 1,
-     "shots1": 7,
-     "shots2": 2,
-     "c1": 5,
-     "c2": 4,
-     "corners": 9,
-     "yc": 2,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2026-12-29T14:25:32.139660+00:00",
-    "last_seen": "2026-12-29T14:35:30.221238+00:00"
-   }
-  },
+  "pending": {},
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1628,7 +1594,7 @@
      "g": 65
     },
     "0-29": {
-     "n": 442,
+     "n": 443,
      "g": 147
     },
     "80+": {
@@ -1662,7 +1628,7 @@
      "g": 71
     },
     "7": {
-     "n": 30,
+     "n": 31,
      "g": 15
     }
    },
@@ -1703,10 +1669,10 @@
   "seen_ts": {
    "fb_1918597": 1798552857.698507,
    "fb_1918604": 1798554930.2212644,
-   "fb_1901349": 1798554930.2212644,
-   "fb_1901295": 1798554930.2212644
+   "fb_1901349": 1798555233.5983918,
+   "fb_1901295": 1798555233.5983918
   },
-  "last_scan_utc": "2026-12-29T14:35:29.980739+00:00",
-  "last_scan_matches": 3
+  "last_scan_utc": "2026-12-29T14:40:33.596543+00:00",
+  "last_scan_matches": 2
  }
 }
