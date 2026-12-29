@@ -3,7 +3,41 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {},
+  "pending": {
+   "fb_1901349|1": {
+    "id": "fb_1901349|1",
+    "mid": "fb_1901349",
+    "match": "Sharjah Cultural Club - Al-Nasr SC",
+    "league": "United Arab Emirates Pro League",
+    "minute0": 11,
+    "total0": 0,
+    "home0": 0,
+    "away0": 0,
+    "pressure": 18,
+    "band": "0-29",
+    "has_delta": false,
+    "is_signal": false,
+    "feat": {
+     "minute": 11,
+     "xg": null,
+     "sot": 1,
+     "shots": 1,
+     "sot1": 0,
+     "sot2": 1,
+     "shots1": 0,
+     "shots2": 1,
+     "c1": 0,
+     "c2": 0,
+     "corners": 0,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2026-12-29T13:05:30.797032+00:00",
+    "last_seen": "2026-12-29T13:05:30.797050+00:00"
+   }
+  },
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1274,6 +1308,21 @@
     "corners": 9,
     "yc": 2,
     "rc": 0
+   },
+   "fb_1901349": {
+    "minute": 11,
+    "xg": null,
+    "sot": 1,
+    "shots": 1,
+    "sot1": 0,
+    "sot2": 1,
+    "shots1": 0,
+    "shots2": 1,
+    "c1": 0,
+    "c2": 0,
+    "corners": 0,
+    "yc": 0,
+    "rc": 0
    }
   },
   "last_bucket": {
@@ -1403,7 +1452,8 @@
    "fb_1810799": 6,
    "fb_1924286": 2,
    "fb_1811222": 6,
-   "fb_1816510": 6
+   "fb_1816510": 6,
+   "fb_1901349": 1
   },
   "meta": {
    "fb_1821085": {
@@ -1635,12 +1685,12 @@
    "nodata": 1
   },
   "seen_ts": {
-   "fb_1918597": 1798549253.2715333,
-   "fb_1918604": 1798549253.2715333,
-   "fb_1901349": 1798549253.2715333,
-   "fb_1901295": 1798549253.2715333
+   "fb_1918597": 1798549530.7970974,
+   "fb_1918604": 1798549530.7970974,
+   "fb_1901349": 1798549530.7970974,
+   "fb_1901295": 1798549530.7970974
   },
-  "last_scan_utc": "2026-12-29T13:00:53.050947+00:00",
+  "last_scan_utc": "2026-12-29T13:05:30.343177+00:00",
   "last_scan_matches": 4
  }
 }
