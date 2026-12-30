@@ -4,39 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1901296|2": {
-    "id": "fb_1901296|2",
-    "mid": "fb_1901296",
-    "match": "Shabab Al-Ahli Dubai FC - Al Ittihad Kalba",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 21,
-    "total0": 2,
-    "home0": 1,
-    "away0": 1,
-    "pressure": 76,
-    "band": "65-79",
-    "has_delta": true,
-    "is_signal": true,
-    "feat": {
-     "minute": 21,
-     "xg": null,
-     "sot": 5,
-     "shots": 6,
-     "sot1": 3,
-     "sot2": 2,
-     "shots1": 3,
-     "shots2": 3,
-     "c1": 1,
-     "c2": 1,
-     "corners": 2,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-30T13:15:36.561031+00:00",
-    "last_seen": "2026-12-30T13:25:45.340664+00:00"
-   },
    "fb_1901347|3": {
     "id": "fb_1901347|3",
     "mid": "fb_1901347",
@@ -68,40 +35,7 @@
     "no_data": false,
     "pressure_side": "H",
     "created": "2026-12-30T13:25:45.340611+00:00",
-    "last_seen": "2026-12-30T13:25:45.340628+00:00"
-   },
-   "fb_1901296|3": {
-    "id": "fb_1901296|3",
-    "mid": "fb_1901296",
-    "match": "Shabab Al-Ahli Dubai FC - Al Ittihad Kalba",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 31,
-    "total0": 2,
-    "home0": 1,
-    "away0": 1,
-    "pressure": 43,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 31,
-     "xg": null,
-     "sot": 5,
-     "shots": 6,
-     "sot1": 3,
-     "sot2": 2,
-     "shots1": 3,
-     "shots2": 3,
-     "c1": 1,
-     "c2": 2,
-     "corners": 3,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-30T13:25:45.451159+00:00",
-    "last_seen": "2026-12-30T13:25:45.451177+00:00"
+    "last_seen": "2026-12-30T13:30:47.686916+00:00"
    }
   },
   "last_feat": {
@@ -1686,12 +1620,12 @@
   "stats": {
    "band": {
     "65-79": {
-     "n": 61,
-     "g": 23
+     "n": 62,
+     "g": 24
     },
     "30-49": {
-     "n": 453,
-     "g": 194
+     "n": 454,
+     "g": 195
     },
     "50-64": {
      "n": 152,
@@ -1712,12 +1646,12 @@
      "g": 65
     },
     "2": {
-     "n": 188,
-     "g": 52
+     "n": 189,
+     "g": 53
     },
     "3": {
-     "n": 191,
-     "g": 64
+     "n": 192,
+     "g": 65
     },
     "4": {
      "n": 195,
@@ -1737,8 +1671,8 @@
     }
    },
    "signal": {
-    "n": 62,
-    "g": 21
+    "n": 63,
+    "g": 22
    },
    "signal_min": {
     "1": {
@@ -1750,8 +1684,8 @@
      "g": 5
     },
     "2": {
-     "n": 13,
-     "g": 2
+     "n": 14,
+     "g": 3
     },
     "4": {
      "n": 10,
@@ -1775,10 +1709,10 @@
    "nodata": 1
   },
   "seen_ts": {
-   "fb_1901347": 1798637145.4511921,
-   "fb_1901296": 1798637145.4511921
+   "fb_1901347": 1798637447.6904867,
+   "fb_1901296": 1798637447.6904867
   },
-  "last_scan_utc": "2026-12-30T13:25:45.225471+00:00",
+  "last_scan_utc": "2026-12-30T13:30:47.686697+00:00",
   "last_scan_matches": 2
  }
 }
