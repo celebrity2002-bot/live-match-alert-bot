@@ -4,72 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1901347|5": {
-    "id": "fb_1901347|5",
-    "mid": "fb_1901347",
-    "match": "Al-Wahda - Hatta",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 52,
-    "total0": 2,
-    "home0": 2,
-    "away0": 0,
-    "pressure": 46,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 52,
-     "xg": null,
-     "sot": 5,
-     "shots": 8,
-     "sot1": 3,
-     "sot2": 2,
-     "shots1": 5,
-     "shots2": 3,
-     "c1": 3,
-     "c2": 4,
-     "corners": 7,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-30T14:05:32.393150+00:00",
-    "last_seen": "2026-12-30T14:15:37.097399+00:00"
-   },
-   "fb_1901296|5": {
-    "id": "fb_1901296|5",
-    "mid": "fb_1901296",
-    "match": "Shabab Al-Ahli Dubai FC - Al Ittihad Kalba",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 51,
-    "total0": 2,
-    "home0": 1,
-    "away0": 1,
-    "pressure": 37,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 51,
-     "xg": null,
-     "sot": 5,
-     "shots": 10,
-     "sot1": 3,
-     "sot2": 2,
-     "shots1": 5,
-     "shots2": 5,
-     "c1": 2,
-     "c2": 3,
-     "corners": 5,
-     "yc": 2,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-30T14:05:32.625203+00:00",
-    "last_seen": "2026-12-30T14:15:37.241718+00:00"
-   },
    "fb_1901347|6": {
     "id": "fb_1901347|6",
     "mid": "fb_1901347",
@@ -101,40 +35,7 @@
     "no_data": false,
     "pressure_side": "H",
     "created": "2026-12-30T14:15:37.241664+00:00",
-    "last_seen": "2026-12-30T14:15:37.241678+00:00"
-   },
-   "fb_1901296|6": {
-    "id": "fb_1901296|6",
-    "mid": "fb_1901296",
-    "match": "Shabab Al-Ahli Dubai FC - Al Ittihad Kalba",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 61,
-    "total0": 2,
-    "home0": 1,
-    "away0": 1,
-    "pressure": 52,
-    "band": "50-64",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 61,
-     "xg": null,
-     "sot": 6,
-     "shots": 13,
-     "sot1": 3,
-     "sot2": 3,
-     "shots1": 5,
-     "shots2": 8,
-     "c1": 4,
-     "c2": 4,
-     "corners": 8,
-     "yc": 2,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2026-12-30T14:15:37.425268+00:00",
-    "last_seen": "2026-12-30T14:15:37.425284+00:00"
+    "last_seen": "2026-12-30T14:20:34.534461+00:00"
    }
   },
   "last_feat": {
@@ -1723,12 +1624,12 @@
      "g": 24
     },
     "30-49": {
-     "n": 457,
-     "g": 196
+     "n": 459,
+     "g": 197
     },
     "50-64": {
-     "n": 152,
-     "g": 66
+     "n": 153,
+     "g": 67
     },
     "0-29": {
      "n": 476,
@@ -1757,12 +1658,12 @@
      "g": 96
     },
     "5": {
-     "n": 192,
-     "g": 82
+     "n": 194,
+     "g": 83
     },
     "6": {
-     "n": 188,
-     "g": 73
+     "n": 189,
+     "g": 74
     },
     "7": {
      "n": 34,
@@ -1808,10 +1709,10 @@
    "nodata": 1
   },
   "seen_ts": {
-   "fb_1901347": 1798640137.4253,
-   "fb_1901296": 1798640137.4253
+   "fb_1901347": 1798640434.5388145,
+   "fb_1901296": 1798640434.5388145
   },
-  "last_scan_utc": "2026-12-30T14:15:37.097090+00:00",
+  "last_scan_utc": "2026-12-30T14:20:34.531632+00:00",
   "last_scan_matches": 2
  }
 }
