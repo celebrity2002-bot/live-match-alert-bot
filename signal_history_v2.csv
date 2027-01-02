@@ -1306,3 +1306,7 @@ date,match,league,minute0,score0,pressure,band,is_signal,xg,sot,shots,corners,yc
 2027-01-02 14:20,United FC - Al-Ain,United Arab Emirates Pro League,51,2-1,44,30-49,0,,4,11,6,1,0,1,lost,,0,H,,
 2027-01-02 14:25,Fiorentina - Lazio,Italy Serie A,14,2-0,80,80+,1,0.74,2,3,2,0,0,0,won,24,0,H,A,
 2027-01-02 14:25,Al-Dhafra - Ajman,United Arab Emirates Pro League,54,1-1,46,30-49,0,,4,10,13,0,0,1,won,64,0,E,A,
+2027-01-02 14:30,Torino - Venezia,Italy Serie A,14,1-0,86,80+,1,0.80,3,5,1,0,0,0,won,29,0,A,A,
+2027-01-02 14:30,Torino - Venezia,Italy Serie A,24,1-0,54,50-64,0,0.89,3,5,1,0,0,1,won,29,0,A,A,
+2027-01-02 14:30,Al-Dhafra - Ajman,United Arab Emirates Pro League,64,1-2,39,30-49,0,,5,11,13,0,0,1,won,69,0,A,A,
+2027-01-02 14:30,United FC - Al-Ain,United Arab Emirates Pro League,62,2-1,42,30-49,0,,4,14,9,1,0,1,lost,,0,E,,
