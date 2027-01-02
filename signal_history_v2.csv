@@ -1315,3 +1315,7 @@ date,match,league,minute0,score0,pressure,band,is_signal,xg,sot,shots,corners,yc
 2027-01-02 15:15,Fiorentina - Lazio,Italy Serie A,34,2-1,100,80+,1,2.23,4,9,5,1,0,1,unknown,54,0,H,H,late_obs
 2027-01-02 15:15,Fiorentina - Lazio,Italy Serie A,44,2-1,80,80+,0,2.33,4,10,6,2,0,1,won,54,0,H,H,
 2027-01-02 15:20,Torino - Venezia,Italy Serie A,44,1-1,82,80+,0,1.90,6,10,4,3,0,1,lost,,0,A,,
+2027-01-02 15:25,Arsenal - Ipswich Town,England Premier League,11,0-0,12,0-29,0,0.04,1,2,0,0,0,0,lost,,0,E,,
+2027-01-02 15:25,Brentford - Crystal Palace,England Premier League,10,0-1,100,80+,1,1.06,1,2,1,0,0,0,lost,,0,A,,
+2027-01-02 15:25,Liverpool - Coventry City,England Premier League,11,0-0,14,0-29,0,0.06,1,1,0,0,0,0,lost,,0,H,,
+2027-01-02 15:25,Nottingham Forest - Fulham,England Premier League,10,0-0,47,30-49,0,0.20,2,3,1,0,0,0,lost,,0,H,,
