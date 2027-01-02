@@ -1314,3 +1314,4 @@ date,match,league,minute0,score0,pressure,band,is_signal,xg,sot,shots,corners,yc
 2027-01-02 15:10,Torino - Venezia,Italy Serie A,34,1-1,66,65-79,1,1.09,4,7,3,0,0,1,lost,,0,A,,
 2027-01-02 15:15,Fiorentina - Lazio,Italy Serie A,34,2-1,100,80+,1,2.23,4,9,5,1,0,1,unknown,54,0,H,H,late_obs
 2027-01-02 15:15,Fiorentina - Lazio,Italy Serie A,44,2-1,80,80+,0,2.33,4,10,6,2,0,1,won,54,0,H,H,
+2027-01-02 15:20,Torino - Venezia,Italy Serie A,44,1-1,82,80+,0,1.90,6,10,4,3,0,1,lost,,0,A,,
