@@ -4,39 +4,6 @@
  "bankroll": 2000.0,
  "v6": {
   "pending": {
-   "fb_1785492|1": {
-    "id": "fb_1785492|1",
-    "mid": "fb_1785492",
-    "match": "Fiorentina - Lazio",
-    "league": "Italy Serie A",
-    "minute0": 14,
-    "total0": 2,
-    "home0": 2,
-    "away0": 0,
-    "pressure": 80,
-    "band": "80+",
-    "has_delta": false,
-    "is_signal": true,
-    "feat": {
-     "minute": 14,
-     "xg": 0.74,
-     "sot": 2,
-     "shots": 3,
-     "sot1": 2,
-     "sot2": 0,
-     "shots1": 2,
-     "shots2": 1,
-     "c1": 2,
-     "c2": 0,
-     "corners": 2,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "H",
-    "created": "2027-01-02T14:15:32.139449+00:00",
-    "last_seen": "2027-01-02T14:20:28.610534+00:00"
-   },
    "fb_1785490|1": {
     "id": "fb_1785490|1",
     "mid": "fb_1785490",
@@ -68,40 +35,7 @@
     "no_data": false,
     "pressure_side": "A",
     "created": "2027-01-02T14:15:32.298976+00:00",
-    "last_seen": "2027-01-02T14:20:28.610547+00:00"
-   },
-   "fb_1901393|5": {
-    "id": "fb_1901393|5",
-    "mid": "fb_1901393",
-    "match": "Al-Dhafra - Ajman",
-    "league": "United Arab Emirates Pro League",
-    "minute0": 54,
-    "total0": 2,
-    "home0": 1,
-    "away0": 1,
-    "pressure": 46,
-    "band": "30-49",
-    "has_delta": true,
-    "is_signal": false,
-    "feat": {
-     "minute": 54,
-     "xg": null,
-     "sot": 4,
-     "shots": 10,
-     "sot1": 3,
-     "sot2": 1,
-     "shots1": 4,
-     "shots2": 6,
-     "c1": 5,
-     "c2": 8,
-     "corners": 13,
-     "yc": 0,
-     "rc": 0
-    },
-    "no_data": false,
-    "pressure_side": "E",
-    "created": "2027-01-02T14:15:32.771559+00:00",
-    "last_seen": "2027-01-02T14:20:28.932368+00:00"
+    "last_seen": "2027-01-02T14:25:24.039226+00:00"
    },
    "fb_1901390|6": {
     "id": "fb_1901390|6",
@@ -134,7 +68,106 @@
     "no_data": false,
     "pressure_side": "E",
     "created": "2027-01-02T14:15:32.918422+00:00",
-    "last_seen": "2027-01-02T14:20:28.934540+00:00"
+    "last_seen": "2027-01-02T14:25:25.137727+00:00"
+   },
+   "fb_1785492|2": {
+    "id": "fb_1785492|2",
+    "mid": "fb_1785492",
+    "match": "Fiorentina - Lazio",
+    "league": "Italy Serie A",
+    "minute0": 24,
+    "total0": 3,
+    "home0": 2,
+    "away0": 1,
+    "pressure": 70,
+    "band": "65-79",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 24,
+     "xg": 1.04,
+     "sot": 2,
+     "shots": 5,
+     "sot1": 2,
+     "sot2": 0,
+     "shots1": 3,
+     "shots2": 2,
+     "c1": 3,
+     "c2": 0,
+     "corners": 3,
+     "yc": 1,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2027-01-02T14:25:24.039177+00:00",
+    "last_seen": "2027-01-02T14:25:24.039189+00:00"
+   },
+   "fb_1785490|2": {
+    "id": "fb_1785490|2",
+    "mid": "fb_1785490",
+    "match": "Torino - Venezia",
+    "league": "Italy Serie A",
+    "minute0": 24,
+    "total0": 1,
+    "home0": 1,
+    "away0": 0,
+    "pressure": 54,
+    "band": "50-64",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 24,
+     "xg": 0.8899999999999999,
+     "sot": 3,
+     "shots": 5,
+     "sot1": 1,
+     "sot2": 2,
+     "shots1": 2,
+     "shots2": 3,
+     "c1": 0,
+     "c2": 1,
+     "corners": 1,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2027-01-02T14:25:24.255027+00:00",
+    "last_seen": "2027-01-02T14:25:24.255038+00:00"
+   },
+   "fb_1901393|6": {
+    "id": "fb_1901393|6",
+    "mid": "fb_1901393",
+    "match": "Al-Dhafra - Ajman",
+    "league": "United Arab Emirates Pro League",
+    "minute0": 64,
+    "total0": 3,
+    "home0": 1,
+    "away0": 2,
+    "pressure": 39,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 64,
+     "xg": null,
+     "sot": 5,
+     "shots": 11,
+     "sot1": 3,
+     "sot2": 2,
+     "shots1": 4,
+     "shots2": 7,
+     "c1": 5,
+     "c2": 8,
+     "corners": 13,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "A",
+    "created": "2027-01-02T14:25:25.137683+00:00",
+    "last_seen": "2027-01-02T14:25:25.137695+00:00"
    }
   },
   "last_feat": {
@@ -1439,14 +1472,14 @@
     "rc": 0
    },
    "fb_1901393": {
-    "minute": 54,
+    "minute": 64,
     "xg": null,
-    "sot": 4,
-    "shots": 10,
+    "sot": 5,
+    "shots": 11,
     "sot1": 3,
-    "sot2": 1,
+    "sot2": 2,
     "shots1": 4,
-    "shots2": 6,
+    "shots2": 7,
     "c1": 5,
     "c2": 8,
     "corners": 13,
@@ -1469,23 +1502,23 @@
     "rc": 0
    },
    "fb_1785492": {
-    "minute": 14,
-    "xg": 0.74,
+    "minute": 24,
+    "xg": 1.04,
     "sot": 2,
-    "shots": 3,
+    "shots": 5,
     "sot1": 2,
     "sot2": 0,
-    "shots1": 2,
-    "shots2": 1,
-    "c1": 2,
+    "shots1": 3,
+    "shots2": 2,
+    "c1": 3,
     "c2": 0,
-    "corners": 2,
-    "yc": 0,
+    "corners": 3,
+    "yc": 1,
     "rc": 0
    },
    "fb_1785490": {
-    "minute": 14,
-    "xg": 0.8,
+    "minute": 24,
+    "xg": 0.8899999999999999,
     "sot": 3,
     "shots": 5,
     "sot1": 1,
@@ -1629,10 +1662,10 @@
    "fb_1816510": 6,
    "fb_1785485": 6,
    "fb_1793691": 6,
-   "fb_1901393": 5,
+   "fb_1901393": 6,
    "fb_1901390": 6,
-   "fb_1785492": 1,
-   "fb_1785490": 1
+   "fb_1785492": 2,
+   "fb_1785490": 2
   },
   "meta": {
    "fb_1821085": {
@@ -1799,8 +1832,8 @@
      "g": 28
     },
     "30-49": {
-     "n": 496,
-     "g": 211
+     "n": 497,
+     "g": 212
     },
     "50-64": {
      "n": 167,
@@ -1811,14 +1844,14 @@
      "g": 159
     },
     "80+": {
-     "n": 53,
-     "g": 20
+     "n": 54,
+     "g": 21
     }
    },
    "minute": {
     "1": {
-     "n": 207,
-     "g": 71
+     "n": 208,
+     "g": 72
     },
     "2": {
      "n": 204,
@@ -1833,8 +1866,8 @@
      "g": 105
     },
     "5": {
-     "n": 209,
-     "g": 85
+     "n": 210,
+     "g": 86
     },
     "6": {
      "n": 204,
@@ -1846,13 +1879,13 @@
     }
    },
    "signal": {
-    "n": 78,
-    "g": 27
+    "n": 79,
+    "g": 28
    },
    "signal_min": {
     "1": {
-     "n": 8,
-     "g": 3
+     "n": 9,
+     "g": 4
     },
     "5": {
      "n": 15,
@@ -1888,14 +1921,14 @@
    "fb_1865832": 1798890631.2792745,
    "fb_1785485": 1798896029.0500886,
    "fb_1793691": 1798899628.9345593,
-   "fb_1901390": 1798899628.9345593,
-   "fb_1901393": 1798899628.9345593,
-   "fb_1854299": 1798899628.9345593,
-   "fb_1854293": 1798899628.9345593,
-   "fb_1785492": 1798899628.9345593,
-   "fb_1785490": 1798899628.9345593
+   "fb_1901390": 1798899925.137739,
+   "fb_1901393": 1798899925.137739,
+   "fb_1854299": 1798899925.137739,
+   "fb_1854293": 1798899925.137739,
+   "fb_1785492": 1798899925.137739,
+   "fb_1785490": 1798899925.137739
   },
-  "last_scan_utc": "2027-01-02T14:20:28.610338+00:00",
-  "last_scan_matches": 7
+  "last_scan_utc": "2027-01-02T14:25:23.908256+00:00",
+  "last_scan_matches": 6
  }
 }
