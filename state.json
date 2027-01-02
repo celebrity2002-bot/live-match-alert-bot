@@ -3,7 +3,41 @@
  "skipped_no_odds": [],
  "bankroll": 2000.0,
  "v6": {
-  "pending": {},
+  "pending": {
+   "fb_1785485|3": {
+    "id": "fb_1785485|3",
+    "mid": "fb_1785485",
+    "match": "Cagliari - Genoa",
+    "league": "Italy Serie A",
+    "minute0": 30,
+    "total0": 2,
+    "home0": 1,
+    "away0": 1,
+    "pressure": 31,
+    "band": "30-49",
+    "has_delta": true,
+    "is_signal": false,
+    "feat": {
+     "minute": 30,
+     "xg": 0.24,
+     "sot": 2,
+     "shots": 4,
+     "sot1": 1,
+     "sot2": 1,
+     "shots1": 3,
+     "shots2": 1,
+     "c1": 1,
+     "c2": 0,
+     "corners": 1,
+     "yc": 0,
+     "rc": 0
+    },
+    "no_data": false,
+    "pressure_side": "H",
+    "created": "2027-01-02T12:00:52.882586+00:00",
+    "last_seen": "2027-01-02T12:00:52.882598+00:00"
+   }
+  },
   "last_feat": {
    "fb_1825394": {
     "minute": 61,
@@ -1276,14 +1310,14 @@
     "rc": 0
    },
    "fb_1785485": {
-    "minute": 20,
-    "xg": 0.11,
-    "sot": 0,
-    "shots": 1,
-    "sot1": 0,
-    "sot2": 0,
-    "shots1": 1,
-    "shots2": 0,
+    "minute": 30,
+    "xg": 0.24,
+    "sot": 2,
+    "shots": 4,
+    "sot1": 1,
+    "sot2": 1,
+    "shots1": 3,
+    "shots2": 1,
     "c1": 1,
     "c2": 0,
     "corners": 1,
@@ -1419,7 +1453,7 @@
    "fb_1924286": 2,
    "fb_1811222": 6,
    "fb_1816510": 6,
-   "fb_1785485": 2
+   "fb_1785485": 3
   },
   "meta": {
    "fb_1821085": {
@@ -1657,9 +1691,9 @@
   "seen_ts": {
    "fb_1865833": 1798879830.8912225,
    "fb_1865832": 1798890631.2792745,
-   "fb_1785485": 1798890922.2603877
+   "fb_1785485": 1798891252.8826308
   },
-  "last_scan_utc": "2027-01-02T11:55:22.256675+00:00",
+  "last_scan_utc": "2027-01-02T12:00:52.597389+00:00",
   "last_scan_matches": 1
  }
 }
